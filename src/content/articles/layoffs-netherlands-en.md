@@ -8,7 +8,7 @@ draft: false
 
 <div class="post-meta">
 
-_Version 1.1, November 2026._
+_Version 1.2, December 2026._
 
 [Русская версия](/articles/layoffs-netherlands-ru)
 
@@ -18,13 +18,13 @@ Author's channel: [Telegram: @retran_in_the_netherlands](https://t.me/retran_in_
 
 I welcome feedback, questions, additions and comments.
 
-*This isn't legal advice. The guide helps you understand the process, see where the company is weak and ask your lawyer the right questions. Figures and rules are current as of November 2026.*
+*This isn't legal advice. The guide helps you understand the process, see where the company is weak and ask your lawyer the right questions. Figures and rules are current as of December 2026.*
 
 *All examples in this guide are hypothetical and drawn from typical cases.*
 
 ## Why your position is stronger than it feels
 
-In the Netherlands, an employer can't fire you from a permanent contract overnight: it needs your consent, a permit from the UWV (the employee insurance agency) or a court ruling. So almost every layoff ends in negotiations over a settlement agreement (VSO), and your position in them is stronger than it feels on day one.
+A redundancy announcement doesn’t end your permanent contract. Outside probation, an economic dismissal usually requires your agreement, permission from the UWV or a CAO committee, or a court decision. That gives you room to negotiate a settlement agreement (VSO).
 
 Companies know this and push with speed and fear: the first meeting comes as a surprise, the offer is "valid until Friday", employees on a visa hear hints about deportation. Many don't know the law is on their side, and HR at international companies often knows the local rules poorly too.
 
@@ -36,19 +36,19 @@ The guide draws on the text of the law ([Burgerlijk Wetboek, Books 2 and 7](http
 
 ## The one-minute version
 
-1. Don't resign: your own resignation costs you WW (unemployment benefit), statutory severance (*transitievergoeding*) and your leverage. Even if HR "advises" you to resign, wait for an offer (Sections 4 and 9).
+1. Don’t resign under pressure. You risk losing WW, statutory severance and your leverage (Sections 4 and 9).
 2. Sign nothing at the meeting. Say "Thank you, I'll review this with my lawyer" and leave. Every agreement can be negotiated (Section 8).
 3. Don't agree "in principle" in writing: a termination agreement doesn't have to be one document, and an "OK, agreed" in an email can become one. Write "I'm discussing this with my lawyer."
 4. You can cancel even a signed agreement without giving a reason within 14 days, or within three weeks if the agreement doesn't mention this right (Section 8).
 5. The company can't pick the "weak" performers for a layoff: in an economic layoff, people are selected by a formal selection rule (*afspiegeling*), and performance and loyalty count only in narrow exceptions (Section 2). A sudden PIP before a layoff is a warning sign (Section 5).
-6. Laying off 20 or more people in one region within 3 months is a collective redundancy: the company must notify the UWV and the unions and wait a month. If it breaches this rule, you can annul both the dismissal and a signed VSO (Section 3).
+6. Planning 20 or more economic dismissals in one UWV region within three months triggers collective redundancy rules. Count VSOs too. Check notification, union consultation and the usual one-month wait (Section 3).
 7. Sick leave doesn't stop a layoff if the UWV received the application before you fell ill (Section 10).
-8. On a highly skilled migrant permit (*kennismigrant*), you have 3 months from your contract's end date to find a job, or up to 6 months if you've held the permit for two years or more. So the end date in the agreement decides how much time you get (Section 11).
-9. Your minimum is statutory severance: one third of a monthly salary per year worked. Everything above that is negotiable. Judge an offer by your length of service and the company's risks: with a few years of service, offers of about 6 months' salary are common in my experience, but I have no data behind that number (Section 15).
+8. A highly skilled migrant (*kennismigrant*) usually has up to 3 months to find work, or up to 6 after two years on the permit. Check the permit expiry date first (Section 11).
+9. Use statutory severance as a benchmark in VSO talks. You have to negotiate the payment. Judge an offer by your length of service and the company's risks: with a few years of service, offers of about 6 months' salary are common in my experience, but I have no data behind that number (Section 15).
 10. The company's mistakes cost it money: base your calculation on what not settling costs it, not on "how much do I want?" (Sections 14 and 15).
-11. Deadlines for claims are strict: 2 months for most claims, 6 months under the WMCO. Miss one by a single day and you lose the right to claim (Section 14).
-12. A post, a complaint or joining a protest isn't a ground for dismissal. Retaliation costs the company fair compensation (*billijke vergoeding*, Section 6).
-13. Get a lawyer before you sign. The company usually pays for them under the agreement.
+11. Check court deadlines immediately. Even under the WMCO you may have only two months (Section 14).
+12. Keep evidence of retaliation for a complaint or protected speech. Remedies depend on the facts (Section 6).
+13. Get a lawyer before signing. Ask for the employer’s contribution to legal fees in writing.
 
 ## What to read in your situation
 
@@ -90,7 +90,7 @@ An employer can end a permanent contract in three ways, against your will or wit
 | Route | When it's used | Who decides | What the employee gets |
 |---|---|---|---|
 | Settlement (VSO) | Any ground, including "we just want to part ways" | You, with your signature | Whatever you negotiate; usually more than the statutory severance (*transitievergoeding*) |
-| UWV dismissal permit (*ontslagvergunning*) | Economic reasons (a-ground), illness longer than 2 years (b-ground) | A UWV committee | Statutory severance, WW |
+| UWV dismissal permit (*ontslagvergunning*) | Economic reasons (a-ground), illness longer than 2 years (b-ground) | UWV | Usually statutory severance. WW depends on eligibility |
 | Dissolution by the court (*ontbinding*) | Poor performance (d), employee misconduct (e), a broken working relationship (g), a combination of grounds (i) and others | The court (*kantonrechter*) | Statutory severance; up to +50% for combined grounds; fair compensation (*billijke vergoeding*) on top if the employer is seriously culpable |
 
 ### Grounds for dismissal: a to i
@@ -100,18 +100,18 @@ The law (7:669 BW) lists the grounds by letter. Knowing them, you can tell which
 - (a) Economic reasons (*bedrijfseconomische redenen*): jobs disappear through a reorganisation, losses or a business line closing. Route: the UWV.
 - (b) Illness longer than 104 weeks, with no recovery expected within the next six months. Route: the UWV.
 - (c) Frequent sick leave with unacceptable consequences for the work. Route: the court (subdistrict court, *kantonrechter*).
-- (d) Poor performance (*disfunctioneren*), only after a genuine PIP (Section 5). Route: the court.
-- (e) Employee misconduct (*verwijtbaar handelen*): violations you've already been warned about. Route: the court.
+- (d) Poor performance after a genuine opportunity to improve. Route through the court (Section 5).
+- (e) Culpable conduct serious enough to make continued employment unreasonable. A prior warning isn’t always required.
 - (f) Refusal to work on grounds of conscience (*gewetensbezwaar*), which is rare.
 - (g) A broken working relationship (*verstoorde arbeidsverhouding*), so serious and lasting that continuing is impossible. The court requires proof of this and of the employer's attempt to repair the relationship, usually through mediation.
 - (h) Other circumstances that make continuing the contract unreasonable. Courts apply this ground narrowly.
-- (i) A combination of incomplete grounds from c to h (*cumulatiegrond*). The court can add up to half the statutory severance (*transitievergoeding*) on top.
+- (i) Two or more grounds from c, d, e, g and h combined. The court can add up to half the statutory severance.
 
 The law has no letter for "a reorganisation where we pick the strongest". To cut positions, the company needs ground a (*a-grond*) with its selection rule (*afspiegeling*); to get rid of a specific person, it needs d, e or g with evidence.
 
 ### How it works in practice
 
-Departments can be cut legally only through the UWV on economic grounds. Companies almost always offer a VSO first, because it's faster and skips the UWV review and the selection rule. Refusing doesn't cost you your rights: the company goes to the UWV, the procedure takes a month to six weeks, you're paid throughout and you get the right to object. But if the company's procedure is clean, you can end up with only the legal minimum after refusing, so assess its weak spots first (Section 15, "The limits of this approach").
+For a contested redundancy the usual route is the UWV or a CAO committee. Companies almost always offer a VSO first, because it's faster and skips the UWV review and the selection rule. Refusing doesn't cost you your rights: the company goes to the UWV, the procedure takes a month to six weeks, you're paid throughout and you get the right to object. But if the company's procedure is clean, you can end up with only the legal minimum after refusing, so assess its weak spots first (Section 15, "The limits of this approach").
 
 A company can't fire you quickly for "poor performance", because the court requires documented problems, warnings and a real chance to improve. So a sudden PIP right before a reorganisation means the company is building a different ground (Section 5).
 
@@ -135,12 +135,12 @@ The UWV procedure takes about a month to six weeks from filing, and you have a s
 
 ### How the procedure runs
 
-1. The company files an application through the UWV portal: the economic case, the list of positions to cut, the selection calculation by age group and its redeployment efforts. [The UWV requires](https://www.mkbservicedesk.nl/personeel/ontslag/ontslag-om-bedrijfseconomische-redenen) proof that the position disappears structurally, that is, for the long term and not for a couple of months. The company usually attaches financial statements, a business plan for the reorganisation and the new organisational structure.
-2. The UWV sends you a letter with a copy of the application. The procedure officially starts with this letter, so watch the dates from that day on. Read the attachments: they show which pool of interchangeable positions the company chose and where you stand in the selection order.
+1. The company files an application through the UWV portal: the economic case, the list of positions to cut, the selection calculation by age group and its redeployment efforts. [The UWV requires](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf) proof that the position disappears structurally, that is, for the long term and not for a couple of months. The company usually attaches financial statements, a business plan for the reorganisation and the new organisational structure.
+2. The UWV sends you the application. Check the response deadline in its letter and the date it received the employer’s request. These dates serve different purposes.
 3. You usually have about two weeks for your objection (*verweer*). If you can't make it, ask the UWV in writing to extend the deadline before it expires, and give a reason. Ideally, write it through a lawyer and in Dutch, the UWV's working language.
 4. If your objection raises new points, the UWV can hold a second round, with 7 days each for the company and for you. Add only new points the second time: repetition doesn't help. With a second round, the procedure can take 8 to 9 weeks.
-5. The UWV committee (*ontslagadviescommissie*), made up of employer and employee representatives, reviews the case, and the UWV grants or refuses the permit. [Rocket Lawyer estimates](https://www.rocketlawyer.com/nl/nl/documenten/ontslag-na-ontvangst-vergunning) the whole procedure at about 4 weeks; in practice it can take longer.
-6. If the permit is granted, the company must give notice within 4 weeks, observing the notice period. It can deduct the procedure time from the notice period, but at least one month remains. The permit doesn't oblige the company to dismiss you, so VSO talks can continue after it. You can challenge the permit in court (subdistrict court, *kantonrechter*) within 2 months after the contract ends.
+5. The UWV decides whether to issue a permit. It can consult the *ontslagadviescommissie* if it needs advice.
+6. To use the permit, the company must give notice within four weeks. It can normally deduct the procedure time from the notice period, leaving at least one month. VSO talks can continue. To challenge the resulting dismissal, apply to the *kantonrechter* within two months after the contract ends.
 7. If the UWV refuses, the contract continues and your salary is paid. The company can go to court.
 
 ### What to put in your objection
@@ -152,16 +152,16 @@ Your objection should answer each of the three UWV checks with facts.
 - On redeployment, name dated vacancies at the company and in the group that you qualify for or would qualify for after reasonable retraining, and attach screenshots.
 - Add your personal circumstances: a visa, illness, long service, age. The UWV doesn't refuse a permit over them, but they carry weight in court and affect the price of the agreement.
 
-If the company hires someone for the same work within 26 weeks of giving you notice under a UWV permit, it must [offer the job to you first](https://www.uwv.nl/nl/ontslag/opnieuw-in-dienst); if it doesn't, you can claim reinstatement or fair compensation (*billijke vergoeding*, Section 14). So watch your former employer's vacancies for six months.
+After notice under a UWV redundancy permit, watch for the same work for 26 weeks from notice. If the [rehiring rule](https://www.uwv.nl/nl/ontslag/opnieuw-in-dienst) applies and you’re passed over, you can ask the court to annul the dismissal or award fair compensation (Section 14).
 
 ### Selection rule (*afspiegelingsbeginsel*)
 
-The company doesn't choose who goes. [Under the selection rule](https://www.rocketlawyer.com/nl/nl/personeel/ontslag-geven/rechtwijzer/stappenplan-aanvraag-uwv-ontslagvergunning), within each age group the person with the shortest service leaves first. The rule protects against favouritism, which is why companies often try to get around it.
+The company doesn't choose who goes. [Under the selection rule](https://www.uwv.nl/nl/ontslag/afspiegelingsbeginsel), within each age group the person with the shortest service leaves first. The rule protects against favouritism, which is why companies often try to get around it.
 
-- Temporary people go first: contractors, freelancers (*zzp*) and agency workers (*uitzendkrachten*), and also people receiving the state pension (*AOW*), on-call workers (*oproepkrachten*) and employees with no more than 26 weeks left on a temporary contract. If contractors still work in your category of positions while you're being cut, the company has got the order wrong.
+- Check [the UWV order](https://www.uwv.nl/nl/ontslag/afspiegelingsbeginsel). External staff generally go first. Within each age group check employees of state pension age, zero-hours contracts and fixed terms expiring within 26 weeks of the UWV decision before longer contracts.
 - The comparison covers only interchangeable positions (*uitwisselbare functies*) in the same business unit (*bedrijfsvestiging*), that is, positions with similar tasks, knowledge and skills, level and pay. The job title isn't decisive: two jobs with different titles can be the same position.
 - Cuts are spread across the age groups 15-25, 25-35, 35-45, 45-55 and 55+ in proportion to their size.
-- If a position is unique and disappears entirely, the selection order doesn't apply; [a court of appeal confirmed](https://www.hrpraktijk.nl/juridisch/ontslag/afspiegelingsbeginsel-geldt-niet-bij-unieke-functies-ontslag-afdelingshoofd-was-rechtsgeldig/) this exception in 2026.
+- For a genuinely unique role or an entire category disappearing, there’s no selection to make.
 - The company can leave out of the selection order an employee with special knowledge or skills it would find too hard to work without ([article 11 of the Ontslagregeling](https://wetten.overheid.nl/BWBR0036599/)). It has to justify this to the UWV: what the special knowledge is, how often it's needed, who covers for the employee on leave and what a handover would cost. If the company protects a colleague this way, check whether the justification holds up.
 - A CAO can let the company leave out of the selection order up to 10% of the affected employees who are rated above average ([article 16 of the Ontslagregeling](https://wetten.overheid.nl/BWBR0036599/)). If a CAO sets up an independent committee (*cao-commissie*), that committee can decide in place of the UWV and apply its own selection rules (7:671a BW). Read your CAO: only the CAO shows whether such a rule applies to you.
 - [Service at group companies counts](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf) if the gaps between contracts were 6 months or less and the group companies were successive employers for that work, or employees regularly move between them. HR often forgets this. Service on temporary contracts before the permanent one usually counts too.
@@ -170,7 +170,7 @@ When a whole team closes, the company can't lay off a member only for the closur
 
 ### Redeployment (*herplaatsing*)
 
-Before dismissing you, the company must look for a suitable vacancy, including one that needs retraining within a reasonable time and one [at any company in the group](https://www.awvn.nl/reorganiseren/blog/herplaatsing-bij-ontslag-nieuwe-uitvoeringregels-uwv/). The reasonable period for redeployment equals your notice period and runs from the date of the UWV decision, so a vacancy that appears in that period must be offered too.
+Before dismissing you, the company must look for a suitable vacancy, including one that needs retraining within a reasonable time and one [at any company in the group](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf). The reasonable period for redeployment equals your notice period and runs from the date of the UWV decision, so a vacancy that appears in that period must be offered too.
 
 - Suitable work matches your education, experience and abilities, and you can be trained for it within a reasonable time, usually a few months. A position one level lower can be suitable too.
 - Keep dated screenshots of the company's and the group's vacancies, apply in writing and keep the replies. Use any refusal to consider you without a reason in your objection.
@@ -188,33 +188,33 @@ Before a layoff, a company sometimes merges departments or teams into one busine
 
 ## Section 3. Collective redundancy: WMCO, unions, OR
 
-If a company wants to dismiss 20 or more people within 3 months in one UWV work region, the Collective Redundancy Act (WMCO) applies. The regions are large, usually one or more provinces, so a large layoff easily crosses the threshold. A breach of the WMCO lets employees annul both the dismissals and the signed agreements, which makes it their strongest procedural lever.
+The [WMCO](https://wetten.overheid.nl/BWBR0003026/) applies when one employer plans at least 20 redundancies for economic reasons in one UWV work region within three months.
 
-- The threshold counts every dismissal for economic reasons: [according to the UWV](https://www.uwv.nl/werkgevers/werkgever-en-ontslag/ik-wil-ontslag-aanvragen/detail/collectief-ontslag), that covers mutual-consent agreements, UWV dismissals and court dismissals. So the company can't dodge the threshold by splitting people into "20 VSOs".
-- The company must report its intention to the UWV and invite the unions to consultations, [even if it has no CAO](https://www.awvn.nl/reorganiseren/blog/wmco-van-toepassing/). A complete notification states the reasons, the number and categories of people to be cut, the selection criteria and the timeline.
-- After a complete notification, the company [can neither dismiss anyone nor sign termination agreements for a month](https://khn.nl/kennis/collectief-ontslag-om-bedrijfseconomische-redenen-hoe-zit-dat), unless the unions agree to the layoff in writing.
-- If there was no notification, union consultation or waiting month, an employee can within 6 months [annul both the dismissal and a signed VSO](https://www.awvn.nl/reorganiseren/hr-van-a-tot-z/wet-melding-collectief-ontslag/). Invoking the breach in writing is enough; the case goes to court (subdistrict court, *kantonrechter*) only if the company disputes it. If waiting would endanger the business itself, the company can ask the UWV for an exception.
+- The threshold counts every dismissal for economic reasons: [according to the UWV](https://www.uwv.nl/nl/ontslag/collectief-ontslag), that covers mutual-consent agreements, UWV dismissals and court dismissals. So the company can't dodge the threshold by splitting people into "20 VSOs".
+- The company must report its intention to the UWV and invite the unions to consultations, [even if it has no CAO](https://www.uwv.nl/nl/ontslag/collectief-ontslag). A complete notification states the reasons, the number and categories of people to be cut, the selection criteria and the timeline.
+- After a complete notification, the company [can neither dismiss anyone nor sign termination agreements for a month](https://www.uwv.nl/nl/ontslag/collectief-ontslag), unless the unions agree to the layoff in writing. The UWV can process a complete application during that month.
+- Under [Article 7 WMCO](https://wetten.overheid.nl/BWBR0003026/#Artikel7), ask the *kantonrechter* to annul the notice or VSO, or award fair compensation for a qualifying breach. A letter alone won’t do. File within 2 months from when you could reasonably have known of the breach, at most 6 months from notice or conclusion of the VSO.
 
 ### How to check whether the company complies with the WMCO
 
 1. Count how many people in your UWV region are leaving for economic reasons within 3 months, including those offered a VSO. Rumours in chats, farewell messages and managers' announcements all help.
 2. Ask HR in writing whether a notification has been filed with the UWV, when the UWV confirmed it complete and which unions were invited.
-3. Ask a union: FNV, CNV or De Unie receive the notification and the invitation to consultations, even if you're not a member, and often know more than HR is willing to say.
-4. Ask the OR, which receives a copy of the notification and the reorganisation documents.
+3. Ask a union with members at the company whether it received the notification and an invitation to consult.
+4. Ask the OR what management shared and when.
 5. Compare the dates. If your VSO was signed before a month had passed since the complete notification, or there was no notification at all, take it to your lawyer.
 
 If you're asked to sign a VSO "right now" and no collective redundancy has been officially announced, ask your lawyer whether that breaches the WMCO.
 
 ### The works council (OR)
 
-A company with 50 or more people must have an OR. The OR has the right to advise on a reorganisation before the decision is made, and [the UWV won't process an application until the company has consulted the OR](https://www.rendement.nl/or-en-arbeidsvoorwaarden/nieuws/samenwerking-or-en-vakbonden-is-cruciaal.html).
+An undertaking normally employing 50 or more people generally needs an OR. Ask for its advice on a major reorganisation while that advice can still influence the decision.
 
 - Find out whether your legal entity has an OR and who sits on it, because in a group of companies not every entity may have one.
 - Write to the OR members: they can ask management questions you won't get answers to and demand the reorganisation documents. Respect confidentiality, because OR members must not disclose some of the information.
 - If the OR wasn't consulted, or was consulted when everything had already been decided, the OR can appeal the decision to the Enterprise Chamber (*Ondernemingskamer*) within a month (Section 14).
-- If there's no OR, employees can [ask the court to order one set up](https://www.rendement.nl/wor/nieuws/sancties-als-de-bestuurder-geen-or-instelt.html). Electing and starting an OR takes months, but the pressure on the company starts with the first letter.
+- If there's no OR, employees can [ask the court to order one set up](https://wetten.overheid.nl/BWBR0002747/). Electing and starting an OR takes months, but the pressure on the company starts with the first letter.
 
-OR members, candidates and former members for 2 years have stronger dismissal protection: the company can dismiss them only with a court's consent, except when the business or the department closes, for an urgent cause for summary dismissal (*dringende reden*), or with their own consent. If you're on the OR, tell your lawyer.
+Current OR members generally have protection against notice. Candidates and [former members who left the OR less than two years ago](https://www.ser.nl/nl/thema/medezeggenschap/faq/ontslagbescherming) have protection against dismissal connected with that role. Tell your lawyer your status and dates.
 
 ### The social plan
 
@@ -354,7 +354,7 @@ Your manager invites you for "just a chat" and discusses your "situation" withou
 
 "The offer is valid until the end of the week, then it gets worse" or "then we'll go to the UWV and you'll get the minimum." The company wants to avoid the UWV, the check of the selection order and the WMCO (Section 3), and to keep you from a lawyer.
 
-✅ The deadline has no legal force. Reply in writing that you're reviewing the offer with a lawyer and will answer within a reasonable time: the UWV procedure costs the company more than a week's wait. Either way, you have 14 days to cancel after signing (Section 8).
+✅ An offer can expire. Ask for more time in writing and send it to a lawyer today. You don’t have to sign.
 
 #### Your "OK" in an email is treated as agreement
 
@@ -436,7 +436,7 @@ The company announces it's closing its Dutch business entirely, because then the
 
 HR hints that unless you sign "today", you'll have "visa problems".
 
-✅ Don't believe it: while the contract runs, your visa is fine, and after it ends you have 3 to 6 months to find a job (Section 11). That period starts from the contract end date, the very date you're negotiating.
+✅ Check the actual contract end date and your permit expiry date. An HR meeting doesn’t start the search period (Section 11).
 
 #### An earlier end date in exchange for a bonus
 
@@ -516,7 +516,7 @@ The amount is there but no payment date, or payment is tied to "returning compan
 
 ✅ State explicitly that the employer took the initiative and the employee isn't at fault (Section 8), or the UWV may refuse you WW.
 
-If the employer acted with serious culpability (*ernstig verwijtbaar*), a court can award fair compensation on top of the statutory severance. [For a highly skilled migrant, courts also weigh](https://www.dirkzwager.nl/kennis/artikelen/verblijfsstatus-als-kennismigrant-speelt-een-rol-bij-beoordeling-of-een-werkgever-ernstig-verwijtbaar-heeft-gehandeld) the risk of losing the residence permit.
+If your residence permit is at risk, document how losing your job affects you. Give that evidence to your lawyer.
 
 ### After you leave
 
@@ -524,7 +524,7 @@ If the employer acted with serious culpability (*ernstig verwijtbaar*), a court 
 
 A couple of months later, the company's website posts a vacancy with your tasks under a new title: the layoff wasn't about economics.
 
-✅ If you were dismissed through the UWV, for 26 weeks the job must be offered to you first, even when the work goes to a contractor or another group company (Section 14). Keep screenshots: you have 2 months after the 26 weeks end to file a claim.
+✅ Save the vacancy and the date you saw it. The 26 weeks run from notice. Genuine self-employment can be an exception. See Section 14 immediately.
 
 #### The final settlement is late
 
@@ -557,7 +557,7 @@ A company needs an improvement plan (PIP, *verbetertraject*) to dismiss you on t
 - Your past reviews were good, and nobody mentioned problems before.
 - The goals are vague: "improve communication", "show more ownership", "meet the expectations of your level".
 - The goals are unachievable for anyone in your role, or they change along the way.
-- The duration is 30 to 60 days.
+- A deadline of 30 to 60 days can be a warning sign. [There’s no universal minimum](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2019:933).
 - There's no support, and your manager doesn't meet you or cancels meetings.
 - Your workload went up at the same time as the PIP.
 - You're offered a "package" as an alternative to the PIP.
@@ -606,9 +606,9 @@ Dutch law has no ground for "dismissal for criticism". To dismiss you over a pos
 
 - Freedom of expression (Article 7 of the Dutch Constitution, Article 10 of the European Convention on Human Rights) applies at work too. The duty to be a good employee balances it (7:611 BW): you can criticise your employer, but you can't harm it needlessly.
 - The equal treatment laws (AWGB, WGBH/CZ) prohibit disadvantaging anyone who complains about discrimination or harassment or helps a colleague do so.
-- The Whistleblower Protection Act (*Wet bescherming klokkenluiders*) prohibits any disadvantageous treatment (*benadeling*) of someone who reported wrongdoing. Since 2023 the company must prove that the measures against you aren't connected to the report. The protection applies if you reported wrongdoing of public interest (*misstand*) or a breach of EU law in good faith, usually through the internal channel first.
+- The Whistleblower Protection Act protects qualifying reports based on reasonable grounds. You can report directly to the competent external authority. If you suffer a disadvantage after a protected report, the employer must rebut the presumption of retaliation.
 - Article 7:670 BW prohibits dismissal for union membership or union activity.
-- OR members and candidates can be dismissed only with a court's consent (Section 3).
+- OR members and candidates have specific protections (Section 3).
 - During a layoff you're entitled to discuss it with colleagues, organise, contact the union, the OR or the UWV and refuse to sign a VSO, and the company can't punish you for any of it.
 
 ### A social media post criticising management or the layoffs
@@ -731,14 +731,14 @@ Companies that run an operating business and own other group companies usually r
 
 ### What doesn't change
 
-- The employer stays the same. [A change of form by itself doesn't affect](https://internetconsultatie.nl/grensoverschrijdende_omzetting/document/933) the business or the employment contracts, so your contract, your service and your rights carry over.
+- The employer stays the same. [A change of form by itself doesn't affect](https://wetten.overheid.nl/BWBR0003045/) the business or the employment contracts, so your contract, your service and your rights carry over.
 - So does the dismissal procedure. The UWV permit, the selection order, the search for redeployment across the whole group (including the new holding company), the WMCO and the OR's advice all still apply, and a change of form can't get around them.
 - The collective redundancy threshold is counted for the same legal entity, since the employees stay in it.
 
 ### Where the risks for employees appear
 
-- [The economic case is judged on the employing company, not the group](https://zoek.officielebekendmakingen.nl/stcrt-2020-43548.pdf), so the UWV will see the operating company's separate accounts. If the reason lies at group level, the company [has to show the whole group's accounts](https://www.accountant.nl/vaktechniek/2017/3/reorganisatieontslag-in-concernverband/).
-- The restructuring may count as [a major change to the organisation](https://www.awvn.nl/medezeggenschap/awvn-werkgeverslijn/vraag-van-de-week/adviesrecht-ondernemingsraad-reorganisatie/), on which the OR has a right of advice. A company with 50 or more people and no OR is breaking the law. A newly formed OR also gets the right of advice on future layoffs.
+- [The economic case is judged on the employing company, not the group](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf), so the UWV will see the operating company's separate accounts. If the reason lies at group level, the company [has to show the whole group's accounts](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf).
+- The restructuring may count as [a major change to the organisation](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf), on which the OR has a right of advice. A company with 50 or more people and no OR is breaking the law. A newly formed OR also gets the right of advice on future layoffs.
 
 ### What leaves and what stays
 
@@ -757,20 +757,20 @@ A parent company isn't liable for a subsidiary's debts by default, and without a
 
 | Method | What's visible from outside | Your protection as a creditor |
 |---|---|---|
-| Legal demerger (*afsplitsing*) | The demerger proposal is filed with the KvK and published | Within a month of the announcement, [creditors can object](https://repub.eur.nl/pub/107065/Repub-107065.pdf) and demand security. After the demerger, [both companies are jointly liable](https://lawyrup.nl/burgerlijk_wetboek/burgerlijk-wetboek-inleiding/rechtspersonen/fusie-en-splitsing/algemene-bepalingen-splitsing-rechtspersonen/) for the debts left with the other, up to the value of the assets received |
-| Distribution of shares to the shareholder "in kind" | Visible in the annual accounts | The board of the B.V. must check that the company can still pay its debts after the distribution. If it can't, [the directors are personally liable](https://www.accountant.nl/vaktechniek/2021/3/accountantskantoor-aansprakelijk-na-advisering-over-dividendbesluit/) for the shortfall |
+| Legal demerger (*afsplitsing*) | The demerger proposal is filed with the KvK and published | Creditors can object within a month of the announcement. Liability for pre-existing debts depends on divisibility, allocation and net assets under Article 2:334t BW. |
+| Distribution of shares to the shareholder "in kind" | Visible in the annual accounts | Directors who knew or should reasonably have foreseen that the B.V. would be unable to pay due debts may be liable for the resulting shortfall (2:216 BW). |
 | Sale of the shares to the new holding company at market price | Visible in the annual accounts | In exchange for the shares, the operating company keeps cash or a claim on the buyer, so the balance sheet doesn't empty |
 
 ### What a change of legal form changes
 
-A B.V. has no mandatory minimum capital; a solvency test takes its place, so a B.V. can move money and assets up the group more easily than an N.V. A change of form is common corporate practice and doesn't signal bad intent by itself. But afterwards an employee's protection rests only on that test and the directors' liability.
+A B.V. has no mandatory minimum capital; a solvency test takes its place, so a B.V. can move money and assets up the group more easily than an N.V. A change of form is common corporate practice and doesn't signal bad intent by itself.
 
 ### The 403 declaration
 
-To exempt a subsidiary from publishing full accounts, the parent company of a large group files a declaration with the KvK that it [is jointly liable for the subsidiary's debts](https://www.dirkzwager.nl/kennis/artikelen/hoe-kom-ik-van-aansprakelijkheid-uit-hoofde-van-een-403-verklaring-af/) arising from its transactions, employment contracts included.
+To exempt a subsidiary from publishing full accounts, the parent company of a large group files a declaration with the KvK that it [is jointly liable for the subsidiary's debts](https://wetten.overheid.nl/BWBR0003045/) arising from its transactions, employment contracts included.
 
 - If the declaration exists, you can claim money from the parent company too.
-- Withdrawing the declaration [doesn't remove liability](https://mtsprout.nl/leiderschap/de-403-nader-verklaard) for debts that arose before the withdrawal, including under ongoing contracts. Creditors can object to the liability ending.
+- Withdrawing the declaration [doesn't remove liability](https://wetten.overheid.nl/BWBR0003045/) for debts that arose before the withdrawal, including under ongoing contracts. Creditors can object to the liability ending.
 - You can find the declaration and any withdrawal at the KvK.
 
 ### Does restructuring make a layoff easier?
@@ -800,16 +800,16 @@ Intent shows in what happens next to the operating company's assets, prices and 
 The levers run roughly from strongest to weakest:
 
 1. If after the split the work, teams, clients or IP move to another group company and the people are laid off, this may be a transfer of undertaking (*overgang van onderneming*). By law, employees move to the new employer automatically, and dismissal because of the transfer itself is prohibited. The signs: the same work continues at another group company, and contracts or revenue move there.
-2. The restructuring and the layoffs are in substance one decision, so the OR must advise on the whole plan at once, while its advice can still change something. The company breaches the OR's right of advice if the OR wasn't asked, was asked only about the formal side with the link to layoffs hidden, or was asked after everything was decided. The OR can appeal the decision to the Enterprise Chamber ([Ondernemingskamer](https://www.dirkzwager.nl/kennis/artikelen/roadmap-reorganisatie-3-het-beroepsrecht-van-de-ondernemingsraad)) within a month, and the Chamber can order the consequences reversed.
+2. Check whether the OR saw the connection between the restructuring and the layoffs while its advice could still influence the decision. Under Article 26 WOR the OR generally has one month from notification to appeal.
 3. If the operating company became loss-making because income was moved out or because of new transfer prices, challenge the economic case at the UWV as an artificially created reason. Ask for the group's accounts and an explanation of the prices. False or incomplete information in the application is a ground for fair compensation for serious culpability.
-4. The company breaches the WMCO when it splits the layoff across time, group entities or "voluntary" agreements to stay under 20 people in 3 months (Sections 3 and 4). A breach gives you 6 months to annul both the dismissal and a signed VSO.
+4. Count economic departures per employer and region, including VSOs. Ask a lawyer to check staggered rounds and separate legal entities under the WMCO (Section 3).
 5. The company must look for redeployment positions across the whole group, including the new holding company. If you're laid off while the group has vacancies you qualify for, the UWV can refuse the permit, or you can bring a claim.
 6. The company breaches the selection order when it reshapes roles and moves people between teams or entities right before the layoff, to create "unique" roles or the pool it wants (Section 4).
-7. If within 26 weeks of the layoff a new hire, a contractor or an employee of another group company does the same work, you have a ground for reinstatement or fair compensation (Section 14).
+7. If the work reappears within 26 weeks of notice, check who does it and for which employer (Section 14).
 8. If the operating company ends up "emptied", the creditor protections in the transfer method table and the 403 declaration subsection apply. On top of them, transactions that harm creditors can be challenged (*actio pauliana*), especially in insolvency, through the trustee.
 9. The company's written promises that employees will stay in their own legal entity or that the changes won't affect their work (Section 4) are evidence in court, including of a transfer of undertaking. If reality departs from them, you can argue that the company breached its duty to be a good employer (7:611 BW) and acted with serious culpability.
 
-Almost all of these levers get stronger when many people share one lawyer. The deadlines are short: a month for creditor objections and the OR's appeal, 2 months for most claims, 6 months under the WMCO.
+Coordinate with colleagues, but check your own deadlines immediately (Section 14).
 
 ### Questions to ask the company
 
@@ -830,7 +830,7 @@ Almost all of these levers get stronger when many people share one lawyer. The d
 
 ## Section 8. The settlement agreement (VSO)
 
-The first VSO offer is almost never final. Without your signature, the company needs the UWV, the WMCO waiting month (Section 3) and the risk of losing: that's your leverage. The agreement settles at once how much money you get, whether you get WW and when your contract ends, and with it your visa.
+The first VSO offer is rarely final. Negotiate the amount and end date. The UWV decides on WW, and the IND decides on your residence permit.
 
 ### Keeping your WW
 
@@ -839,13 +839,13 @@ Without "WW-proof" clauses, the UWV may refuse the benefit or start it later. Th
 - The initiative to end the contract came from the employer: *"Het initiatief tot beëindiging van de arbeidsovereenkomst is uitgegaan van werkgever."*
 - The employee is in no way to blame, and there's no urgent cause for summary dismissal: *"Werknemer treft geen enkel verwijt; er is geen sprake van een dringende reden."*
 - The contract ends because of a reorganisation or for business-economic reasons: *"De beëindiging vindt plaats in verband met een reorganisatie / bedrijfseconomische redenen."* The UWV may read words about "poor performance" as your fault.
-- The end date respects the applicable notice period: *"Bij de beëindigingsdatum is de geldende opzegtermijn in acht genomen."* The UWV applies a "fictitious" notice period: [until it has passed, no WW is paid](https://www.awvn.nl/ontslag/hr-van-a-tot-z/ontslag-met-wederzijds-goedvinden/). The UWV usually counts it from the date of signing, so signing in November with an end date in the same November pushes your WW back by a month or more.
+- The end date respects the applicable notice period: *"Bij de beëindigingsdatum is de geldende opzegtermijn in acht genomen."* The UWV applies a "fictitious" notice period: [until it has passed, no WW is paid](https://www.uwv.nl/nl/ontslag/werknemer-ontslaan). The UWV usually counts it from the date of signing, so signing in November with an end date in the same November pushes your WW back by a month or more.
 - There's no ban on dismissal, which means you aren't ill and have no other protection: *"Er is geen sprake van een opzegverbod."* If you're ill, this clause is false and the VSO is dangerous (Section 10).
-- The company gives you the employer's statement for WW (*werkgeversverklaring*), which you need for the benefit application. Ask for it in advance.
+- Keep your final payslip, employment contract and signed VSO for the WW application.
 
 ### 14 days to cancel
 
-After signing, you have [14 days to cancel the agreement without giving a reason](https://cms.law/nl/NLD/WWZ/Wet-Werk-en-Zekerheid/Vaststellingsovereenkomst). If the company didn't mention this right in the agreement, the period extends to three weeks. Cancel with a written, dated message to your employer, ideally by letter and email at the same time.
+After signing, you have [14 days to cancel the agreement without giving a reason](https://wetten.overheid.nl/BWBR0005290/). If the company didn't mention this right in the agreement, the period extends to three weeks. Cancel with a written, dated message to your employer, ideally by letter and email at the same time.
 
 Read the agreement before you sign anyway: if you cancel, a new agreement within six months comes without a cancellation right. Companies sometimes write that the payment comes only after the 14 days have passed, and that's normal.
 
@@ -892,13 +892,13 @@ If the relationship is damaged but the parties want to settle, the company may s
 
 ## Section 9. Money
 
-When the employer dismisses you, the legal minimum is statutory severance (*transitievergoeding*), salary for the notice period and payment for untaken holiday. After that the state pays WW, and anything more comes out of the negotiation.
+Compare the VSO with an employer’s dismissal. Check notice pay, unused leave and the [UWV distinction between a negotiated VSO payment and statutory severance](https://www.uwv.nl/nl/ontslag/werknemer-ontslaan). Put the amount in writing.
 
 ### Statutory severance (*transitievergoeding*)
 
-[The statutory formula](https://www.recordinglaw.com/nl/netherlands/employment-law/severance-pay/) gives one third of a monthly salary per year worked, from the first day, with a partial year counted pro rata. The "monthly salary" includes the 8% holiday allowance, fixed bonuses, a 13th month and other structural payments, plus average overtime and the variable pay of recent years. Options and one-off bonuses usually aren't included.
+[The statutory formula](https://www.rijksoverheid.nl/themas/werk/arbeidsovereenkomst-en-cao/vraag-en-antwoord/ontslag/hoe-hoog-is-de-transitievergoeding-als-ik-word-ontslagen) gives one third of a monthly salary per year worked, from the first day, with a partial year counted pro rata. The "monthly salary" includes the 8% holiday allowance, fixed bonuses, a 13th month and other structural payments, plus average overtime and the variable pay of recent years. Options and one-off bonuses usually aren't included.
 
-In 2026 the cap is [EUR 102,000 gross, or one year's salary if that's higher](https://www.rendement.nl/transitievergoeding/nieuws/maximale-transitievergoeding-is-in-2026--102000.html). Most employees with a few years of service never reach it.
+In 2026 the cap is [EUR 102,000 gross, or one year's salary if that's higher](https://www.rijksoverheid.nl/themas/werk/arbeidsovereenkomst-en-cao/vraag-en-antwoord/ontslag/hoe-hoog-is-de-transitievergoeding-als-ik-word-ontslagen). Most employees with a few years of service never reach it.
 
 Take a salary of EUR 8,000 gross a month: with the 8% holiday allowance the formula uses EUR 8,640. After 3 years you get 8,640 / 3 x 3 = EUR 8,640, about one month's salary, and after 3 years and 4 months 8,640 / 3 x 3.33, about EUR 9,600. These sums are small, so treat statutory severance as the floor you negotiate up from.
 
@@ -910,24 +910,24 @@ The employer's statutory notice period depends on your years of service: 1 month
 
 ### WW benefit
 
-WW pays 75% of your daily wage for the first 2 months and 70% after that. The daily wage it counts is capped: [from 2026-07-01 at EUR 309.91 gross a day](https://rekenmachinepro.nl/blog/ww-uitkering-hoogte-duur-berekenen/), about EUR 4,700 gross a month after the second month. Above that cap WW pays far less than 70% of your salary, so each month of full salary in a VSO is worth almost twice a month of WW.
+[WW](https://www.uwv.nl/nl/ww/hoogte-ww) generally pays 75% of your WW monthly wage for two months, then 70%. With the [daily cap of €309.91](https://www.uwv.nl/nl/premies-bedragen/maximum-dagloon) from July 2026, the latter comes to about €4,718 gross a month including holiday pay, before any earnings deductions.
 
-WW lasts 3 months if you worked 26 of the last 36 weeks. If you also worked 4 of the last 5 years, WW lasts one month for each year of work history, with 3 months as the minimum: each of your first 10 years gives a month. After that, years up to 2015 give a month each and years from 2016 half a month each, up to 24 months in total. Work outside the EU doesn't count. Work in other EU and EEA countries and Switzerland can count towards both the 26 weeks and the work history for the duration, as long as your last job was in the Netherlands (article 61 of EU Regulation 883/2004). You need a [PD U1 form](https://www.uwv.nl/en/individuals/forms/pdu1-form) from that country, and check with the UWV how it will count your years. Without such periods, someone who moved to the Netherlands 3 years ago usually gets about 3 months of WW. [The cut to 12 months has been postponed to 2029](https://www.intropersoneel.nl/blog/prinsjesdag-2026-maatregelen-sociale-zaken-werkgelegenheid/).
+If otherwise eligible, working in 26 of the last 36 weeks generally gives you three months of WW. With four qualifying years in the last five, the [UWV calculation](https://www.uwv.nl/nl/ww/hoelang-ww) gives a month for each of the first ten years, then a month per year through 2015 and half a month per year from 2016, up to 24 months. Ask the UWV about foreign periods and form PD U1.
 
-Apply on werk.nl no later than one week after your first day without work, because the UWV may pay less if you're late. You'll need your digital government ID (DigiD), the employer's statement for WW (*werkgeversverklaring*) and the agreement or the dismissal decision.
+[Apply through Mijn UWV](https://www.uwv.nl/nl/ww/ww-aanvragen) from one week before your first day of unemployment to one week after. Have your DigiD, bank details, last payslip and contract ready. The UWV may ask for the VSO.
 
-WW is insurance you paid for with contributions from your salary, so unlike welfare it doesn't harm your residence permit. It doesn't extend the visa job-search period either. In return you must actively look for work and report to the UWV.
+WW is employee insurance funded through employer premiums. It doesn’t extend the IND search period. Follow the [UWV job search rules](https://www.uwv.nl/nl/ww/sollicitatieplicht).
 
 If you do some work while on WW, the UWV reduces the benefit but doesn't always stop it. You must report every income.
 
-For the first six months the UWV counts work at your level of education, experience and pay, with up to 2 hours' travel a day, as suitable. After six months any job counts, including lower-level work, with up to 3 hours' travel.
+After six months the range of jobs considered suitable generally widens. Check your circumstances with the UWV before refusing a job.
 
 ### Tax, pension and the 30% ruling
 
 - A severance payment is taxed as a special remuneration (*bijzondere beloning*). Tax is withheld at a high rate, on a high salary usually the top rate of tax on income from work (box 1), and settled in your annual return. So compare offers gross but plan your budget net.
 - The payment counts as income in the year you receive it. If your income will be lower next year, for example on WW or after you leave the country, moving the payment to January may reduce the tax. Check this with a tax adviser.
 - Your accrued pension rights stay yours when you're dismissed or leave the country. Partner's pension cover in case of your death usually ends with the contract or soon after, so check with your pension fund and consider private insurance for the transition period.
-- The 30% ruling ends with the contract, but if your new job starts within 3 months, you can usually keep it. Check with a tax adviser: keeping the ruling can be worth more than an extra month's payout and gives you an argument for a later end date.
+- Changing employers? Check the separate [tax rules](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/ik-kom-in-nederland-werken-30-procent-regeling-aanvragen). Outside a qualifying group, you generally need to start within three months and apply with the new employer.
 - The collective health insurance discount through your employer ends with the contract, but the insurance continues. Check the terms with your insurer.
 
 ## Section 10. Sick leave and layoffs
@@ -940,25 +940,25 @@ Sick leave protects you from dismissal only in some cases. The order of events d
 - Your GP (*huisarts*) treats you and refers you to specialists but doesn't write notes for your employer, and sick leave needs no note.
 - A company doctor (*bedrijfsarts*), whom the company hires through an occupational health service (*Arbodienst*), assesses your fitness for work. The company doctor tells the employer only the prognosis and your limitations, never the diagnosis, and must by law be independent. But the company pays them, and the occupational health service has a long-term contract with it, so ask for a written report after each consultation and keep your own notes of what you said.
 - If you disagree with the company doctor, ask for a second opinion from another company doctor or a UWV expert opinion (*deskundigenoordeel*).
-- For the first 2 years the employer pays at least 70% of your salary, and contracts often give 100% in the first year.
-- Reintegration follows the Gatekeeper Improvement Act (*Wet verbetering Poortwachter*): by week 6 the company doctor writes a problem analysis, by week 8 you and your employer sign a return-to-work plan (*plan van aanpak*), and regular evaluations follow. If after a year you can't return to your own job, the second track (*tweede spoor*) begins: the search for work outside the company.
+- The statutory starting point is 70% of wages up to the statutory cap for up to 104 weeks, with a minimum wage floor in year one. Check your CAO and contract for top-ups.
+- For prolonged illness, expect a problem analysis around week 6 and a joint plan within two weeks of that. If there’s no realistic prospect of a lasting return internally, discuss work with another employer (*tweede spoor*).
 
 ### When sick leave protects you
 
-During the first 2 years of illness, [the employer can't dismiss you through the UWV](https://ondernemenmetpersoneel.nl/ontslaan/ontslagredenen/zieke-werknemer-ontslaan-mag-dat). The exceptions depend on when you fell ill and how the job ends:
+During the first 2 years of illness, [the employer can't dismiss you through the UWV](https://www.rijksoverheid.nl/themas/werk/geboorteverlof-en-partnerverlof/geboorteverlof-voor-partners/vraag-en-antwoord/ontslag/mag-ik-worden-ontslagen-als-ik-ziek-of-arbeidsongeschikt-ben). The exceptions depend on when you fell ill and how the job ends:
 
 | Situation | Protected? |
 |---|---|
 | You fell ill before the UWV received the application | ✅ Yes, the UWV will refuse or postpone |
-| You fell ill after the UWV received the application | 🚩 [No](https://www.mkbservicedesk.nl/personeel/ontslag/het-opzegverbod-alle-situaties-en-uitzonderingen) |
-| You fell ill after the application, the UWV refused, and the company goes to court | 🚩 No. [The Supreme Court ruled in 2022](https://www.hrpraktijk.nl/juridisch/ontslag/hoge-raad-ziekmelding-na-ontslagaanvraag-staat-niet-in-de-weg-aan-ontbinding-arbeidsovereenkomst/) that the exception applies in court too |
+| You fell ill after the UWV received the application | 🚩 [No](https://wetten.overheid.nl/BWBR0005290/) |
+| You fell ill after the application, the UWV refused, and the company goes to court | 🚩 No. [The Supreme Court ruled in 2022](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2022%3A276) that the exception applies in court too |
 | You fell ill before the application, but the illness is expected to end within 4 weeks of the UWV decision | 🚩 No, the UWV can grant the permit, but the company can give notice only after you recover |
 | The company closes its business entirely | 🚩 No |
 | You sign a VSO | 🚩 No, you're agreeing yourself |
 
 ### If you're ill on the last day of your contract
 
-If your contract ends while you're still ill, the employer stops paying your salary. You aren't entitled to WW because you can't work, so the UWV pays sickness benefit (*Ziektewet*). But if you agreed to end the contract while ill, the UWV may decide you gave up your salary voluntarily and cut the benefit. So sign a VSO on sick leave only with a lawyer, and only with a clause on what happens if you're ill on the end date.
+If you’re still unable to work when your contract expires, check eligibility for *Ziektewet*. [Signing a VSO while ill](https://www.uwv.nl/nl/ontslag/ontslag-tijdens-ziekte) could leave you without sickness benefit or WW.
 
 ### How sick leave affects a layoff
 
@@ -970,7 +970,7 @@ Burnout during a reorganisation is a common and genuine reason for sick leave. I
 
 ## Section 11. The kennismigrant visa
 
-When you lose your job, you get a job-search period before you have to leave the country. From 2026-05-22 [its length depends on how long you've held your residence permit](https://www.everaert.nl/zoekperiode-kennismigranten-verlengd/): up to 3 months if under two years and up to 6 months if two years or more. The 6 months apply if you became unemployed on or after 2026-05-22.
+When you lose your job, you get a job-search period before you have to leave the country. From 2026-05-22 [its length depends on how long you've held your residence permit](https://ind.nl/nl/verblijfsvergunningen/werken/kennismigrant): up to 3 months if under two years and up to 6 months if two years or more. The 6 months apply if you became unemployed on or after 2026-05-22.
 
 ### How the search period works
 
@@ -981,8 +981,8 @@ When you lose your job, you get a job-search period before you have to leave the
 
 ### A new job
 
-- Your new employer must be a recognised sponsor (*erkend referent*, listed in [the IND register](https://ind.nl/nl/openbaar-register-erkende-referenten)), and your salary must be above the highly skilled migrant (*kennismigrant*) threshold: in 2026 EUR 5,942 gross a month if you're 30 or older and EUR 4,357 if you're under 30.
-- Your new sponsor submits a change-of-employer application to the IND. Ask them from which day you can start work.
+- Check the [IND sponsor register](https://ind.nl/nl/openbaar-register-erkende-referenten). Standard 2026 gross monthly thresholds excluding holiday pay are €5,942 from age 30 and €4,357 under 30. A reduced threshold can apply.
+- Ask the new sponsor to confirm the IND notification, whether a new application is needed and when you may start.
 - Check the sponsor in advance, because a company still "in the process" of getting the status is a risk for you. [Questions for the Recruiter](/articles/recruiter-guide-en) lists what to ask.
 
 ### Other ways to stay
@@ -990,7 +990,7 @@ When you lose your job, you get a job-search period before you have to leave the
 - Permanent residence or a Dutch passport removes the search-period limit. If you're close to 5 years, the contract end date can decide a lot, so discuss it with an immigration lawyer.
 - If your partner works in the Netherlands or has their own residence permit, check whether you can switch to a residence permit as their partner, which can take the time pressure off.
 - If you graduated in recent years from a Dutch university or a top-ranked university abroad, you may be entitled to a separate orientation year for graduates (*zoekjaar hoogopgeleiden*). Check the conditions on the IND website.
-- Since 2026-05-22 an EU Blue Card has the same search period, 3 or 6 months, so switching to one doesn't extend it.
+- Check the rules for an EU Blue Card separately before switching permits.
 - You can also start your own business, on a residence permit for the self-employed or, for US citizens, under the DAFT (Dutch-American Friendship Treaty). Both routes take preparation and time.
 
 ### What this means for negotiations
@@ -1002,8 +1002,8 @@ Do the visa maths before you agree to change the contract end date, because an o
 On a temporary contract your main question is whether the company will renew it. The law protects you less than on a permanent contract, but it still sets rules, and companies break them:
 
 - Under the duty to give notice of renewal (*aanzegplicht*), the company must tell you in writing one month before a temporary contract of 6 months or more ends whether it will renew it and on what terms. If it doesn't, it owes you compensation for missing notice (*aanzegvergoeding*) of up to one month's salary, and if it tells you late, an amount in proportion to the delay. You must claim within 3 months of the breach.
-- Under the chain rule (*ketenregeling*), the next contract becomes permanent after 3 temporary contracts or 3 years on temporary contracts. A gap of more than 6 months resets the chain, and some companies exploit that: they let you go and hire you again six months later. A contract through an agency for the same work at the same client often counts as a link in the chain too.
-- A probation period (*proeftijd*) is valid only if it's in writing. A contract of 6 months or less can't have one, a contract longer than 6 months but shorter than 2 years can have at most one month, and a contract of 2 years or more or a permanent contract at most two months. A second probation period with the same employer is invalid unless the new job clearly needs different skills or responsibilities, and then a dismissal "during probation" is invalid too.
+- Under the chain rule (*ketenregeling*), successive temporary contracts generally become permanent on the fourth contract or as soon as the chain exceeds three years. Gaps over six months usually break the chain. Check the CAO for exceptions.
+- A probation period (*proeftijd*) is valid only if it's in writing. A contract of 6 months or less can't have one, a contract longer than 6 months but shorter than 2 years can have at most one month, and a contract of 2 years or more or a permanent contract at most two months. A second probation period with the same employer is invalid unless the new job clearly needs different skills or responsibilities, and then a dismissal "during probation" is invalid too. Check for CAO exceptions to the one-month limit.
 - During probation the company can dismiss you without a reason, but if you ask, it must give the reason in writing. The reason can't be discriminatory, such as pregnancy, illness or origin.
 - A non-compete clause (*concurrentiebeding*) in a temporary contract is invalid unless the contract itself justifies it in writing with a substantial business interest (*zwaarwegend bedrijfsbelang*).
 - You're owed statutory severance (*transitievergoeding*) from the first day of work, also when the employer doesn't renew a temporary contract.
@@ -1027,7 +1027,7 @@ In the Netherlands you win a fight with your employer through documents and proc
 
 ### Request your personal data under the GDPR
 
-Under Article 15 of the GDPR (AVG in the Netherlands), you can request all the data held about you without giving a reason: your personnel file, HR's notes and correspondence that mentions you. [The company must answer within one month](https://www.rendement.nl/algemene-verordening-gegevensbescherming-avg/nieuws/organisaties-weigeren-verzoeken-om-inzage-persoonsgegevens.html), or within three months in complex cases.
+Under [GDPR Articles 12 and 15](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), ask for your personal data, including data in reviews, notes and emails. The company generally has one month to respond. It can extend by up to two more months for complexity or volume if it tells you why within the first month.
 
 Send HR and the data protection officer (DPO) a request such as this one:
 
@@ -1035,7 +1035,7 @@ Send HR and the data protection officer (DPO) a request such as this one:
 >
 > I request a copy of all my personal data processed by [company], including my personnel file, assessments and reviews, notes by HR and managers, correspondence by email, Slack and Teams in which I'm mentioned, and documents related to the reorganisation and to the decision on my possible dismissal. I also request information on the purposes of the processing, the recipients of the data and the retention period. I expect your reply within one month, as Article 12 GDPR requires.
 
-- The company redacts other people's data, and it may withhold internal legal advice: [the Supreme Court dealt with such a case in 2024](https://uitspraken.rechtspraak.nl/api/pdfdownload/ECLI_NL_HR_2024_1372).
+- Other people’s rights matter. [The EU Court of Justice](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0487) says extracts or whole documents may be needed to make the data intelligible. You don’t automatically get the whole file.
 - If the company doesn't answer or answers incompletely, you can complain to the Dutch Data Protection Authority (*Autoriteit Persoonsgegevens*) or apply to a court.
 - The answer often shows how long the company has been preparing the dismissal, when and why it put you on the list and what it wrote about you, which is a strong argument in negotiations.
 - Send the request early, because the month the company has to reply can eat up the whole negotiation period.
@@ -1048,7 +1048,7 @@ Send HR and the data protection officer (DPO) a request such as this one:
 
 ### External channels
 
-- Under the Working Conditions Act (*Arbowet*), the employer must [have a policy against psychosocial workload](https://www.awvn.nl/ongewenst-gedrag/), covering harassment, intimidation, discrimination and excessive workload. The Labour Authority can investigate the company, demand corrections or fine it. The inspectorate won't resolve your individual case, but it puts pressure on the company, and you can report to it anonymously.
+- Under the Working Conditions Act (*Arbowet*), the employer must [have a policy against psychosocial workload](https://www.arboportaal.nl/), covering harassment, intimidation, discrimination and excessive workload. The Labour Authority can investigate the company, demand corrections or fine it. The inspectorate won't resolve your individual case, but it puts pressure on the company, and you can report to it anonymously.
 - The Whistleblowers Authority (*Huis voor Klokkenluiders*) takes reports of serious wrongdoing in the public interest, and before you report you can get confidential advice there for free. The Whistleblower Protection Act (*Wet bescherming klokkenluiders*) prohibits retaliation for a report made in good faith.
 - If the selection for the layoff shows signs of discrimination, turn to the Netherlands Institute for Human Rights (*College voor de Rechten van de Mens*). It's free, and you don't need a lawyer.
 - Union membership (FNV, CNV, De Unie) includes legal help, but not for conflicts that started before you joined. CNV also has a 3-month waiting period; under its terms, FNV has none. So join before a conflict starts. Unions also negotiate the social plan (*sociaal plan*).
@@ -1070,7 +1070,7 @@ Send HR and the data protection officer (DPO) a request such as this one:
 
 ## Section 14. The company's legal risks
 
-A layoff in the Netherlands goes through a chain of mandatory steps: the OR's advice, the WMCO notification, the waiting month, a UWV permit with the right selection order (*afspiegeling*) and a real redeployment effort (*herplaatsing*), and the ban on rehiring for the same job. Every skipped or badly done step gives the employee the right to go to court.
+Check which rules apply to your route. A VSO, a contested redundancy and a collective layoff can overlap, but each raises different questions.
 
 Few cases reach court, because the company and its lawyers know a court case may cost more than a generous settlement now. Your move builds on that calculation:
 
@@ -1084,19 +1084,19 @@ WMCO breaches and rehiring for the same job cost the company most, because they 
 
 | Company mistake | What a court can do | What you need to show | Your deadline |
 |---|---|---|---|
-| No WMCO notification, no union consultation, waiting month not observed | [Annul both the dismissal and a signed VSO](https://www.awvn.nl/reorganiseren/hr-van-a-tot-z/wet-melding-collectief-ontslag/). You're employed again and the company owes salary for the whole period | 20+ dismissals within 3 months in one UWV region, VSOs included, and the breach of procedure | 6 months after the dismissal or the VSO signing |
-| A VSO signed during the waiting month | The same: [a VSO can't be concluded during that month either](https://www.uwv.nl/werkgevers/werkgever-en-ontslag/ik-wil-ontslag-aanvragen/detail/collectief-ontslag) | The date the UWV notification was complete and the date of signing | 6 months after signing |
-| Someone else hired for the same work within 26 weeks of the dismissal, without offering it to you | [Reinstate you or award fair compensation (*billijke vergoeding*)](https://www.uwv.nl/nl/ontslag/opnieuw-in-dienst) | The vacancy or the new hire with the same tasks | 2 months after the 26 weeks end |
+| No WMCO notification, no union consultation, waiting month not observed | Ask the court for annulment or fair compensation under Article 7 WMCO. Check statutory exceptions. | 20+ dismissals within 3 months in one UWV region, VSOs included, and the breach of procedure | 2 months from when you could reasonably have known of the breach, at most 6 months from notice or conclusion of the VSO |
+| A VSO signed during the waiting month | Ask the court for annulment or fair compensation under Article 7 WMCO. Check statutory exceptions. | The date the UWV notification was complete and the date of signing | 2 months from when you could reasonably have known of the breach, at most 6 months from notice or conclusion of the VSO |
+| Same work assigned to someone else within 26 weeks of notice in breach of the rehiring rule | Ask for annulment or fair compensation under 7:681 BW after notice | The vacancy or the new hire with the same tasks | 2 months from actual or reasonably possible discovery, at most 2 months after the 26 weeks expire |
 | The work moved to another group company and the people were laid off | Find a transfer of undertaking (*overgang van onderneming*): your contract moves to the new employer, and dismissal because of the transfer is prohibited | The same work, clients, contracts or revenue at another group company | Talk to your lawyer immediately |
 | Wrong selection order: the wrong pool of interchangeable positions (*uitwisselbare functies*), a "unique" role that isn't unique | At the UWV: refusal of the permit. After a permit, the court (subdistrict court, *kantonrechter*) can reinstate the employee or award fair compensation | Who else does the same work, their age and service | UWV objection about 2 weeks; court 2 months after the contract ends |
 | No real redeployment effort, including across the group | The same as for a wrong selection order | Open group vacancies you qualified for | The same |
-| A weak or artificial economic case | UWV refusal; after a permit, reinstatement or fair compensation. The court treats false information in the application as serious culpability (*ernstig verwijtbaar*) | That the work continues under another name or moves to contractors, or that transfer prices created the loss | The same |
+| A weak or artificial economic case | UWV refusal or a court challenge after dismissal | That the work continues under another name or moves to contractors, or that transfer prices created the loss | The same |
 | Selecting people who complained or criticised | Annul the dismissal or award fair compensation for prohibited retaliation | The timeline: the complaint, then your name on the list | 2 months after the contract ends |
-| Dismissing an OR member or candidate without the court's consent | Annul the dismissal | Your OR status | 2 months after the contract ends |
+| Notice in breach of OR protections | Ask the court for annulment | OR status, dates and grounds | 2 months after the contract ends |
 | Notice period not observed | Salary for the missing period | The dates | 2 months after the contract ends |
-| Reorganisation without the OR's advice or against it | The OR can appeal the decision to the Enterprise Chamber ([*Ondernemingskamer*](https://www.dirkzwager.nl/kennis/artikelen/roadmap-reorganisatie-3-het-beroepsrecht-van-de-ondernemingsraad)), which can order the consequences reversed. The UWV won't process applications without completed advice | How the advice procedure went | For the OR, 1 month after being told of the decision |
+| Reorganisation without the OR's advice or against it | The OR can challenge the decision before the Enterprise Chamber under Article 26 WOR | How the advice procedure went | For the OR, 1 month after being told of the decision |
 
-The deadline for a court claim is [a strict limitation period (*vervaltermijn*)](https://www.hrpraktijk.nl/juridisch/wet-en-regelgeving/checklist-wwz-procestermijnen/). A letter doesn't interrupt it and it can't be extended, so missing it by one day loses you the right.
+The deadline for a court claim is [a strict limitation period (*vervaltermijn*)](https://wetten.overheid.nl/BWBR0005290/). A letter doesn't interrupt it and it can't be extended, so missing it by one day loses you the right.
 
 ### What a court can do
 
@@ -1104,7 +1104,7 @@ When a layoff is unlawful, the court can annul the dismissal, order the contract
 
 #### Annulment (*vernietiging*)
 
-The court annuls the dismissal if the company broke a mandatory rule: the WMCO, a dismissal ban (*opzegverbod*) or the permit requirement. The contract then counts as never having ended, and the company owes salary for the whole period. For late payment the law allows an increase of up to 50% plus interest.
+If the court annuls the dismissal, the contract is treated as continuing. Claim back pay and interest. The statutory increase for late wages can reach 50%, but the court can reduce it.
 
 #### Reinstatement (*herstel*)
 
@@ -1112,7 +1112,7 @@ Sometimes the UWV wrongly grants a permit, because of a wrong selection order, n
 
 #### Fair compensation
 
-The court awards fair compensation as money in place of reinstatement, or as compensation for the employer's serious culpability. There's no formula, and the court weighs the circumstances, [including the New Hairstyle criteria](https://www.dirkzwager.nl/kennis/artikelen/billijke-vergoeding/). It looks at how much longer you'd probably have worked there, how much income you'll lose while job-hunting, how serious the breach was and what you've already received, including the statutory severance (*transitievergoeding*). For a highly skilled migrant (*kennismigrant*), courts also weigh the risk of losing the residence permit, and that risk increases the damage.
+The court awards fair compensation as money in place of reinstatement, or as compensation for the employer's serious culpability. There's no formula, and the court weighs the circumstances, [including the New Hairstyle criteria](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2017%3A1187). It looks at how much longer you'd probably have worked there, how much income you'll lose while job-hunting, how serious the breach was and what you've already received, including the statutory severance (*transitievergoeding*). For a highly skilled migrant (*kennismigrant*), courts also weigh the risk of losing the residence permit, and that risk increases the damage.
 
 ### Deadlines and the course of a case
 
@@ -1121,10 +1121,10 @@ The court awards fair compensation as money in place of reinstatement, or as com
 | Objection to the UWV | About 2 weeks after the UWV letter |
 | Creditor objection in a legal demerger (*splitsing*) | 1 month after the announcement |
 | OR appeal to the Enterprise Chamber | 1 month after being told of the decision |
-| Claim for a WMCO breach | 6 months after the dismissal or the VSO signing |
+| Claim for a WMCO breach | 2 months from when you could reasonably have known of the breach, at most 6 months from notice or conclusion of the VSO |
 | Court claim after a UWV-permit dismissal | 2 months after the contract ends |
 | Claim for statutory severance | 3 months after the contract ends |
-| Claim over rehiring for your job | 2 months after the 26 weeks end |
+| Claim over rehiring for your job | 2 months from actual or reasonably possible discovery, at most 2 months after the 26 weeks expire |
 | Hearing in court | Usually several months |
 | Appeal | More months; the first-instance ruling may change |
 
@@ -1138,7 +1138,7 @@ A good settlement costs the company slightly less than its best alternative plus
 
 | What to count | Why the company pays for it |
 |---|---|
-| Statutory severance (*transitievergoeding*) | The legal minimum on every route except your own resignation |
+| Statutory severance (*transitievergoeding*) | Usually due after a UWV dismissal. Negotiate the amount in a VSO. |
 | Salary during the UWV or court procedure | While the procedure runs, the contract continues and salary is paid |
 | Notice period | Paid in any case |
 | The company's lawyers | A UWV or court procedure costs the company dozens of lawyer hours |
@@ -1161,7 +1161,7 @@ The inputs: a salary of EUR 8,000 gross a month, EUR 8,640 with holiday allowanc
 | Item | Calculation | Cost to the company, EUR |
 |---|---|---|
 | Statutory severance | 8,640 / 3 x 3 years | 8,640 |
-| Extra salary: the WMCO waiting month and a UWV procedure in place of a quick VSO | about 2 months x 8,640 | 17,280 |
+| Assumed extra time on payroll compared with a quick VSO. The WMCO wait and UWV review can overlap. | about 2 months x 8,640 | 17,280 |
 | The company's lawyers for the UWV and court | Assumption | 10,000 |
 | Risk of fair compensation over a disputed selection order (*afspiegeling*) | 20% x 6 months (51,840) | 10,368 |
 | Risk of WMCO annulment with a year's pay and the increase | 10% x 12 months x 1.5 (155,520) | 15,552 |
@@ -1171,7 +1171,7 @@ The company's first offer often equals the statutory severance (EUR 8,640). EUR 
 
 ### A conservative case
 
-A careful company notified the UWV under the WMCO in advance, consulted the OR and got the selection order right. Then the risks are gone, and only the unavoidable costs remain:
+Now assume the company followed the procedure. Leave disputed claims out of this example.
 
 | Item | Calculation | Cost to the company, EUR |
 |---|---|---|
@@ -1180,21 +1180,21 @@ A careful company notified the UWV under the WMCO in advance, consulted the OR a
 | Salary during the procedure, if you're released from work | 0 to 2 months x 8,640 | 0 to 17,280 |
 | **Expected cost to the company** | | **about 18,600 to 35,900** |
 
-In this case a reasonable target is 2 to 4 times the statutory severance, not seven. An amount closer to EUR 61,800 is realistic only if you and your lawyer have found specific mistakes in the procedure.
+In this example the total comes to roughly two to four times statutory severance. That’s the employer’s estimated cost, not a prediction of your offer.
 
 ### How to read the calculation
 
-The company pays the unavoidable costs from the conservative case every time, even after a flawless procedure, so any employee can rely on them. The risks work only with facts: 20% with no specific mistake in the selection order is a bluff, and the company's lawyer will see it. The risks that undo the dismissal cost most: one real WMCO argument can outweigh five weak ones.
+Replace the assumptions with your own figures. The company may use in-house lawyers and you may keep working. If you have no evidence of a selection error, putting a 20% probability on it is a bluff.
 
 You pay too, in lawyer's fees, time, stress and the risk of losing, so the final amount is usually below the full cost to the company. Aim for the middle of the zone between the first offer and the cost to the company as the facts of your case put it.
 
 ### Market benchmarks
 
-The legal minimum is statutory severance: one third of a monthly salary per year worked. One legal website [cites an average](https://webwoordenboek.nl/kenniscentrum/heb-ik-recht-op-transitievergoeding-bij-vaststellingsovereenkomst) of about 0.57 of a monthly salary per year worked in a VSO, but gives no data or date, so treat it as a rough and possibly dated benchmark.
+Start with the statutory calculation as a negotiating benchmark. A VSO has no automatic severance floor.
 
 In my experience and that of people I know, with one to five years of service companies in large layoffs often offer about 6 months' salary in total. I have no data behind this number, and it depends on length of service. After one year, 3 months can be a fair offer if the procedure has no weak spots. With a few years of service and a rushed procedure, 3 months is a lowball first offer, made in the hope that you won't negotiate. With long service the benchmark changes: after 18 years the statutory severance alone equals 6 months' salary, so compare the offer with the statutory severance and count how many months the company adds on top.
 
-The old subdistrict court formula A x B x C (*kantonrechtersformule*: weighted years of service x salary x correction factor) has been formally abolished but [is still used as a benchmark](https://www.rocketlawyer.com/nl/nl/personeel/ontslag-geven/rechtwijzer/verschillende-berekenmethodes-ontslagvergoeding) in negotiations. C = 1 means a neutral case, and C goes above 1 when the employer is at fault.
+The old subdistrict court formula A x B x C (*kantonrechtersformule*: weighted years of service x salary x correction factor) has been formally abolished but is still used as a benchmark in negotiations. C = 1 means a neutral case, and C goes above 1 when the employer is at fault.
 
 With short service, count in months of salary: with 3 years of service, statutory severance is one month's pay, and a reasonable negotiation covers several months on top for the procedure time, the risks and the visa.
 
@@ -1224,7 +1224,7 @@ WMCO, OR and selection-order risks affect everyone being laid off at once. If te
 
 #### 4. Protect your leverage in the agreement
 
-A signed VSO with a full waiver of claims usually closes most of the risks, so agree on protections before you sign. The 26-week rehiring rule (Section 14) applies only to dismissal with a UWV permit. A VSO can recreate it by contract: a top-up or a right of first refusal if the role reopens within 26 weeks.
+A broad waiver can close off claims. The statutory rehiring rule doesn’t cover a VSO. Negotiate a first offer or an extra payment if the role reopens.
 
 WMCO annulment also covers a VSO signed in breach, so if in doubt, check the dates with your lawyer. Put your arguments on the table before you sign: after signing and the 14-day period (Section 8) only narrow grounds remain.
 
@@ -1237,8 +1237,8 @@ If you were dismissed through the UWV, watch the company's and the group's vacan
 1. At the HR meeting, listen, take the written offer, and sign and promise nothing. Say: "Thank you, I'll review this with my lawyer."
 2. Build your position: send the GDPR request and written questions to HR, calculate the money and deadlines, and draw up the company's risk map.
 3. Have your lawyer send the counteroffer, in writing and with arguments: from a lawyer it carries more weight.
-4. Negotiations usually take 2 to 4 rounds. The company almost always improves its first offer, and the final amount is often well above the starting one.
-5. If the money hits a ceiling, negotiate the whole package: the end date, garden leave (*vrijstelling van werk*), the bonus, the lawyer's fee and the reference. [Practitioners note](https://www.bruto-netto.nl/vaststellingsovereenkomst-onderhandelen-ontslagvergoeding/) that negotiating several items often yields more than one amount.
+4. Leave room for another round. Decide in advance which terms you can trade.
+5. If the money hits a ceiling, negotiate the whole package: the end date, garden leave (*vrijstelling van werk*), the bonus, the lawyer's fee and the reference.
 6. Check the final text: WW-proof, the end date, the payment deadline, the waiver of claims, confidentiality and a mutual non-disparagement clause.
 7. Sign the agreement, and remember the 14 days to cancel (Section 8).
 
@@ -1257,12 +1257,12 @@ If you were dismissed through the UWV, watch the company's and the group's vacan
 The move works against a company that's in a hurry and skimping on lawyers. Against a careful reorganisation it gets you only the unavoidable costs: build that outcome into your calculation from the start.
 
 - Good company lawyers close the risks in advance: a large company will probably file the WMCO notification, run the OR advice procedure and wait the month. That leaves the selection order, redeployment and the business case, which are weaker arguments and need facts.
-- Courts respect the decision to reorganise: they check whether the procedure was lawful, not whether closing a business line is sensible. In August 2026 the Enterprise Chamber ([*Ondernemingskamer*](https://www.dutchitchannel.nl/news/762291/ondernemingskamer-keurt-reorganisatie-amazon-goed)) rejected an OR's appeal against Amazon's reorganisation, despite disputed economics.
+- Disagreeing with the strategy alone won’t win a case. Test the evidence for the job cuts, selection and redeployment.
 - In practice courts rarely reinstate and more often award money, and fair compensation is unpredictable and can be modest.
 - If your role truly has no equivalent, the selection order doesn't apply to it and the selection-order argument won't work.
 - A threat without facts, or a missed deadline, shows you have no leverage, and later offers get worse.
 - You pay too: your lawyer's fee if no union or insurance covers it, months of uncertainty and, if you refuse the VSO, the risk of ending up with only the legal minimum.
-- The deadlines are strict limitation periods: 2 months for most claims and 6 months under the WMCO (Section 14). Once you miss one, the threat of a claim is worth nothing.
+- Missing a court deadline can kill your claim. Check both WMCO deadlines in Section 14.
 
 The company pays for the risk that you and your lawyer have calculated and shown: the more precisely you name the procedure's weak points and what each costs, the more it costs the company not to settle.
 
@@ -1310,7 +1310,7 @@ Take these steps before your first conversation with HR: your access may be cut 
 - [ ] Check the final settlement: holiday allowance, untaken days, bonus
 - [ ] Watch your former employer's and the group's vacancies for your role for 26 weeks
 - [ ] Note the end date of your visa job-search period
-- [ ] Put every deadline in your calendar: 2 months, 3 months, 6 months under the WMCO
+- [ ] Calendar the earliest applicable deadline for each claim (Section 14)
 
 ## Where to get help
 
@@ -1352,7 +1352,7 @@ Take these steps before your first conversation with HR: your access may be cut 
 | 7:670b BW | 14 days to cancel a termination agreement. |
 | 7:672 BW | Notice periods. |
 | 7:673 BW | *Transitievergoeding*: the minimum severance payment for dismissal at the employer's initiative. |
-| 7:682 BW | If a dismissal permit was wrongly granted, the court reinstates the contract or awards a *billijke vergoeding*. The article also sets the rule on rehiring within 26 weeks. |
+| 7:681–682 BW | After notice, check 681 for breach of the rehiring rule and 682 for reinstatement after an unjustified redundancy. |
 | 7:686a BW | Claim deadline: 2 months for most claims, 3 months for the transitievergoeding. These are strict limitation periods (*vervaltermijn*). |
 
 ### Free speech and protection against retaliation
@@ -1367,9 +1367,9 @@ Take these steps before your first conversation with HR: your access may be cut 
 
 | Article | What it says |
 |---|---|
-| 2:216 BW | Before a B.V. pays out to shareholders, the board checks that the company can still pay its debts after the distribution. Otherwise the directors are personally liable. |
-| 2:334a BW onwards | In a legal demerger (*splitsing*, *afsplitsing*), creditors can object, and after the demerger both companies are jointly liable for the debts. |
-| 2:403 BW | Under a 403 declaration, the parent company is liable for a subsidiary's debts, and the subsidiary may skip publishing full accounts. |
+| 2:216 BW | Directors who knew or should reasonably have foreseen that the B.V. would be unable to pay due debts may be liable for the resulting shortfall (2:216 BW). |
+| 2:334a BW onwards | Creditors can object within a month of the announcement. Liability for pre-existing debts depends on divisibility, allocation and net assets under Article 2:334t BW. |
+| 2:403–404 BW | Check the declaration’s scope, withdrawal and residual liability for contractual debts. |
 
 ### Burgerlijk Wetboek Boek 3
 
@@ -1377,7 +1377,7 @@ Article 3:45 BW (*actio pauliana*) lets you challenge transactions that harm cre
 
 ### Wet melding collectief ontslag (WMCO)
 
-If a company dismisses 20 or more people within 3 months in one UWV region, it must notify the UWV and the unions and wait a month. If it breaches this rule, you have 6 months to annul the dismissal and the VSO.
+The [WMCO](https://wetten.overheid.nl/BWBR0003026/) applies when one employer plans at least 20 redundancies for economic reasons in one UWV work region within three months. Article 7 gives you 2 months from when you could reasonably have known of the breach, at most 6 months from notice or conclusion of the VSO.
 
 ### Wet op de ondernemingsraden (WOR)
 
@@ -1394,7 +1394,7 @@ The Unemployment Insurance Act (*Werkloosheidswet*) sets the amount and duration
 
 ### Algemene verordening gegevensbescherming (AVG / GDPR)
 
-Article 15 of the AVG gives the right to request all your personal data, including your personnel file and HR's notes.
+Article 15 covers personal data in HR records. See Section 13 for limits.
 
 ## Appendix 2. Glossary
 
@@ -1469,7 +1469,7 @@ Article 15 of the AVG gives the right to request all your personal data, includi
 | Turbo-clausule | The right to leave before the end date and receive part of the remaining salary. |
 | Vakantiegeld | Holiday allowance, 8% of annual salary. |
 | Vrijstelling van werk | Release from work on full pay (garden leave). |
-| Werkgeversverklaring | The employer's statement you need to apply for WW. |
+| Werkgeversverklaring | Employer statement of employment and income. |
 
 ### Corporate structure
 
@@ -1513,73 +1513,20 @@ Article 15 of the AVG gives the right to request all your personal data, includi
 
 ## Sources
 
-### Procedure and collective redundancy
-
-- [Ontslagregeling: the selection order and its exceptions](https://wetten.overheid.nl/BWBR0036599/)
-- [NOvA: lawyers' code of conduct, rule 27](https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur/de-advocaat-de-1)
-- [UWV: the PD U1 form for work in another EU country](https://www.uwv.nl/en/individuals/forms/pdu1-form)
-- [UWV: collective redundancy and the waiting month](https://www.uwv.nl/werkgevers/werkgever-en-ontslag/ik-wil-ontslag-aanvragen/detail/collectief-ontslag)
-- [Ondernemersplein: rules for collective redundancy](https://ondernemersplein.overheid.nl/regels-voor-collectief-ontslag/)
-- [KHN: the WMCO and the waiting month](https://khn.nl/kennis/collectief-ontslag-om-bedrijfseconomische-redenen-hoe-zit-dat)
-- [AWVN: the WMCO without a CAO](https://www.awvn.nl/reorganiseren/blog/wmco-van-toepassing/)
-- [AWVN: the WMCO and annulling dismissals and agreements](https://www.awvn.nl/reorganiseren/hr-van-a-tot-z/wet-melding-collectief-ontslag/)
-- [Rendement: the role of the OR and the unions](https://www.rendement.nl/or-en-arbeidsvoorwaarden/nieuws/samenwerking-or-en-vakbonden-is-cruciaal.html)
-- [MKB Servicedesk: dismissal for economic reasons](https://www.mkbservicedesk.nl/personeel/ontslag/ontslag-om-bedrijfseconomische-redenen)
-- [Rocket Lawyer: steps of a UWV application](https://www.rocketlawyer.com/nl/nl/personeel/ontslag-geven/rechtwijzer/stappenplan-aanvraag-uwv-ontslagvergunning)
-- [Rocket Lawyer: dismissal after the permit](https://www.rocketlawyer.com/nl/nl/documenten/ontslag-na-ontvangst-vergunning)
-- [HR Praktijk: afspiegeling and unique roles, 2026](https://www.hrpraktijk.nl/juridisch/ontslag/afspiegelingsbeginsel-geldt-niet-bij-unieke-functies-ontslag-afdelingshoofd-was-rechtsgeldig/)
-- [UWV: rehiring for the same job within 26 weeks](https://www.uwv.nl/nl/ontslag/opnieuw-in-dienst)
-
-### Groups of companies and the OR
-
-- [Staatscourant 2020: the economic case is judged on the employer, not the group](https://zoek.officielebekendmakingen.nl/stcrt-2020-43548.pdf)
-- [Accountant.nl: layoffs in a group of companies](https://www.accountant.nl/vaktechniek/2017/3/reorganisatieontslag-in-concernverband/)
-- [AWVN: redeployment within the group](https://www.awvn.nl/reorganiseren/blog/herplaatsing-bij-ontslag-nieuwe-uitvoeringregels-uwv/)
-- [Staatscourant 2016: group service in the selection order](https://zoek.officielebekendmakingen.nl/stcrt-2016-34178.pdf)
-- [AWVN: the OR's right of advice on reorganisation](https://www.awvn.nl/medezeggenschap/awvn-werkgeverslijn/vraag-van-de-week/adviesrecht-ondernemingsraad-reorganisatie/)
-- [Rendement: when the employer doesn't set up an OR](https://www.rendement.nl/wor/nieuws/sancties-als-de-bestuurder-geen-or-instelt.html)
-- [Dirkzwager: the OR's right to appeal](https://www.dirkzwager.nl/kennis/artikelen/roadmap-reorganisatie-3-het-beroepsrecht-van-de-ondernemingsraad)
-- [Dutch IT Channel: the Ondernemingskamer and Amazon's reorganisation, ruling of August 2026](https://www.dutchitchannel.nl/news/762291/ondernemingskamer-keurt-reorganisatie-amazon-goed)
-
-### Corporate structure and creditors
-
-- [Internetconsultatie: change of legal form and employment contracts](https://internetconsultatie.nl/grensoverschrijdende_omzetting/document/933)
-- [EUR Repub: creditor objections in a demerger](https://repub.eur.nl/pub/107065/Repub-107065.pdf)
-- [Lawyrup: liability after a demerger](https://lawyrup.nl/burgerlijk_wetboek/burgerlijk-wetboek-inleiding/rechtspersonen/fusie-en-splitsing/algemene-bepalingen-splitsing-rechtspersonen/)
-- [Accountant.nl: director liability for a shareholder distribution](https://www.accountant.nl/vaktechniek/2021/3/accountantskantoor-aansprakelijk-na-advisering-over-dividendbesluit/)
-- [Dirkzwager: the 403 declaration and its withdrawal](https://www.dirkzwager.nl/kennis/artikelen/hoe-kom-ik-van-aansprakelijkheid-uit-hoofde-van-een-403-verklaring-af/)
-- [MT/Sprout: the 403 declaration in detail](https://mtsprout.nl/leiderschap/de-403-nader-verklaard)
-
-### The agreement, money and court
-
-- [AWVN: the agreement and the fictitious notice period](https://www.awvn.nl/ontslag/hr-van-a-tot-z/ontslag-met-wederzijds-goedvinden/)
-- [CMS: 14 days to cancel a VSO](https://cms.law/nl/NLD/WWZ/Wet-Werk-en-Zekerheid/Vaststellingsovereenkomst)
-- [Recordinglaw: the transitievergoeding formula](https://www.recordinglaw.com/nl/netherlands/employment-law/severance-pay/)
-- [Rendement: the 2026 transitievergoeding cap](https://www.rendement.nl/transitievergoeding/nieuws/maximale-transitievergoeding-is-in-2026--102000.html)
-- [RekenmachinePro: WW amount and duration in 2026](https://rekenmachinepro.nl/blog/ww-uitkering-hoogte-duur-berekenen/)
-- [Intro Personeel: the WW cut postponed to 2029](https://www.intropersoneel.nl/blog/prinsjesdag-2026-maatregelen-sociale-zaken-werkgelegenheid/)
-- [Webwoordenboek: the average VSO payment](https://webwoordenboek.nl/kenniscentrum/heb-ik-recht-op-transitievergoeding-bij-vaststellingsovereenkomst)
-- [Rocket Lawyer: severance calculation methods](https://www.rocketlawyer.com/nl/nl/personeel/ontslag-geven/rechtwijzer/verschillende-berekenmethodes-ontslagvergoeding)
-- [Bruto-Netto: negotiating a VSO](https://www.bruto-netto.nl/vaststellingsovereenkomst-onderhandelen-ontslagvergoeding/)
-- [HR Praktijk: procedural deadlines](https://www.hrpraktijk.nl/juridisch/wet-en-regelgeving/checklist-wwz-procestermijnen/)
-- [Dirkzwager: billijke vergoeding](https://www.dirkzwager.nl/kennis/artikelen/billijke-vergoeding/)
-
-### Illness, visa, data
-
-- [Ondernemen met personeel: dismissing a sick employee](https://ondernemenmetpersoneel.nl/ontslaan/ontslagredenen/zieke-werknemer-ontslaan-mag-dat)
-- [MKB Servicedesk: exceptions to the dismissal ban](https://www.mkbservicedesk.nl/personeel/ontslag/het-opzegverbod-alle-situaties-en-uitzonderingen)
-- [HR Praktijk: the Supreme Court on illness after the application](https://www.hrpraktijk.nl/juridisch/ontslag/hoge-raad-ziekmelding-na-ontslagaanvraag-staat-niet-in-de-weg-aan-ontbinding-arbeidsovereenkomst/)
-- [Everaert: the kennismigrant search period from May 2026](https://www.everaert.nl/zoekperiode-kennismigranten-verlengd/)
-- [IND: register of recognised sponsors](https://ind.nl/nl/openbaar-register-erkende-referenten)
-- [Dirkzwager: kennismigrant status and employer culpability](https://www.dirkzwager.nl/kennis/artikelen/verblijfsstatus-als-kennismigrant-speelt-een-rol-bij-beoordeling-of-een-werkgever-ernstig-verwijtbaar-heeft-gehandeld)
-- [AWVN: psychosocial workload](https://www.awvn.nl/ongewenst-gedrag/)
-- [Rendement: deadlines for answering a GDPR request](https://www.rendement.nl/algemene-verordening-gegevensbescherming-avg/nieuws/organisaties-weigeren-verzoeken-om-inzage-persoonsgegevens.html)
-- [Hoge Raad 2024: data access and legal advice](https://uitspraken.rechtspraak.nl/api/pdfdownload/ECLI_NL_HR_2024_1372)
-
-### Laws
-
-- [Burgerlijk Wetboek Boek 7](https://wetten.overheid.nl/BWBR0005290)
-- [Burgerlijk Wetboek Boek 2](https://wetten.overheid.nl/BWBR0003045)
+- [Burgerlijk Wetboek 2](https://wetten.overheid.nl/BWBR0003045/)
+- [Burgerlijk Wetboek 7](https://wetten.overheid.nl/BWBR0005290/)
+- [Ontslagregeling](https://wetten.overheid.nl/BWBR0036599/)
+- [WOR](https://wetten.overheid.nl/BWBR0002747/)
+- [WMCO](https://wetten.overheid.nl/BWBR0003026/)
+- [UWV · Collectief ontslag](https://www.uwv.nl/nl/ontslag/collectief-ontslag)
+- [UWV · Ontslag om bedrijfseconomische redenen](https://www.uwv.nl/assets-kai/files/93cf060c-dfea-4f04-85af-d12178c85e96/uitvoeringsregels-ontslag-om-bedrijfseconomisch-e-redenen-juli-2025.pdf)
+- [UWV · Opzegtermijn](https://www.uwv.nl/nl/ontslag/opzegtermijn)
+- [UWV · WW](https://www.uwv.nl/nl/ww/ww-aanvragen)
+- [IND · Kennismigrant](https://ind.nl/nl/verblijfsvergunningen/werken/kennismigrant)
+- [IND · 2026](https://ind.nl/nl/nieuws/leges-en-normbedragen-2026-bekend)
+- [KVK · Verklaringen](https://www.kvk.nl/deponeren/verklaringen-deponeren/)
+- [Huis voor Klokkenluiders](https://www.huisvoorklokkenluiders.nl/integriteit-bevorderen/de-meldregeling)
+- [GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
 
 ### History
 
@@ -1587,3 +1534,4 @@ Article 15 of the AVG gives the right to request all your personal data, includi
 |---------|------|-------|
 | 1.0 | 2026-11-03 | First publication: the layoff guide, the company's legal risks, group restructuring and employers' dirty tricks |
 | 1.1 | 2026-11-04 | Settlement benchmark tied to length of service, a conservative calculation, exceptions to the selection order, confidentiality of negotiations, EU work history for WW, law guide and glossary moved to appendices, editorial pass |
+| 1.2 | 2026-12-24 | Clarified court deadlines, settlements, WW, residence permits and sources. |

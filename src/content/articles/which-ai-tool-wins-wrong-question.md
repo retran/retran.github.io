@@ -9,17 +9,19 @@ ogImage: /assets/articles/which-ai-tool-wins.jpg
 
 ![](/assets/articles/which-ai-tool-wins.jpg)
 
-_Updated 2026-11-04._
+_Version 2.0, 24 December 2026._
 
 *The views expressed here are my own and do not represent the position of my employer.*
 
-Last month I watched a colleague hunt down a bug: an agent's frontend refactor had silently broken an API (application programming interface) contract two layers deeper in the backend. He ran Claude Code in one terminal pane to trace which parameter had gone missing, and VS Code in another to step through the TypeScript client that called the endpoint. Cursor was open on a second monitor, where he was already fixing the contract between the two components. That made three AI coding tools for one person on one Tuesday afternoon.
+I watched a colleague hunt down a bug one Tuesday afternoon. An agent had refactored the frontend and quietly broken an API contract two layers deeper in the backend. He used Claude Code to trace the missing parameter and VS Code to step through the TypeScript client that called the endpoint. On his second monitor, he was already fixing the mismatch in Cursor.
 
 I asked him why he didn't pick one. He looked at me as if I'd asked why he owns both a screwdriver and a hammer.
 
-Before going further, a caveat: that colleague is a senior engineer with fifteen years of experience. He knew which tool to reach for because he understood the problem deeply enough to decompose it. For the median team, three tools mean three times the context switching and no clear signal about which output to trust. The anecdotes in this article come mostly from skilled practitioners. The colleague above and the 400-line diff in Part I are my own experience. The other scenes that open sections are composites, among them the 03:14 merge, the developer in São Paulo, the Uber migration, the Amsterdam team and the board meeting. I built each one from several cases I've seen or heard about, and none of them describes one specific team. The more common failure is real too: agents produce plausible but wrong code that nobody on the team can evaluate, and Part III deals with it. The article argues for the direction the industry is taking, and today's average outcome lags behind it.
+He had fifteen years of experience. He could split the problem into pieces and knew which tool to use for each one. Give the same setup to a team that can’t tell whether the answer is right, and you’ve given them three places to look for it.
 
-One survey reports that [73% of developers use two or more AI coding tools regularly](https://ivern.ai/blog/state-of-ai-agents-developer-survey-2026) (Ivern AI, n=312, April 2026). The industry keeps asking "which one will win?", and it has asked the same question about editors before. In the 1990s the answer was going to be Visual Studio, in the 2000s Eclipse and in the 2010s VS Code. None of them won. Thirty years later, classical IDEs (integrated development environments), VS Code and Vim/Neovim coexist, because each maps to a different way of thinking about code. Terminal users don't become GUI (graphical user interface) users, and visual builders don't become keyboard users. The tools diverge because the people who use them think differently.
+The colleague and the 400-line diff in Part I come from my own experience. The other opening scenes are composites, including the 03:14 merge, the developer in São Paulo, the migration across 47 services, the Amsterdam team and the board meeting. Most of the people I learned from are experienced practitioners. Part III looks at what happens when nobody on the team can judge the code an agent produces.
+
+One survey reports that [73% of developers use two or more AI coding tools regularly](https://ivern.ai/blog/state-of-ai-agents-developer-survey-2026) (Ivern AI, n=312, April 2026). The industry keeps asking "which one will win?", and it has asked the same question about editors before. In the 1990s the answer was going to be Visual Studio, in the 2000s Eclipse and in the 2010s VS Code. None of them won. Thirty years later, classical IDEs (integrated development environments), VS Code and Vim/Neovim coexist, because each maps to a different way of thinking about code. The tools diverge because the people who use them think differently.
 
 I've built IDE features at JetBrains, shipped one of the first agentic LLM (large language model) integrations into a production IDE and built developer tooling for 1C, an enterprise platform dominant in CIS (Commonwealth of Independent States) markets. Now I work on the AI layer for Mendix Studio Pro, part of Siemens, where governance is an operational concern, not a theoretical one.
 
@@ -29,28 +31,28 @@ The question "which AI coding tool will win?" assumes that one tool can win. Non
 
 ## What This Article Argues
 
-The article backs four claims, in about twenty minutes of reading:
+Here’s the short version.
 
-- For an engineering organization, "which AI tool?" is the wrong question, because the platform is the investment. The right question is "what does our platform expose to agents, and is it governed?"
+- If you’re choosing tools for a team, start by asking what your agents can read, what they can change and who checks their work.
 - AI coding tools serve three markets: pro-dev, enterprise low-code and citizen-dev. Each serves different people with different failure modes, and AI makes each segment more capable without dissolving the boundaries between them.
-- The tools diverge while the protocols converge. MCP (Model Context Protocol), ACP (Agent Client Protocol) and A2A (Agent-to-Agent) standardize the infrastructure underneath, so your editor is becoming a preference, like your shell theme.
-- The governance gap is real and growing: [89% of enterprise organizations have had an AI-related production incident](https://qodo.ai/resources/the-ai-coding-paradox) (Qodo/Censuswide, 500 US IT engineers, March 2026). Qodo sells AI code review, so read that number as a vendor's survey; Part III discusses the sources. The tools that build governance into their architecture, where others add it as a checkbox, will capture enterprise adoption.
+- Editors are going in different directions, but they’re starting to share the plumbing. [MCP](https://modelcontextprotocol.io/specification/2025-03-26/basic/index) connects an AI application to tools and data. [ACP](https://agentclientprotocol.com/get-started/introduction) connects editors to coding agents. [A2A](https://a2a-protocol.org/v0.3.0/specification/) lets agents communicate with one another.
+- Review can fall behind as teams generate more code. In a [Qodo/Censuswide survey](https://qodo.ai/resources/the-ai-coding-paradox) of 500 US IT engineers, 89% reported an AI-related production incident at their organization. Qodo sells code review software. Part III looks at how much weight to give surveys like this.
 
 Pro-dev, enterprise low-code and citizen-dev aren't segments of one market. They're three markets that happen to share the words "developer tool" and "AI".
 
 By *vibe coding* I mean describing software in natural language and iterating on the output without writing or reading code directly.
 
-The table compares the three markets by who works in them, what AI does there and how each one fails:
+Here’s how I tell the three markets apart.
 
 | | **Pro-dev** | **Enterprise low-code** | **Citizen-dev / vibe** |
 |---|---|---|---|
 | **Who** | Software engineers | Business engineers, IT in large organizations | Non-engineers building for themselves |
-| **Core job** | Write, review, orchestrate code | Assemble validated apps on governed platforms | Describe and iterate; never see code |
-| **AI role** | Agent executes; human architects | AI guides within platform constraints | AI is the entire product |
-| **Failure mode** | Hallucinated APIs, debt, verification bottleneck | Agents know the platform's DSL (domain-specific language) poorly | Quality ceiling, invisible security risks |
+| **Core job** | Write and review code, direct agents | Build apps within platform rules | Describe the app and try it out |
+| **AI role** | Carry out tasks the engineer defines | Guide the builder through the platform | Turn a description into a working app |
+| **Failure mode** | Invented APIs, technical debt, slow reviews | Agents misunderstand the platform’s own language | Hidden security problems, hard-to-fix bugs |
 | **Examples** | Claude Code, Cursor, Neovim with agents | Mendix, OutSystems, Salesforce | Lovable, Bolt, v0 |
 
-This article covers business application development: enterprise software, SaaS (software as a service), web, mobile and internal tools. System-level engineering, such as game engines, kernels, firmware and GPU (graphics processing unit) pipelines, works in a different paradigm where AI spreads more slowly, and it needs its own article.
+I’m talking about business software, from web and mobile apps to internal tools. Game engines, kernels, firmware and GPU pipelines deserve an article of their own.
 
 ---
 
@@ -68,7 +70,7 @@ This article covers business application development: enterprise software, SaaS 
 - [Part III: The Enterprise Reality](#part-iii-the-enterprise-reality)
   - [The Governance Gap](#the-governance-gap)
   - [The Legal Layer](#the-legal-layer)
-  - [Three Scenarios](#three-scenarios)
+  - [Four Scenarios](#four-scenarios)
   - [What to Watch](#what-to-watch)
 
 ---
@@ -83,7 +85,7 @@ Now, on some days, I don't write code at all. I spend hours discussing specs wit
 
 In my own week, and in the teams I talk to that adopted agent workflows, coding dropped from about half of a senior developer's day to about a fifth. I know of no survey that measures this, so treat the numbers as my estimate. The rest of the day is review, architecture, orchestration and spec writing, so the job didn't shrink; it shifted.
 
-The shift changes what a tool has to be good at, because every IDE in history was designed for the version of the job where coding took half the day. When writing code becomes the minority of the work, a tool optimized for writing code is optimized for the minority of the work.
+That changes what I need from an editor. If I spend three hours reviewing code and one writing it, I care a lot more about how quickly I can trace a change across files.
 
 #### How the editors responded
 
@@ -105,7 +107,7 @@ Underneath all of this, three protocols are converging: MCP for tool access, ACP
 
 #### The terminal agent: a different way of working
 
-A terminal agent is a different interaction model from an IDE, even one with its UI stripped out. You describe a task, the agent executes it, and you review the git diff, accept or reject it and move on.
+With a terminal agent, I describe a task, let it run and review the changes with `git diff`. Then I decide what to keep.
 
 You have no file tree to navigate and no tabs to manage, and no syntax highlighting tempts you into editing single lines when you should be reviewing architecture. The terminal agent makes the code the agent's problem and the review yours.
 
@@ -117,7 +119,9 @@ A new workflow is emerging: the editor is open on one side for reviewing diffs a
 
 I made this switch in mid-2024. Zellij splits my terminal into panes: one for the agent session, one for the shell and one for test output. I keep Neovim open for when I need to read a file carefully or follow a call chain. The agents handle implementation, and I handle intent and verification.
 
-The new way of working made sense to me while I reviewed a 400-line diff that the agent had produced for a service migration. I caught a subtle issue: the agent had used an eventually consistent read where the business logic required strong consistency. A bug like this passes every test and fails in production under load. I'd have made the same mistake myself, because the training data says that's how you query that API. In review mode, though, I read the diff with fresh eyes and the domain constraints in my head, and I saw the bug immediately.
+I saw the difference while reviewing a 400-line change an agent had written for a service migration. The agent chose an *eventually consistent* read. In plain English, if you saved a change and immediately read it back, you might still get the old value. Our business logic needed the new value straight away.
+
+I could easily have made the same mistake writing the code myself. Reading the diff, I had the business rule in mind and spotted it immediately.
 
 I call this the shift from writing to reviewing: AI writes the code, so I can spend my time on the part that requires judgment.
 
@@ -125,7 +129,7 @@ I now spend more time writing `AGENTS.md` files and task specs than writing code
 
 #### Classic IDEs: not dead, narrowing
 
-Visual Studio and Eclipse built their advantage when writing code was the job. That job changed, and they're becoming specialists. The reason is structural: a monolithic IDE invests in being a better code editor, while a lightweight editor with an agent invests in being a better agent host. The agent updates weekly and the IDE quarterly. The agent's context is a window of a few hundred thousand tokens, a million on the largest models, and RAG (retrieval-augmented generation) can extend it, while the IDE's context is whatever fits in heap memory. So the two architectures diverge, and so do the users they serve.
+Visual Studio and Eclipse earned their place by helping developers understand and edit large projects. I think that’s becoming a specialty. When I work through an agent, I also care about how easily I can give it the right files, follow its progress and check what changed. A lightweight editor can compete on those things even if it knows less about the language.
 
 Visual Studio (the full IDE, as opposed to VS Code) shipped cloud agent sessions, custom agents defined in `.agent.md` and an enterprise MCP allowlist in April 2026. Its differentiator is a `@debugger` agent that reproduces bugs by driving live runtime execution, which is real debugging where other agents stop at static analysis. It also ships `@profiler`, `@test` and `@modernize`. This is the enterprise .NET and C++ story, and it pulls Visual Studio further away from VS Code.
 
@@ -145,9 +149,9 @@ That's the pro-dev market, one of three, and the other two took different paths.
 
 ### What AI Did to Enterprise Low-Code
 
-The low-code market made a counterintuitive move: the leading platforms opened up to external agents, where you'd expect them to compete, and reinforced the governance layer that external agents can't replicate.
+I expected low-code platforms to compete with external agents. Instead, several have opened up to them while keeping control over what an agent can change.
 
-On a metamodel platform, the metamodel works as a ready-made spec layer. An agent operating on it can't hallucinate an API that doesn't exist in the model. The platform enforces the constraints in its architecture, so they hold even when the agent never sees the documentation.
+A metamodel describes the building blocks of an app and how they fit together. An agent can read those definitions, and the platform can reject changes that break its rules.
 
 #### The pattern across all three leaders
 
@@ -159,7 +163,7 @@ Salesforce shipped Hosted MCP Servers to general availability (GA) in April 2026
 
 #### The structural advantage
 
-The metamodel is the specification. Research shows that 41.8% of agent failures trace back to gaps in the specification (Part II gives the source). That failure rate nearly disappears when the platform encodes the domain structure, the valid operations and the data relationships. The agent can't hallucinate an API that doesn't exist in the model, and it can't produce a data access pattern that violates the permission structure, because the architecture enforces the constraints.
+The metamodel is a map of what the platform understands. It spells out which objects exist, how they relate and which operations are valid. An agent can use that map instead of guessing. In Mendix, for example, [access rules](https://docs.mendix.com/refguide/access-rules/) describe what users can do with particular objects. Someone still has to check whether the rules match the business need.
 
 The agent also has fewer files to navigate. Evidence suggests that reading code, more than writing it, is the central bottleneck for agents. A Mendix or OutSystems app has hundreds of model objects where a coded app has thousands of source files, and fewer nodes mean better traversal and fewer failures from lost context.
 
@@ -187,7 +191,7 @@ So AI coding tools aren't disrupting enterprise low-code platforms; the platform
 
 ### Citizen-Dev and Vibe Coding
 
-The citizen-dev market confirmed a thesis the pro-dev community resisted for years: most people who need software don't want to write code; they want outcomes. Lovable, Bolt and v0 proved that this is a market with real revenue and real business adoption. Vibe coding delivers business results with a time to value measured in hours, where a pro-dev team measures it in sprints.
+Most people who need an internal tool would happily skip writing code. Give them a way to describe the tool and try it that afternoon, and you can see the appeal of Lovable, Bolt and v0.
 
 The whole interface is the prompt and the preview, with no editor, no file tree and no terminal. AI isn't a feature of these tools; it's the whole tool.
 
@@ -211,7 +215,7 @@ This doesn't make vibe coding tools wrong for their target segment. It means the
 
 #### The fusion team bridge
 
-Gartner popularized "fusion teams": 84% of large organizations already have them, and 63% of senior IT leaders call them "very effective" (Gartner, 2024).
+Gartner calls teams that bring business and engineering people together “fusion teams”.
 
 In a fusion team, a principal engineer defines the domain constraints and writes the spec. Business engineers build within those constraints with the low-code or vibe coding tool they prefer. External agents handle migrations, testing and cross-cutting concerns through a CLI (command-line interface) or MCP. The metamodel or the spec is the shared contract between all three.
 
@@ -225,7 +229,7 @@ A product that tries to serve all three audiences will serve none of them well, 
 
 *Three markets diverge at the user level, and shared infrastructure is forming underneath them.*
 
-The fusion team needs a coordination layer that none of the individual tools provides on its own. Someone has to govern what agents can see, what they can do and what happens when they fail. More and more often, that someone is a combination of specs, protocols and platforms, and no single person.
+Put those people on one project and a practical question comes up. Who decides what the agents can see, what they can change and what happens if they get it wrong?
 
 ### Spec-Driven Development
 
@@ -243,7 +247,7 @@ Vibe coding shows this in its purest form: prompt, iterate and prompt again, wit
 
 #### What spec-driven development is
 
-Spec-driven development (SDD) means that before the agent writes any code, you give it a written document that defines what "correct" means for the task. A user story or a Jira ticket description is too vague for this. The specification lists the constraints, the boundaries, the expected behavior, the edge cases and what the code must NOT do.
+In spec-driven development (SDD), you write down what “correct” means before the agent starts coding. A ticket can do the job if it describes the expected behavior, edge cases and boundaries. Include what must stay exactly as it is.
 
 The workflow has four steps:
 
@@ -272,7 +276,7 @@ That makes the spec more than documentation. It's the artifact the agent works f
 
 #### Context engineering as a discipline
 
-Managing what information the agent holds across long sessions is becoming an explicit engineering skill. VS Code's `/compact` command, Claude Code's `CLAUDE.md` and Cursor's `AGENTS.md` all answer the same need. The agent needs persistent context: a file that tells it how to behave in this project, which conventions to follow and which tools to use. That file isn't the spec itself. It's the *operating environment* the agent reads before it reads your spec.
+A long session can bury the one instruction that matters. I separate project rules from the task at hand. A file like `CLAUDE.md` or `AGENTS.md` can tell the agent which conventions to follow and how to run tests. The spec explains what this particular change should do.
 
 #### The model provider lock-in risk
 
@@ -280,9 +284,11 @@ The spec also survives disruption at the model provider, and most teams underest
 
 Teams that tied their workflow to one model ("we use Claude Sonnet for everything") discovered the coupling when the model changed behavior after an upgrade. A refactoring agent that produced clean, idiomatic code on Sonnet 3.5 started generating subtly different patterns on Sonnet 4.0. The tests still passed and the code was correct. But the drift in style made diffs harder to review and broke the team's sense of what their codebase looks like.
 
-A structural mitigation works where a contract can't. Specs, context files and `AGENTS.md` don't depend on any one model, because they describe the intent and leave the implementation to whichever model runs. A team with strong specs can swap providers in a day. A team with only prompt history and model-specific workarounds is locked in without knowing it, until the deprecation email arrives.
+Keep the spec and the project rules somewhere the next model can read them. When a provider retires a model, you can rerun a familiar task and compare the results. That’s harder if the important decisions are buried in someone’s chat history.
 
-The spec is the convergence layer. It makes the fusion team possible, the platform engineering layer governable and the review loop on the SCM (source control management) platform meaningful. Without it, every other convergence mechanism operates on unverified output.
+> *Added 24 December 2026.* On 18 December, [GitHub retired two models from Copilot](https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/). Some organizations also need an administrator to enable the replacements. I’d check that before scheduling a migration.
+
+A good spec gives the business team, the agent and the person reviewing the pull request the same way to judge the result.
 
 ### The SCM Platform Absorbs the Review Loop
 
@@ -301,6 +307,8 @@ In March 2026 the agentic architecture reached GA: the agent retrieves repositor
 In May 2026 GitHub added "[Fix with Copilot](https://github.blog/changelog/2026-05-19-easily-apply-copilot-code-review-feedback-with-copilot-cloud-agent/)", which turns review comments into delegated tasks: the coding agent implements the fixes, reviews its own work and updates the PR. On [2026-06-01](https://github.blog/changelog/2026-04-27-github-copilot-code-review-will-start-consuming-github-actions-minutes-on-june-1-2026/) billing moved to Actions minutes, so the review loop is now literally part of CI.
 
 The [one-click fix for failing Actions](https://github.blog/changelog/2026-05-18-one-click-fixes-for-failing-actions-with-copilot-cloud-agent/) (May 2026) lets the Copilot cloud agent investigate a failing CI job, push a fix to the branch and tag it for review. At that point a "code review tool" and a "CI bot" are the same thing.
+
+> *Added 24 December 2026.* On 15 December, [GitHub expanded Agent Merge in the cloud](https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/). It can now act on review comments and code scanning alerts. If the agent pushes another change after approval, [check your branch rules](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches). Does anyone have to review the new diff?
 
 #### GitLab: the full MR lifecycle as one agent
 
@@ -322,15 +330,15 @@ The survivors share one trait: each does something the platform reviewer can't d
 
 #### Review at the merge button
 
-Shipping faster and reviewing every PR used to pull against each other. They stop conflicting when the reviewer is a $0.25 CI job.
+Automating routine checks buys reviewers time. I’d spend it on the questions a green build can’t answer, like whether a read is allowed to return stale data.
 
 The SCM platforms keep absorbing review, CI and now the fix loop itself, and that pull is exactly why a counter-movement exists: not every team wants to live inside one vendor's platform.
 
 ### The Open-Source Undercurrent
 
-Picture a developer in São Paulo who opens a terminal, types `aider --model ollama/qwen3-coder:30b` and starts refactoring a payment integration. The model runs on their M4 Max MacBook Pro, with no API key, no vendor and no data leaving the machine, so the session costs nothing.
+Picture a developer in São Paulo refactoring a payment integration with a model running on a laptop. There’s no per-request API bill, though someone still pays for the hardware and power.
 
-Their colleague on the same team uses Claude Code at $0.12 per task. Both are productive, and the market has room for both; that coexistence is the subject of this section.
+Their colleague prefers a hosted agent. Both get their work done. What makes the local option worth the trouble?
 
 Not every team buys a SaaS seat. A parallel ecosystem has matured that most analyst reports miss, and it does three things at once. It keeps commercial prices competitive, it gives compliance-constrained enterprises a real alternative, and it brings open-weight models that are closing the quality gap with frontier models.
 
@@ -376,9 +384,9 @@ For teams evaluating self-hosted paths, the compliance argument for local infere
 
 #### The VRAM tax
 
-Local AI inference has a physical constraint that vendor marketing plays down. Running Qwen3-Coder 30B with useful quantization and a useful context window requires Apple Silicon with 64GB of unified memory or a high-end NVIDIA GPU with enough VRAM (video memory). That's a hardware procurement decision, and no software setting changes it.
+Local inference has a physical limit. The memory you need for a model like Qwen3-Coder 30B depends on how tightly you compress its weights and how much context you keep. Try a real task on the hardware your team owns before buying laptops or GPUs.
 
-The self-hosted path turns build-versus-buy into a choice between capital and operating expenses (CAPEX and OPEX). The organization pays $20-60 per developer per month in SaaS fees and carries the compliance risk. Or it doubles the laptop budget for every developer who needs local inference, or the platform team builds and maintains an on-premise GPU cluster.
+Compare the subscription bill with the cost of hardware, maintenance and the time your team spends keeping a local model running.
 
 A compliance-constrained enterprise that reads this section and concludes "we'll just self-host" has a hardware budget conversation ahead that isn't in the IT plan. Calling self-hosting free is wrong, because the cost moved from the vendor invoice to the infrastructure budget and the platform team's calendar.
 
@@ -386,15 +394,15 @@ The open-source ecosystem isn't replacing commercial tools. It keeps commercial 
 
 ### The Platform Engineering Layer
 
-Picture a composite case built on how Uber describes Minion, not a migration Uber published. An engineer submits a migration PR that updates a deprecated API call across 47 services. They didn't write any of the code: they wrote one spec file describing the migration, pointed Minion at it and went to lunch. When they came back, the PR was open, CI was green, and the agent had left a summary of the decisions it made where the old API didn't map cleanly onto the new one. The engineer spent twenty minutes reviewing those decisions. A migration that would have taken the team two sprints took one afternoon.
+Imagine a migration across 47 services. This is a composite example. An engineer writes one spec explaining how to replace a deprecated API call, starts a background agent and goes to lunch. When they come back, the pull request is open and the tests have passed. The agent has flagged the places where the old API didn’t map cleanly to the new one. The engineer spends twenty minutes reviewing those decisions.
 
 Individual developers barely see this trend, and it affects engineering organizations most. While the tool debates ran hot, large engineering organizations built something independent of them: a governed layer that every agent operates through, whichever tool it comes from.
 
 #### What big tech built
 
-All three of these systems run in production.
+Here are three examples from production.
 
-Uber Minion is a background agent platform that produces more than 11% of all merged PRs at Uber ([Uber Engineering Blog, 2026](https://www.uber.com/blog/engineering/)). It's built on DevPod (containerized development environments), Shepherd (migration orchestration across hundreds of millions of lines) and the Michelangelo AI platform. Thousands of internal agents run with Zero Trust identity: each agent gets a cryptographic identity, and every tool call is authorized and auditable. The A2A protocol handles delegation between agents and records the full chain of actors.
+[Uber’s engineering team](https://www.uber.com/us/en/blog/efficient-software-factory/) reported in August 2026 that it attributed more than 70% of pull requests to local or cloud agents. That figure tells us how widely the tools are used. It doesn’t tell us how much of each change a person wrote or reviewed.
 
 Netflix Data Bridge is a unified control plane for data movement that runs 20,000 distinct jobs and 300,000 executions a week. It has three interfaces: a web UI for non-technical users, a GraphQL API for programmatic access and YAML configuration as code for advanced use. It separates what the user intends from how the job runs and enforces governance centrally, so the tool on top is interchangeable and the control plane stays fixed.
 
@@ -416,11 +424,11 @@ The composable pattern wins: a portal (Backstage or Port), provisioning (Terrafo
 
 For an individual developer, "which AI coding tool should I use?" is the right question: use the one that fits your way of thinking, your language ecosystem and your workflow.
 
-For an engineering organization, it's the wrong question. The right one is: **what does our development platform expose to agents, and is it governed?**
+When I’m choosing for an organization, I ask a different question. **What can an agent do on our platform, and who gets to decide?**
 
-The tool is a detail and the platform is the investment, because every agent the organization adopts, whichever tool it comes from, works through the platform.
+If we switch editors tomorrow, I still want the same access rules, tests and review requirements.
 
-VS Code's MCP server bridging and Uber's Minion implement the same idea: the editor is interchangeable, and the governed context layer underneath it isn't. The split into three markets (pro-dev, low-code and citizen-dev) stays stable precisely because each market's platform layer differs by design. Governance for citizen-dev looks nothing like governance for enterprise low-code, which looks nothing like a pro-dev IDP. They aren't one layer sold at three price points; they're different architectures for different organizational needs.
+Take a change to customer records. A developer might submit a pull request. A business engineer might edit a workflow in a low-code platform. Someone building their first app might publish it with a click. In each case I want to know who can read the records and who can approve the change. The answers live in different places.
 
 #### The cost nobody budgeted for
 
@@ -448,7 +456,7 @@ The three markets in Part I diverge by design, and the convergence layer in Part
 
 ### The Governance Gap
 
-Picture a VP of Engineering in a board meeting. The CISO (chief information security officer) asks: "What percentage of our production code was written by AI, and how do we know it's correct?" The VP knows roughly the answer to the first question and has no answer to the second. Nobody has that answer yet, because the governance framework was built for human developers who make traceable decisions, and agents don't make them.
+Imagine a board meeting. The chief information security officer asks the VP of Engineering, “How much of our production code did AI write? And how do we know it works?” The VP can estimate the first number. The second question takes the rest of the meeting.
 
 Vendor marketing promises faster delivery, happier developers and more output per engineer. The production data looks like this.
 
@@ -464,7 +472,7 @@ Most of these numbers come from vendors that sell a fix for the problem they mea
 
 #### The verification bottleneck
 
-AI writes [42% of committed code](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding) today, and that share is projected to reach 65% by 2027. Yet 96% of developers don't fully trust AI-generated code (Sonar, 1,100+ developers, January 2026), because it arrives without context. A human author can explain their reasoning. An agent can't explain why it chose eventually consistent reads over strong consistency, so you find out in production.
+In [Sonar’s survey of more than 1,100 developers](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding/), respondents estimated that AI helped produce 42% of the code they committed. They expected that share to reach 65% by 2027. Yet 96% said they didn’t fully trust the output. Think back to that service migration. How would a reviewer know which reads had to return the latest value?
 
 Developers spend an average of 38% of their work week, roughly two full days, on debugging, verification and environment-specific troubleshooting linked to AI output (Lightrun).
 
@@ -472,7 +480,7 @@ AI coding tools made writing code faster and everything *after* writing code slo
 
 #### The testing tautology
 
-When one AI agent writes an implementation and a second writes its tests, both share the same base model and therefore the same blind spots. The test suite goes green, coverage reads 90%, and the architectural flaw passes undetected.
+Two agents can make the same wrong assumption. If the first writes the implementation and the second copies that assumption into the tests, you can have 90% coverage and still ship the bug.
 
 False coverage is more dangerous than low coverage, because low coverage signals the risk and false coverage hides it. A test written by the same model that wrote the code can't verify that code independently; it only reflects the code back.
 
@@ -497,7 +505,7 @@ Design decisions that used to live in the team's memory are being replaced by pr
 
 #### What this means
 
-My read is that the governance gap is an organizational design problem, which tooling alone won't solve. The teams that close it fastest treat spec discipline and review literacy as engineering competencies, where other teams see process overhead.
+I’d teach people to write a clear spec and review a change with the same care we put into teaching them to code.
 
 The governance gap differs across the three markets. Enterprise low-code platforms inherit governance layers refined over a decade: permission models, audit logs and deployment controls. Pro-dev tools are retrofitting governance: GitHub's enterprise allowlists, GitLab's audit chains and the concept of [Cycode's AI Bill of Materials (AIBOM)](https://cycode.com/adlc-security). Citizen-dev platforms have almost none of it.
 
@@ -507,60 +515,56 @@ The governance gap has a legal counterpart, and the legal counterpart has deadli
 
 ### The Legal Layer
 
-Picture an engineering team in Amsterdam that uses Cursor with individual-tier accounts on a codebase that processes EU customer data. Test fixtures contain real email addresses from staging. Every keystroke sends code context, including those emails, to Cursor's servers, which pass it on to model providers such as Anthropic and OpenAI in the US. Nobody turned on Privacy Mode, which is on by default only for Enterprise teams and stops Cursor and its providers from storing or training on the code. Even with Privacy Mode on, the data still leaves the EU, and no DPA (data processing agreement) covers this data flow. The team is violating the GDPR (General Data Protection Regulation) in real time, and nobody on it has noticed.
+Picture a team in Amsterdam using Cursor on individual accounts. Someone copied real customer emails from staging into a test file. If that file goes into a model request, where do those addresses go? Who processes them, under what terms, and for how long? To find out, the team needs to check its settings, [Cursor’s data handling practices](https://trust.cursor.com/faq) and its contract.
 
-The cause isn't malice but a gap between how engineers choose tools and how compliance works.
+The engineer who picked the editor may never have seen the contract. The person who signed it may never have seen a test fixture.
 
 #### EU AI Act: what applies to engineering teams
 
-The Act takes effect in phases, and the [Digital Omnibus](https://www.whitecase.com/insight-alert/eu-agrees-digital-omnibus-deal-simplify-ai-rules) (provisional agreement, May 2026) reshuffled some of them:
+The [European Commission’s timeline](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) separates several dates that matter to engineering teams.
 
 | Date | What takes effect |
 |---|---|
 | 2025-02-02 | Ban on prohibited practices; AI literacy obligation (already in force) |
 | 2025-08-02 | Obligations for GPAI (general-purpose AI) models: technical documentation, copyright, training summary (already in force) |
-| 2026-08-02 | Article 50 transparency; enforcement of GPAI fines (up to EUR 15M or 3% of global turnover); enforcement of AI literacy (confirmed, NOT delayed) |
-| 2027-12-02 | High-risk standalone systems (delayed from August 2026 by the Digital Omnibus) |
+| 2026-08-02 | Transparency duties for certain systems and content under Article 50 |
+| 2027-12-02 and 2028-08-02 | Under the political agreement, high-risk rules for certain Annex III uses and for systems integrated into regulated products, respectively |
 
-For *users* of AI coding tools, meaning engineering teams, the tools fall in the minimal-risk tier. They carry no high-risk obligations unless you use the tool in hiring or credit decisions. The Article 50 transparency rule, which requires disclosing that output is AI-generated, applies from August 2026.
+Using an assistant to write code doesn’t by itself make a project high-risk. Check what the finished system does. A tool that ranks job applicants raises different questions from one that formats source files. [Article 50](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) doesn’t require a label on every line of AI-assisted code.
 
-For GPAI *providers* (Anthropic, OpenAI, Google, Microsoft), fine enforcement starts in August 2026. The [EU GPAI Code of Practice](https://code-of-practice.ai) is final, and its signatories include the providers of current frontier models from OpenAI, Anthropic and Google.
-
-[53.8% of German enterprises had no AI compliance measures at all](https://axis-intelligence.com/eu-ai-act-enforcement-guide) in early 2026 (Axis Intelligence). When I wrote this, the enforcement deadline in August 2026 was three months away.
+If your company also provides a general-purpose AI model, check the provider obligations separately.
 
 #### GDPR is the more immediate risk
 
-AI coding tools that process code containing EU personal data, such as names, emails and user IDs in test fixtures, are data processors under the GDPR, so you need a DPA.
+Start with the data. Could you replace the real addresses in those tests with synthetic ones? That’s a simple way to apply the [GDPR’s data minimisation principle](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng).
 
-GitHub Copilot Business and Enterprise include a DPA. Cursor Teams offers one, and Anthropic offers a DPA for the Claude Code API. Individual-tier tools from every vendor come without a DPA, so they aren't compliant for work on enterprise codebases.
+If a vendor processes personal data on your behalf, check the terms required by Article 28, including any data processing agreement (DPA). Check subprocessors and international transfers separately.
 
-Most engineering teams don't distinguish "I have a Copilot subscription" from "my Copilot subscription covers the data processing that happens during code completion". The two statements have different answers.
+Ask whoever bought the subscriptions to walk you through one actual request, from the editor to the model and back.
 
 #### US policy: deliberately the opposite direction
 
-Executive Order 14179 (January 2025) revoked the Biden-era AI safety order and directed the removal of barriers to AI adoption. Executive Order 14365 (December 2025) created an AI Litigation Task Force to challenge state AI laws and called for a federal framework that preempts state-level regulation. In March 2026 the White House published its National AI Legislative Framework, which creates no new federal rulemaking body and preempts conflicting state laws.
+US Executive Order 14179 directed agencies to remove barriers to AI adoption. Executive Order 14365 called for challenges to certain state laws. The White House’s March 2026 legislative framework sets out proposals. It doesn’t itself override state law.
 
-The US treats AI regulation as a question of competitiveness, so global engineering organizations face two compliance regimes. Work that touches EU users or EU personal data falls under the EU AI Act and the GDPR. US-only work faces few federal constraints and a changing mix of state laws.
-
-For engineering organizations with development in Amsterdam, Berlin, Warsaw or Stockholm, EU compliance is mandatory, because the most restrictive jurisdiction applies.
+For a team working across borders, check the scope of each law against the service, the data and the people involved.
 
 #### IP and copyright: the open question
 
-*Doe v. GitHub* (filed 2022) is a class action against GitHub, Microsoft and OpenAI. The court dismissed 20 of 22 claims, including the one under Section 1202 of the DMCA (Digital Millennium Copyright Act). Two claims survive, open-source license violation and breach of contract, and the case is active in 2026. The surviving claims don't require proving exact reproduction; they require showing that license terms weren't followed.
+The litigation in *Doe v. GitHub* raises a question developers already face in review. If a suggestion reproduces someone else’s code, what licence conditions come with it?
 
-The real exposure lies in what the model outputs, more than in what it was trained on. I've seen claims that 30-40% of Copilot-generated code samples contain licensing irregularities, but I found no published audit behind the figure, so treat it as unverified. GPL-licensed code in a proprietary product can trigger copyleft obligations across the entire codebase.
+If a passage looks familiar, check the source and licence before merging it.
 
-Vendors indemnify their customers against IP (intellectual property) claims as follows:
+Then read the contract for the product you actually use.
 
-- Microsoft (Copilot Business and Enterprise) defends and indemnifies enterprise customers against third-party IP claims on output. It's the only structural commitment on output IP from a major vendor.
-- OpenAI Enterprise covers claims arising from OpenAI's services and explicitly excludes customer applications and combinations with third-party products.
-- Anthropic's training-data settlement excludes claims based on output, and Anthropic offers API customers no indemnification for output IP.
+- Check which products qualify for Microsoft’s [Customer Copyright Commitment](https://learn.microsoft.com/en-us/copilot/security/faq-data-compliance) and which safeguards you have to enable.
+- [OpenAI’s service terms](https://openai.com/policies/service-terms/) include output coverage for certain customers, with exclusions.
+- With Anthropic, check which agreement applies to the service and the channel you bought it through.
 
-Your vendor's indemnification covers how the model was trained and doesn't cover what the model generates; those are different legal questions with different answers.
+A claim about training data and a claim about code you shipped are different questions. Ask which one the contract covers.
 
-### Three Scenarios
+### Four Scenarios
 
-I don't predict the outcome; I map the possible ones. Each scenario has a falsifiable signal, something you can watch for that would confirm or weaken it.
+Here are four ways this could play out, and what would make me change my mind about each.
 
 #### Scenario A: Segmentation holds
 
@@ -586,7 +590,7 @@ Internal developer platforms become control planes for agents. Developers intera
 
 This doesn't collapse the three markets; it adds a governed infrastructure layer above all of them. The markets diverge at the user level and converge at the infrastructure level.
 
-Evidence already in production: Uber Minion, through which more than 11% of merged PRs pass, and Netflix Data Bridge, with 300,000 executions a week. The commercial IDP market follows big tech by 12-24 months.
+Uber’s investment in shared tools is one sign of this. Netflix Data Bridge shows how several interfaces can share one set of controls.
 
 The falsifiable signal: Backstage, Port or Harness IDP ships MCP routing as a default, first-class feature in a GA release. It has to appear in the core product changelog, and a plugin or community extension doesn't count. At that moment the platform layer stops being a pattern that only big tech uses.
 
@@ -610,7 +614,7 @@ Scenario D doesn't remove the need for governance, specs and platform engineerin
 
 ### What to Watch
 
-Each signal below would update a scenario, so you have something to track and can test the conclusion yourself:
+Here’s what I’m watching and what would change my mind.
 
 | Signal | What it updates |
 |--------|-----------------|
@@ -629,13 +633,13 @@ Each signal below would update a scenario, so you have something to track and ca
 
 ---
 
-In 2026 a principal engineer's job has two parts. The first is to choose a tooling architecture that works when writing code is the minority of the job. The data points to a platform-first architecture: governed context, spec discipline and interoperability at the protocol level. The second part is to protect enough unstructured thinking time to stay the person who builds what agents can't yet imagine.
+I see two jobs for a principal engineer in 2026. One is to make sure people can switch tools without losing the context, checks and review rules they rely on. The other is to leave engineers enough quiet time to think.
 
-The first part is a market question, and the second is yours alone.
+The second job is harder to put on a roadmap.
 
-Protecting that thinking time is harder than it sounds and more necessary. LLMs are extraordinary interpolators: they assemble any application that resembles something in their training corpus. They couldn't have invented React in 2013, or Kafka, or the relational model. A paradigm shift starts when someone recognizes that the existing abstraction is wrong, and LLMs are trained to reproduce existing abstractions. If the shift from writing to reviewing uses up every engineer's spare attention on review and orchestration, who builds the next paradigm?
+I keep thinking about React, Kafka and the relational model. Each started with someone questioning how we build things. If every hour we save on coding goes straight into reviewing another agent’s output, when do we get to question the design itself?
 
-An engineer who keeps asking that question is worth more than any tool, because no tool can ask it.
+That’s the time I’d protect.
 
 ---
 
@@ -686,11 +690,15 @@ An engineer who keeps asking that question is worth more than any tool, because 
 ### Compliance and Legal
 
 - EU AI Act implementation timeline: [ai-act-service-desk.ec.europa.eu](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
-- Digital Omnibus provisional agreement (May 2026): [whitecase.com](https://www.whitecase.com/insight-alert/eu-agrees-digital-omnibus-deal-simplify-ai-rules)
-- Axis Intelligence, EU AI Act enforcement guide (53.8% of German enterprises with no compliance measures): [axis-intelligence.com](https://axis-intelligence.com/eu-ai-act-enforcement-guide)
-- EU GPAI Code of Practice: [code-of-practice.ai](https://code-of-practice.ai)
 - CVE-2025-48757 (Lovable RLS vulnerability, CVSS 9.3): [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2025-48757)
-- *Doe v. GitHub* (filed 2022; 2 of 22 claims survive in 2026): [courtlistener.com](https://storage.courtlistener.com/recap/gov.uscourts.cand.407208/gov.uscourts.cand.407208.220.1.pdf)
+- *Doe v. GitHub* (court order): [courtlistener.com](https://storage.courtlistener.com/recap/gov.uscourts.cand.407208/gov.uscourts.cand.407208.220.1.pdf)
 - US Executive Order 14179 (January 2025), removing barriers to AI adoption: [whitehouse.gov](https://www.whitehouse.gov/presidential-actions/removing-barriers-to-american-leadership-in-artificial-intelligence/)
-- US Executive Order 14365 (December 2025), AI Litigation Task Force and federal preemption: [whitehouse.gov](https://www.whitehouse.gov/presidential-actions/executive-order-on-artificial-intelligence/)
+- US Executive Order 14365 (December 2025), AI Litigation Task Force and state regulation: [whitehouse.gov](https://www.whitehouse.gov/presidential-actions/executive-order-on-artificial-intelligence/)
 - White House National AI Legislative Framework (March 2026): [whitehouse.gov](https://www.whitehouse.gov/ostp/news-updates/2026/03/national-ai-legislative-framework/)
+
+### Version history
+
+| Version | Date | Changes |
+|---|---|---|
+| 2.0 | 2026-12-24 | Clarified the examples and terminology, checked legal and product details, and added two dated notes on GitHub Copilot. |
+| 1.0 | 2026-05-27 | First publication. |
