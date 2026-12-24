@@ -178,6 +178,44 @@
   }
 }
 
+// Markdown release histories have two short fields and a longer description.
+#article-body :is(#history, #история, #version-history) + table {
+  :is(th, td):nth-child(-n+2) {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media screen and (max-width: 700px) {
+    thead {
+      position: absolute;
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    tbody { display: block; }
+    tr {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: .35rem 1rem;
+      padding: .8rem 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+    td {
+      padding: 0;
+      border: 0;
+    }
+    td:first-child { font-weight: 700; }
+    td:nth-child(2) { color: var(--color-muted); }
+    td:last-child {
+      grid-column: 1 / -1;
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+  }
+}
+
 // --- Pagination ---
 .pagination {
   border-top: 1px solid var(--color-border);

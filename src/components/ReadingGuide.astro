@@ -73,7 +73,11 @@ const label = russian ? 'Оглавление' : 'Contents';
     border-color: currentColor;
   }
   :global(#article-body) { overflow-wrap: anywhere; }
-  :global(#article-body table) { display: block; overflow-x: auto; }
+  :global(#article-body table) {
+    display: block;
+    overflow-x: auto;
+    overflow-wrap: normal;
+  }
   :global(#article-body :is(h2,h3,h4)) { scroll-margin-top: 4rem; }
   :global(.copy-section) {
     font: inherit;
