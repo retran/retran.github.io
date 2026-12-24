@@ -460,7 +460,7 @@ Vendor marketing promises faster delivery, happier developers and more output pe
 
 In a [CloudBees survey](https://www.cloudbees.com/newsroom/enterprise-technology-leaders-report-production-failures-from-ai-generated-code) of 213 enterprise technology leaders, 81% reported production failures linked to AI-generated code.
 
-[Lightrun and VentureBeat](https://lightrun.com/ebooks/state-of-ai-powered-engineering-2026/) asked 200 site reliability and DevOps leaders about debugging. Respondents estimated that 43% of AI-suggested changes needed manual debugging in production even after passing earlier checks.
+[Lightrun’s report](https://lightrun.com/ebooks/state-of-ai-powered-engineering-2026/) draws on the experience of 200 site reliability and DevOps leaders. It estimates that 43% of AI-generated code still needed manual debugging in production after passing QA and staging.
 
 Most of these numbers come from vendors that sell a fix for the problem they measure. Qodo sells AI code review and test generation, Lightrun sells production debugging, and Sonar (below) sells code quality tooling. That doesn't make the numbers wrong. But a company with a stake in the answer chose each sample and wrote each question, so read the figures as the direction of the problem and not its exact size. They all point the same way, and none of them describes an edge case.
 
@@ -468,7 +468,7 @@ Most of these numbers come from vendors that sell a fix for the problem they mea
 
 In [Sonar’s survey of more than 1,100 developers](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding/), respondents estimated that AI helped produce 42% of the code they committed. They expected that share to reach 65% by 2027. Yet 96% said they didn’t fully trust the output. Think back to that service migration. How would a reviewer know which reads had to return the latest value?
 
-In the same study, Lightrun put the time spent verifying fixes through repeated deployments at 38% of the developer week. I’d measure that on my own team before making a purchasing decision.
+In a separate study, [Lightrun estimated](https://lightrun.com/blog/runtime-aware-pr/) that repeated deployments to verify AI-generated fixes took up 38% of developers’ time each week, on average. I’d measure that on my own team before making a purchasing decision.
 
 If writing a patch takes ten minutes and establishing that it works takes two days, I know where I’d invest the next hour.
 
@@ -644,7 +644,7 @@ That’s the time I’d protect.
 - Ivern AI, "State of AI Agents in Development" (n=312 developers, April 2026): [ivern.ai](https://ivern.ai/blog/state-of-ai-agents-developer-survey-2026)
 - [Qodo and Censuswide, State of AI Code Quality](https://www.qodo.ai/blog/state-of-ai-code-quality-report-2026/)
 - Sonar, "State of Code Developer Survey" (n=1,100+ developers, January 2026): [sonarsource.com](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding)
-- [Lightrun and VentureBeat, State of AI-Powered Engineering](https://lightrun.com/ebooks/state-of-ai-powered-engineering-2026/)
+- [Lightrun, State of AI-Powered Engineering](https://lightrun.com/ebooks/state-of-ai-powered-engineering-2026/)
 - [CloudBees, enterprise technology leaders survey](https://www.cloudbees.com/newsroom/enterprise-technology-leaders-report-production-failures-from-ai-generated-code)
 - [Debt Behind the AI Boom, a study of 302,600 commits across 6,299 repositories](https://arxiv.org/abs/2603.28592)
 

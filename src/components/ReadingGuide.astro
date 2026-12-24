@@ -135,8 +135,10 @@ const label = russian ? 'Оглавление' : 'Contents';
     const rect = body.getBoundingClientRect();
     const fraction = -rect.top / Math.max(1, rect.height - innerHeight);
     progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, fraction)) + ')';
-    let index = 0;
-    for (let i = 1; i < targets.length; i++) {
+    // A short final section may never reach the usual heading threshold.
+    const atEnd = rect.top < 0 && rect.bottom <= innerHeight + 1;
+    let index = atEnd ? links.length - 1 : 0;
+    for (let i = index + 1; i < targets.length; i++) {
       if (targets[i].getBoundingClientRect().top > 88) break;
       index = i;
     }
