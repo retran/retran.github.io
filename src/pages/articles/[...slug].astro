@@ -12,10 +12,17 @@ export async function getStaticPaths() {
 }
 
 const { article } = Astro.props;
-const { Content } = await render(article);
+const { Content, headings } = await render(article);
+const words = (article.body ?? '')
+  .replace(/```[^]*?```/g, '')
+  .replace(/\]\([^)]+\)|<[^>]+>/g, '')
+  .match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu);
 ---
 
 <Article
+  headings={headings}
+  minutes={Math.max(1, Math.ceil((words?.length ?? 0) / 220))}
+  russian={article.id.endsWith('-ru')}
   title={article.data.title}
   description={article.data.description}
   date={article.data.date}

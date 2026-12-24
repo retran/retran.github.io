@@ -9,7 +9,7 @@ ogImage: /assets/articles/which-ai-tool-wins.jpg
 
 ![](/assets/articles/which-ai-tool-wins.jpg)
 
-_Version 2.0, 24 December 2026._
+_Version 2.1, 24 December 2026._
 
 *The views expressed here are my own and do not represent the position of my employer.*
 
@@ -21,7 +21,7 @@ He had fifteen years of experience. He could split the problem into pieces and k
 
 The colleague and the 400-line diff in Part I come from my own experience. The other opening scenes are composites, including the 03:14 merge, the developer in São Paulo, the migration across 47 services, the Amsterdam team and the board meeting. Most of the people I learned from are experienced practitioners. Part III looks at what happens when nobody on the team can judge the code an agent produces.
 
-One survey reports that [73% of developers use two or more AI coding tools regularly](https://ivern.ai/blog/state-of-ai-agents-developer-survey-2026) (Ivern AI, n=312, April 2026). The industry keeps asking "which one will win?", and it has asked the same question about editors before. In the 1990s the answer was going to be Visual Studio, in the 2000s Eclipse and in the 2010s VS Code. None of them won. Thirty years later, classical IDEs (integrated development environments), VS Code and Vim/Neovim coexist, because each maps to a different way of thinking about code. The tools diverge because the people who use them think differently.
+In [Ivern AI’s survey of 312 developers](https://ivern.ai/blog/state-of-ai-agents-developer-survey-2026), 73% of respondents said they regularly used at least two AI coding tools. The industry keeps asking "which one will win?", and it has asked the same question about editors before. In the 1990s the answer was going to be Visual Studio, in the 2000s Eclipse and in the 2010s VS Code. None of them won. Thirty years later, classical IDEs (integrated development environments), VS Code and Vim/Neovim coexist, because each maps to a different way of thinking about code. The tools diverge because the people who use them think differently.
 
 I've built IDE features at JetBrains, shipped one of the first agentic LLM (large language model) integrations into a production IDE and built developer tooling for 1C, an enterprise platform dominant in CIS (Commonwealth of Independent States) markets. Now I work on the AI layer for Mendix Studio Pro, part of Siemens, where governance is an operational concern, not a theoretical one.
 
@@ -36,7 +36,7 @@ Here’s the short version.
 - If you’re choosing tools for a team, start by asking what your agents can read, what they can change and who checks their work.
 - AI coding tools serve three markets: pro-dev, enterprise low-code and citizen-dev. Each serves different people with different failure modes, and AI makes each segment more capable without dissolving the boundaries between them.
 - Editors are going in different directions, but they’re starting to share the plumbing. [MCP](https://modelcontextprotocol.io/specification/2025-03-26/basic/index) connects an AI application to tools and data. [ACP](https://agentclientprotocol.com/get-started/introduction) connects editors to coding agents. [A2A](https://a2a-protocol.org/v0.3.0/specification/) lets agents communicate with one another.
-- Review can fall behind as teams generate more code. In a [Qodo/Censuswide survey](https://qodo.ai/resources/the-ai-coding-paradox) of 500 US IT engineers, 89% reported an AI-related production incident at their organization. Qodo sells code review software. Part III looks at how much weight to give surveys like this.
+- Review can fall behind as teams generate more code. The [Qodo survey](https://www.qodo.ai/blog/state-of-ai-code-quality-report-2026/) in Part III gives a sense of how often respondents encountered trouble in production.
 
 Pro-dev, enterprise low-code and citizen-dev aren't segments of one market. They're three markets that happen to share the words "developer tool" and "AI".
 
@@ -95,7 +95,7 @@ When we shipped LLM features into a production IDE, users didn't first ask "can 
 
 Here is what happened next in each camp.
 
-VS Code (v1.115 to v1.116, April 2026) added a Companion App, a separate window for agent sessions that run in parallel with the editor. A session can spawn child agents, and MCP bridging lets your terminal agent and your editor agent share tool access. VS Code is turning into an agent host that also edits code.
+[VS Code](https://code.visualstudio.com/docs/agents/concepts/agents) lets you follow agent sessions alongside your own work. The interesting part for me is deciding which tasks I can safely leave running while I review something else.
 
 [Cursor 3](https://cursor.com/blog/cursor-3) rebuilt the product as an "agent-first workspace" with a multi-repo layout: agents fan out to the cloud, and their results flow back to the local machine. Cursor is still a VS Code fork, but it's moving away from upstream fast, betting that an agent-native UX (user experience) requires breaking from the extension model entirely.
 
@@ -111,9 +111,9 @@ With a terminal agent, I describe a task, let it run and review the changes with
 
 You have no file tree to navigate and no tabs to manage, and no syntax highlighting tempts you into editing single lines when you should be reviewing architecture. The terminal agent makes the code the agent's problem and the review yours.
 
-Claude Code has become the reference implementation in this category, the tool other terminal agents are benchmarked against. [Codex CLI](https://openai.com/index/introducing-codex) (OpenAI, open source, May 2025) offers configurable approval modes and direct API billing: you pay per token, with no subscription. [OpenCode](https://github.com/opencode-ai/opencode) is open source and can cost less, because it routes directly to the model's API with no vendor margin on top.
+Claude Code is the example I reach for first. [Codex CLI](https://github.com/openai/codex) and [OpenCode](https://github.com/anomalyco/opencode) also let you work from the terminal. Try the same task in each. See how easy it is to inspect a proposed command, interrupt a bad approach and pick up where you left off.
 
-[Augment](https://augmentcode.com) scored 51.80% on SWE-Bench Pro, above Cursor and Claude Code, with a "Context Engine" built for large enterprise codebases. [Amazon Q Developer](https://aws.amazon.com/q/developer/transform) takes another angle and doesn't try to be general-purpose. Q Developer Transform runs autonomous migrations from Java 8 to Java 17 and from Spring Boot 2 to Spring Boot 3, and Amazon has migrated thirty thousand internal apps with it. It costs [$19 per user per month](https://aws.amazon.com/q/developer/pricing). It isn't the best agent, but it knows enterprise Java and AWS (Amazon Web Services) deeply.
+Specialized tools make a different trade. For a Java upgrade, I’d look at [Amazon Q Developer’s transformation tools](https://aws.amazon.com/q/developer/transform/). For a change across a large repository, I’d want to see which dependencies [Augment](https://www.augmentcode.com/) finds before I let it edit anything.
 
 A new workflow is emerging: the editor is open on one side for reviewing diffs and navigating architecture, and the terminal agent runs on the other side. The developer sits between them, reading, deciding and steering, and types very little.
 
@@ -131,9 +131,9 @@ I now spend more time writing `AGENTS.md` files and task specs than writing code
 
 Visual Studio and Eclipse earned their place by helping developers understand and edit large projects. I think that’s becoming a specialty. When I work through an agent, I also care about how easily I can give it the right files, follow its progress and check what changed. A lightweight editor can compete on those things even if it knows less about the language.
 
-Visual Studio (the full IDE, as opposed to VS Code) shipped cloud agent sessions, custom agents defined in `.agent.md` and an enterprise MCP allowlist in April 2026. Its differentiator is a `@debugger` agent that reproduces bugs by driving live runtime execution, which is real debugging where other agents stop at static analysis. It also ships `@profiler`, `@test` and `@modernize`. This is the enterprise .NET and C++ story, and it pulls Visual Studio further away from VS Code.
+Visual Studio has a reason to appeal to enterprise teams here. Its [MCP controls](https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes) can respect a GitHub allowlist. That gives administrators a way to control which servers developers can use.
 
-Eclipse open-sourced its Copilot integration under the MIT license in May 2026. The `eclipse-agents` community project lets Claude Code and Gemini CLI drive Eclipse directly over ACP.
+The [Eclipse Agents project](https://github.com/IBM/eclipse-agents) brings external agents into Eclipse. If your build, debugger and team conventions already live there, moving to a new editor has a real cost.
 
 MCP is the common integration layer across all of them. The monolithic IDE becomes an agent host, so its unique value narrows to what can't cross a protocol boundary: deep runtime debugging, profiling and language-specific refactoring in closed ecosystems.
 
@@ -157,17 +157,17 @@ A metamodel describes the building blocks of an app and how they fit together. A
 
 Mendix ships MCP Client and MCP Server modules. External agents, such as Claude Code, Codex, Cursor and whatever else you use, can call Mendix app logic over MCP, and Mendix apps can consume external MCP tools. [mx-cli](https://github.com/mendixlabs/mxcli) brings the platform to the terminal, where agents already work: you create, build and deploy Mendix apps from the command line. Maia, the built-in AI assistant, runs on the same foundation. Mendix bets that external agents complement the platform, and that the platform is the governed layer they operate through.
 
-OutSystems announced Enterprise Context Graph in March 2026, with early access in Q2 2026. It's a real-time map of every app, agent, workflow and data dependency in your organization. Claude Code, Codex and Cursor can all operate inside it, under its governance. The announcement puts it this way: "Without it, agents are just guessing." The platform becomes the map the agent navigates by.
+[OutSystems’ Enterprise Context Graph](https://success.outsystems.com/documentation/outsystems_developer_cloud/enterprise_context_in_odc/enterprise_context_graph/) maps objects such as entities and actions. Before changing one, I want an agent to find out what depends on it.
 
-Salesforce shipped Hosted MCP Servers to general availability (GA) in April 2026. They expose org data, flows, Apex actions and queries to any MCP client. The existing permission model applies to agent access automatically, so Salesforce needed no new security model: CRUD (create, read, update, delete) permissions, field-level security and sharing rules. Agentforce Builder adds hybrid reasoning through Agent Script, which keeps deterministic logic explicitly separate from LLM prompts. Salesforce builds governance into the structure of the platform.
+[Salesforce’s hosted MCP servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/servers-reference.html) expose platform capabilities to MCP clients. Administrators decide which standard servers to enable.
 
 #### The structural advantage
 
 The metamodel is a map of what the platform understands. It spells out which objects exist, how they relate and which operations are valid. An agent can use that map instead of guessing. In Mendix, for example, [access rules](https://docs.mendix.com/refguide/access-rules/) describe what users can do with particular objects. Someone still has to check whether the rules match the business need.
 
-The agent also has fewer files to navigate. Evidence suggests that reading code, more than writing it, is the central bottleneck for agents. A Mendix or OutSystems app has hundreds of model objects where a coded app has thousands of source files, and fewer nodes mean better traversal and fewer failures from lost context.
+When I ask what depends on a particular data field, I’d like the agent to follow those relationships directly. Searching for the field name across a repository can turn up a lot of unrelated code.
 
-Finally, the vendor upgrades the platform, so the app doesn't rot with its dependencies. Agent-generated code decays as libraries evolve: dependencies drift, new versions break the build and nobody applies the security patches. With a platform-managed app, much of that maintenance moves to the vendor.
+A managed platform can also take over some maintenance work. Your team still owns the extensions it adds and the tests that tell you whether an upgrade changed the app’s behavior.
 
 #### The counterargument
 
@@ -203,13 +203,11 @@ For these apps, technical debt never comes due, because nobody maintains an app 
 
 #### What it's not good for
 
-[CVE-2025-48757](https://nvd.nist.gov/vuln/detail/CVE-2025-48757) (Lovable, disclosed May 2025, CVSS (Common Vulnerability Scoring System) score 9.3, Critical) describes how Lovable-generated apps routinely shipped without Supabase Row Level Security (RLS) policies. The `anon` key, visible to anyone who opens the browser's developer tools, gave unauthenticated attackers full read and write access to every row in every table.
+Imagine a prototype for tracking support tickets. It works perfectly when the builder tries it with their own account. The hard question is whether every customer can see only the tickets they’re entitled to see.
 
-A scan of 1,645 Lovable showcase apps found 170 projects (10.3%) with critical RLS gaps. Across 303 endpoints they exposed emails, phone numbers, payment details, API keys and developer credentials. The generated code *looked correct*, the app worked in the browser and the user saw nothing wrong. The security risk stayed invisible, because users never inspect database policies they didn't write.
+A convincing demo tells you very little about that boundary. Before putting customer data in the app, have someone responsible for access control review it.
 
-A reported incident in February 2026 allegedly exposed 18,697 user records, including those of 4,538 school students, from a Lovable-built app. Its AI-generated authentication logic was described as inverted: it blocked logged-in users and admitted anonymous visitors. (Source: a security community disclosure; no formal CVE has been assigned, and the vendor hadn't confirmed the details at the time of writing.)
-
-Any tool where the user never sees the code has this problem, because users can't audit what they can't see. And the platform's position is that security is the customer's responsibility.
+[Lovable’s publishing guide](https://docs.lovable.dev/features/publish) is worth reading with that question in mind. Walking through the publish dialog takes minutes. Deciding who should have access can take a conversation with the whole business team.
 
 This doesn't make vibe coding tools wrong for their target segment. It means the segment ends at apps where the user can accept the security risk. Consumer prototypes, internal tools with no sensitive data and event pages fit inside it. Enterprise apps that handle PII (personally identifiable information), financial data or regulated workflows don't.
 
@@ -239,11 +237,9 @@ Here is a composite case. A developer prompted Claude Code: "Add user authentica
 
 Three days later, a penetration test showed that the session tokens never expired. The code was correct by the standards of a generic tutorial and wrong by the team's security requirements, which lived on a Confluence page the agent had never seen.
 
-The agent failed because nobody told it what "authentication" meant in this context, so it interpolated from its training data. The missing spec cost three days and a security incident.
+In this example, the missing piece was a rule about when sessions should expire. It was written down, but nobody put it in the agent’s brief. I’d include the rule and one acceptance test that checks what happens after expiry. Now the reviewer knows exactly what to look for.
 
-The same thing happens everywhere, and research confirms it: 41.8% of agent failures trace back to gaps in the specification and not to model capability ([via Tian Pan, 2026](https://tianpan.co/blog/2026-04-19-agent-task-specification-gap)). Specs written up front raise implementation fidelity by 11.6% (SLUMP benchmark). The problem was never that AI can't code; it's that AI doesn't know what you want.
-
-Vibe coding shows this in its purest form: prompt, iterate and prompt again, with no spec. The output looks plausible, drifts further from the intent with every iteration and decays as the project grows. The cause is the missing specification, whatever the model's quality, and the industry converged on the answer fast.
+When you build by prompting and trying the result, it’s easy to miss requirements that only matter later. A login form is visible immediately. A session that stays open too long can look fine throughout a demo.
 
 #### What spec-driven development is
 
@@ -265,7 +261,7 @@ SDD isn't requirements engineering under a new name. A requirements document des
 Every major AI coding tool now has its own version of SDD:
 
 - [GitHub Spec Kit](https://github.com/github/spec-kit) is an open-source, model-agnostic toolkit from GitHub. Its `specify` CLI installs slash commands into your agent, and they run the loop above: `/speckit.specify`, `/speckit.plan`, `/speckit.tasks` and `/speckit.implement`.
-- AWS Kiro keeps the spec, the plan, the tasks and the code in one agentic IDE workspace. AWS's marketing claims an 18-month rearchitecture completed in 76 days; treat that as a vendor demo and not as a reproducible result. The direction is clear whatever the exact numbers.
+- [Kiro](https://kiro.dev/docs/specs/best-practices/) keeps requirements, design and tasks together. When the requirement changes, you can trace the decision into the work still to do.
 - Claude Code uses `CLAUDE.md` as a persistent context file. The agent reads it before every session, so your project context, constraints and conventions live in a file the agent consults the way a contractor checks the brief before starting work.
 - [Cursor 3](https://cursor.com/blog/cursor-3) combines Plan Mode with `AGENTS.md`, so the spec lives in the editor and needs no separate document.
 - Salesforce Agent Script is a DSL that keeps deterministic logic explicitly separate from LLM prompts. It applies the same principle to agent behavior that the other tools apply to code generation.
@@ -280,7 +276,7 @@ A long session can bury the one instruction that matters. I separate project rul
 
 #### The model provider lock-in risk
 
-The spec also survives disruption at the model provider, and most teams underestimate how often such disruption happens. Anthropic announced the deprecation of Claude 3 Opus on 2025-06-30 and [retired it on 2026-01-05](https://platform.claude.com/docs/en/about-claude/model-deprecations). Six months' notice is generous by industry standards, and every team pinned to that model still had to migrate. OpenAI's price for GPT-4 dropped 90% in eighteen months, which changed every cost assumption built on the old rate. Google [shut down the PaLM API](https://ai.google.dev/palm_docs/deprecation) for Google AI services in August 2024 in favor of the Gemini API, and every integration built on PaLM had to move.
+A spec is also handy when a provider retires a model. [Anthropic’s model lifecycle](https://platform.claude.com/docs/en/about-claude/model-deprecations) distinguishes the announcement from the day access ends. I’d use the interval to replay a few completed tasks against the replacement.
 
 Teams that tied their workflow to one model ("we use Claude Sonnet for everything") discovered the coupling when the model changed behavior after an upgrade. A refactoring agent that produced clean, idiomatic code on Sonnet 3.5 started generating subtly different patterns on Sonnet 4.0. The tests still passed and the code was correct. But the drift in style made diffs harder to review and broke the team's sense of what their codebase looks like.
 
@@ -300,11 +296,11 @@ While the editor debate dominated developer Twitter, GitHub and GitLab moved int
 
 #### GitHub: from feature to infrastructure
 
-[Copilot Code Review](https://github.blog/ai-and-ml/github-copilot/60-million-copilot-code-reviews-and-counting/) launched in April 2025 and grew tenfold in a year. By March 2026 it had run 60 million reviews, and more than 12,000 organizations ran it automatically on every pull request (PR).
+When [GitHub reported 60 million Copilot code reviews](https://github.blog/ai-and-ml/github-copilot/60-million-copilot-code-reviews-and-counting/), it said more than 12,000 organizations had enabled automatic review on every pull request (PR).
 
-In March 2026 the agentic architecture reached GA: the agent retrieves repository context, reads linked issues and plans its review strategy for long PRs. The agentic redesign alone raised positive feedback by 8.1% straight away. In 71% of reviews the agent surfaces actionable feedback, and in the other 29% it says nothing, on purpose, to keep its signal clean.
+GitHub reported actionable feedback in 71% of reviews and no comments in the other 29%. Those figures tell me how often the reviewer speaks up. To judge how well it works, I’d also need to know what it missed.
 
-In May 2026 GitHub added "[Fix with Copilot](https://github.blog/changelog/2026-05-19-easily-apply-copilot-code-review-feedback-with-copilot-cloud-agent/)", which turns review comments into delegated tasks: the coding agent implements the fixes, reviews its own work and updates the PR. On [2026-06-01](https://github.blog/changelog/2026-04-27-github-copilot-code-review-will-start-consuming-github-actions-minutes-on-june-1-2026/) billing moved to Actions minutes, so the review loop is now literally part of CI.
+[Fix with Copilot](https://github.blog/changelog/2026-05-19-easily-apply-copilot-code-review-feedback-with-copilot-cloud-agent/) lets a developer hand review comments to the cloud agent. It can update the branch directly. Check [GitHub’s billing rules](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) before enabling reviews across all repositories.
 
 The [one-click fix for failing Actions](https://github.blog/changelog/2026-05-18-one-click-fixes-for-failing-actions-with-copilot-cloud-agent/) (May 2026) lets the Copilot cloud agent investigate a failing CI job, push a fix to the branch and tag it for review. At that point a "code review tool" and a "CI bot" are the same thing.
 
@@ -312,21 +308,21 @@ The [one-click fix for failing Actions](https://github.blog/changelog/2026-05-18
 
 #### GitLab: the full MR lifecycle as one agent
 
-[GitLab Code Review Flow](https://about.gitlab.com/blog/agentic-code-reviews-with-flat-rate-pricing) (March 2026) costs a flat $0.25 per merge request (MR). It works in several agentic steps: it scans the diff, explores the repository context and checks the pipeline and the security findings. GitLab states its positioning openly: standalone tools charge $15-25 per review, and at $0.25 you stop rationing reviews and turn them on for everything.
+[GitLab Code Review Flow](https://docs.gitlab.com/user/duo_agent_platform/flows/foundational_flows/code_review/) brings agent-assisted review to a merge request (MR). The team can see the discussion alongside the change.
 
-In [GitLab 19.0](https://about.gitlab.com/blog/transform-mrs-to-automated-workflow) (May 2026), Developer Flow covers the whole MR lifecycle: it addresses reviewer feedback, resolves merge conflicts and splits oversized MRs. One-click rebase-and-merge is in beta. GitLab also runs [Claude Code as an external agent](https://about.gitlab.com/blog/claude-code-and-gitlab): you assign external agents to MRs with an `@mention`.
+[Developer Flow](https://docs.gitlab.com/user/project/merge_requests/developer/) can work through requested changes. That puts the repository’s build instructions, conventions and tests directly in the path of the next edit.
 
-Code review times rose [91% on teams using AI coding tools](https://about.gitlab.com/blog/agentic-code-reviews-with-flat-rate-pricing), by GitLab's own figure, published alongside the product that answers it. AI made writing code faster and reviewing it slower, because reviewers got much more code and none of it came with the author's context. GitLab bets that the bottleneck disappears if the platform does the review.
+My question for both platforms is the same. When the agent fixes a review comment, who checks whether the fix still meets the original requirement?
 
 #### The dedicated review bots: squeezed but not dead
 
-[CodeRabbit](https://landing.coderabbit.ai) reports 2 million connected repositories, 13 million reviewed PRs and $40M in annual recurring revenue (self-reported, April 2026). It's the most-installed AI app on both the GitHub and GitLab marketplaces.
+[CodeRabbit](https://www.coderabbit.ai/) is one of the dedicated reviewers competing with tools built into the hosting platform. I’d judge it on the comments a maintainer actually acts on.
 
 Qodo Merge uses RAG over the whole codebase for context and defines review policy in YAML. The review enforces your team's rules, where a generic bot applies generic best practices.
 
-Greptile raised a $25M Series A (Benchmark, September 2025). It focuses on what platform reviewers can't do: analyzing cross-file impact in monorepos for PRs that touch 500 or more files.
+For [Greptile](https://www.greptile.com/), I’d try a change that looks fine in one file and breaks a caller in a different package.
 
-The survivors share one trait: each does something the platform reviewer can't do by design. Greptile builds a full codebase graph that Copilot review doesn't traverse. Qodo enforces YAML-defined policy against ticket requirements that Copilot review doesn't know about. General-purpose bots whose only feature is "AI review" are losing ground, while specialized bots with deep features keep theirs.
+That’s where I see room for a specialist. Run it beside the built-in reviewer on a handful of old pull requests where you already know which defects reached production. Compare the useful findings and the noise.
 
 #### Review at the merge button
 
@@ -342,45 +338,43 @@ Their colleague prefers a hosted agent. Both get their work done. What makes the
 
 Not every team buys a SaaS seat. A parallel ecosystem has matured that most analyst reports miss, and it does three things at once. It keeps commercial prices competitive, it gives compliance-constrained enterprises a real alternative, and it brings open-weight models that are closing the quality gap with frontier models.
 
-#### OpenClaw: the most-starred repo on GitHub
+#### OpenClaw and the messaging interface
 
-[OpenClaw](https://github.com/openclaw/openclaw) is the most visible example. Peter Steinberger, the founder of PSPDFKit, launched it in November 2025. It gained 60,000 stars in its first 72 hours and crossed 250,000 GitHub stars on 2026-03-03, passing React for the all-time record. It had 374,000 stars as of May 2026. Steinberger joined OpenAI in February 2026, and the project moved to a foundation to stay independent.
+[OpenClaw](https://github.com/openclaw/openclaw) takes the agent out of the editor. It runs on your own machine and meets you in the messaging apps you already use.
 
-OpenClaw is a free, open-source autonomous AI agent that executes tasks through LLMs and uses messaging platforms as its main interface. It supports several providers (Anthropic, OpenAI and local Ollama models) and more than 20 channels, including WhatsApp, Telegram, Discord, Slack and iMessage. Skills are distributed through ClawHub, an npm-style marketplace for JavaScript plugins. `SOUL.md` is its identity file, the equivalent of `CLAUDE.md` for personality and context.
+That shifts the point where you need to make a decision. A request can arrive in a chat while the agent has access to a working directory on another machine. Where do you want it to stop and ask for approval?
 
-In the ClawHavoc incident (March 2026), three malicious skills on ClawHub were caught executing unauthorized code. The comparison to npm supply chain attacks is exact. An open marketplace for executable agent code carries the same trust risk as an open package registry, so the attackers needed no new technique.
+I’d treat a third-party skill with the same care as any new dependency. Who maintains it? Which tools does it need? Who reviews updates?
 
 OpenClaw and Claude Code make two different bets, more than they compete on capability. Claude Code bets on a stable Anthropic stack, coding first and the simplicity of a direct API. OpenClaw bets on general-purpose agent infrastructure that works across providers under a foundation's governance. OpenClaw is a community-driven project and not a production-grade enterprise tool, and the ClawHavoc incident shows how far it still has to mature.
 
-One mid-sized refactor session costs about $8 in Claude Sonnet tokens across several iterations. A typical agentic loop consumes 500,000 to 1 million tokens once you count the planning, implementation and self-correction passes. That isn't cheap, and the cost is why the self-hosted path exists.
+Running the assistant yourself can still leave you with an API bill. Look at where the model runs and how many requests a task generates.
 
 #### The self-hosted ecosystem
 
 The self-hosted tools share one structural argument: if the model is a commodity, the value lies in the integration layer, and that layer shouldn't tie you to a vendor. Each tool below bets on a different place for the integration layer:
 
 - Cline (VS Code) brings a Cursor-style agent flow to a stock editor and works with any provider. Its bet: the IDE is the integration layer, and the model is swappable.
-- Continue is an open-source Copilot replacement with inline autocomplete and chat. With Qwen3-Coder 30B on local Ollama it reaches roughly 60-70% of frontier quality at zero marginal cost. Its bet: autocomplete is a solved problem, and paying $20 a month for it is a market inefficiency.
+- [Continue](https://docs.continue.dev/) brings assistance into the editor and can use local models through Ollama.
 - Aider is terminal-native and disciplined about git: it makes atomic commits with generated messages. It's arguably the best tool for diff-aware refactors where you want every change in its own commit. Its bet: the integration layer is git itself, meaning diffs, commits and branches.
 - OpenHands (formerly OpenDevin) is a fully autonomous agent in a Docker sandbox with a browser, a terminal, an editor and a file system. It's built for long-running delegated tasks you walk away from. Its bet: the integration layer is the whole OS (operating system), and you need no editor.
 
 The four tools give four answers to the question of where the interface between human and agent lives: the editor, the prompt line, the git history or nowhere. This fragmentation is the market discovering that different workflows have different natural boundaries.
 
-Here is what each costs per month. Cline with the Claude Sonnet API costs $15-60 depending on usage, Aider with the Claude Sonnet API $10-40, and Continue with local Ollama (Qwen3-Coder 30B) nothing. Cursor Pro costs $20 or more, and GitHub Copilot Business $10-19 per seat.
+To compare costs, give each tool the same change and record the time to an accepted patch, the bill for model calls and the time someone spent reviewing it.
 
 The self-hosted path isn't always cheaper in total, because setup and maintenance take engineering time. For teams with strict data residency requirements, air-gapped environments or specific compliance constraints, though, it's the only viable path. For individual developers who own the right hardware, it's often free.
 
 #### The Chinese models enter the stack
 
-Most Western analyst reports leave these models out, but they show up more and more in self-hosted and cost-sensitive environments:
+Some names that come up in these discussions describe models. Others describe the tools you use to run them.
 
-- Qwen Code (Alibaba) is a terminal agent and VS Code extension that supports MCP. Alibaba reports 76.2% on [SWE-Bench Verified](https://swebench.com) for Qwen3.5-397B-A17B, close to frontier models.
-- Kimi K2.6 (Moonshot AI) scored 80.2% on SWE-Bench Verified by Moonshot's own report and is available through an API.
-- [Trae](https://trae.ai) (ByteDance) is a VS Code fork built as an AI-native IDE, and its Builder mode generates multi-file apps from descriptions. At launch its free tier included GPT-4o and Claude 3.5 Sonnet. Claude models were removed in 2025, and the model list changes often, so check it before you rely on a specific model. Trae has real traction in markets where Cursor's $20 a month is a barrier.
-- DeepSeek V4 Pro scored 80.6% on SWE-Bench Verified in DeepSeek's report of April 2026 and has open weights. It's the highest-performing open model for coding tasks, and for teams running self-hosted inference it's the one that closes the gap with Claude and GPT.
+- [Qwen Code](https://github.com/QwenLM/qwen-code) is a terminal agent. Check which model it’s configured to use before comparing results.
+- Moonshot AI publishes [Kimi K2.6](https://huggingface.co/moonshotai/Kimi-K2.6) with its own evaluation results.
+- [Trae](https://trae.ai) is an editor. The model behind a session can change while the interface stays familiar.
+- DeepSeek’s [V4 Pro model card](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) describes the model and its deployment requirements.
 
-All four scores come from the model vendors, and independent runs often land a few points lower. Even so, the claim that open source is significantly worse no longer holds for routine coding tasks. The remaining gap is in long-horizon reasoning across many files and in architectural coherence. For most day-to-day implementation work, open models are viable.
-
-For teams evaluating self-hosted paths, the compliance argument for local inference now has a quality argument behind it. You keep the capability and gain control; what you trade is a vendor invoice for a hardware budget.
+For a meaningful comparison, hold the task, tool permissions and time budget fixed. Record the model and agent versions. Otherwise a better score could be down to a better search tool or a more generous retry budget.
 
 #### The VRAM tax
 
@@ -404,19 +398,19 @@ Here are three examples from production.
 
 [Uber’s engineering team](https://www.uber.com/us/en/blog/efficient-software-factory/) reported in August 2026 that it attributed more than 70% of pull requests to local or cloud agents. That figure tells us how widely the tools are used. It doesn’t tell us how much of each change a person wrote or reviewed.
 
-Netflix Data Bridge is a unified control plane for data movement that runs 20,000 distinct jobs and 300,000 executions a week. It has three interfaces: a web UI for non-technical users, a GraphQL API for programmatic access and YAML configuration as code for advanced use. It separates what the user intends from how the job runs and enforces governance centrally, so the tool on top is interchangeable and the control plane stays fixed.
+[Netflix Data Bridge](https://netflixtechblog.com/the-evolution-of-cassandra-data-movement-at-netflix-6e13329c80a1) gives teams a shared way to describe data movement. Netflix could change the implementation underneath while keeping those parameters stable.
 
-Airbnb Skipper is an embedded workflow engine for durable execution. It needs no external runtime, because it uses the service's own database, and it runs more than 15 production use cases. Its design principle is to govern through existing infrastructure with no new layer on top. MCP follows the same instinct: it connects agents to the systems that already exist.
+[Airbnb’s Skipper](https://skipper.airbnb.tech/docs/) lets engineers write long-running workflows in Java or Kotlin. The workflow engine handles the work of resuming execution after interruptions.
 
-None of these organizations asked which AI tool to standardize on. They asked what their platform exposes to agents and how to govern that access.
+The Netflix and Airbnb examples are useful analogies. If I can keep a workflow stable while switching the engine underneath, I want the same freedom when switching agents.
 
 #### The commercial version
 
 Internal developer platforms (IDPs) are turning from a service catalog with documentation into a control plane for agents:
 
-- Backstage, Port and Cortex provide the service catalog, golden paths and policy enforcement. They now expose these through MCP servers, so agents can query and act on them.
-- [73% of platform teams](https://leanopstech.com/blog/platform-engineering-trends-2026/) have integrated AI assistants into at least one workflow (Cloud Native Computing Foundation (CNCF) Platform Engineering Survey 2026).
-- Gartner projects that 80% of large engineering organizations will have platform teams by 2027, up from 45% in 2024.
+- Start with a service catalog. Can the agent find the right owner, deployment instructions and tests for a service?
+- Check which operations the platform exposes. Looking up the deployment history and starting a deployment deserve different permissions.
+- Keep a record of what ran, who authorized it and how to undo it.
 
 The composable pattern wins: a portal (Backstage or Port), provisioning (Terraform or Crossplane), delivery (ArgoCD), observability (Grafana or Datadog) and an AI layer. Organizations assemble these parts themselves and don't buy them as a bundle.
 
@@ -432,13 +426,13 @@ Take a change to customer records. A developer might submit a pull request. A bu
 
 #### The cost nobody budgeted for
 
-The pricing model for AI coding tools is changing under everyone's budgets, and flat-rate subscriptions are ending. Cursor moved to token-based billing above a usage cap. GitHub Copilot Code Review now charges against Actions minutes. Claude Code's Max plan ($200 a month) has hard token ceilings that heavy users hit mid-month. The industry is moving to consumption-based pricing, and consumption grows with agent autonomy, whatever the headcount.
+A subscription price tells you what it costs to give someone access. It can leave out model usage, build minutes and the time spent checking the result.
 
-So the more autonomous the agent, the more tokens it burns. A multi-step agentic loop (plan, implement, test, fix, re-test) can consume 500,000 to 2 million tokens per task. Current API rates are $3-15 per million input tokens and $15-75 per million output tokens, depending on the model. At those rates a single complex refactoring session costs $5-30. Multiply that by a team of twenty running agents every day, and the monthly bill looks nothing like "Copilot at $19 a seat".
+Here’s a made-up rate card so you can substitute your own figures. At $4 per million input tokens and $20 per million output tokens, a task using 500,000 input and 50,000 output tokens costs $3 before caching, build time and other charges. Repeat that task ten times and it costs $30. Did the tenth attempt get merged?
 
 Autonomous agents in multi-step loops raise the cost further. A review agent flags a test failure. A fix agent writes a patch and pushes it, CI runs, and another agent reads the failure log and retries with a different approach. The human who would have looked at the terminal and stopped the loop is asleep, and the agents keep going.
 
-Agentic loops without a circuit breaker, where agents retry, revert and try again indefinitely, have reportedly produced overnight CI bills of $10,000-50,000 at early adopters. I've heard this from platform engineers at several companies, but no public case study names an organization, so treat the range as hearsay until one does. Only 27% of organizations set hard limits on token usage (CloudBees, 2026), and the rest find out from the invoice.
+I’d set a spending limit and a retry limit before scheduling overnight work. A task that hits either limit should stop and leave the last diff and test result for a person to inspect.
 
 Platform teams are answering with a new infrastructure discipline. It sets hard token quotas at the organization level and CI minute budgets per agent. It detects loops automatically, halting when the same diff hash arrives twice, and escalates to a human when the retry count passes a threshold. Platform teams building the agent control plane have to treat FinOps (cloud cost management) as a first-class requirement from the start.
 
@@ -462,11 +456,11 @@ Vendor marketing promises faster delivery, happier developers and more output pe
 
 #### The incident rate
 
-[89%](https://qodo.ai/resources/the-ai-coding-paradox) of enterprise engineering organizations have had at least one AI-related production incident (Qodo/Censuswide, 500 US IT engineers, March 2026). One in four has suffered a complete system outage caused directly by AI-generated code. At the largest enterprises, those with more than 10,000 employees, the outage rate reaches 40%.
+[Qodo](https://www.qodo.ai/blog/state-of-ai-code-quality-report-2026/) reports that 89% of organizations in its research had experienced an AI-related production incident. Censuswide surveyed 500 US software developers and 300 US engineering leaders at organizations already using AI in development. The groups answered separate questions. That sample can’t tell us the incident rate across all engineering teams.
 
-[81%](https://cloudbees.com/newsroom) of enterprise technology leaders report production failures tied to AI-generated code (CloudBees, 213 leaders, May 2026).
+In a [CloudBees survey](https://www.cloudbees.com/newsroom/enterprise-technology-leaders-report-production-failures-from-ai-generated-code) of 213 enterprise technology leaders, 81% reported production failures linked to AI-generated code.
 
-[43%](https://venturebeat.com/technology/43-of-ai-generated-code-changes-need-debugging-in-production-survey-finds) of AI-generated code changes need manual debugging in production even after passing QA (quality assurance) and staging (Lightrun, 200 SRE (site reliability engineering) and DevOps leaders, 2026).
+[Lightrun and VentureBeat](https://lightrun.com/ebooks/state-of-ai-powered-engineering-2026/) asked 200 site reliability and DevOps leaders about debugging. Respondents estimated that 43% of AI-suggested changes needed manual debugging in production even after passing earlier checks.
 
 Most of these numbers come from vendors that sell a fix for the problem they measure. Qodo sells AI code review and test generation, Lightrun sells production debugging, and Sonar (below) sells code quality tooling. That doesn't make the numbers wrong. But a company with a stake in the answer chose each sample and wrote each question, so read the figures as the direction of the problem and not its exact size. They all point the same way, and none of them describes an edge case.
 
@@ -474,26 +468,26 @@ Most of these numbers come from vendors that sell a fix for the problem they mea
 
 In [Sonar’s survey of more than 1,100 developers](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding/), respondents estimated that AI helped produce 42% of the code they committed. They expected that share to reach 65% by 2027. Yet 96% said they didn’t fully trust the output. Think back to that service migration. How would a reviewer know which reads had to return the latest value?
 
-Developers spend an average of 38% of their work week, roughly two full days, on debugging, verification and environment-specific troubleshooting linked to AI output (Lightrun).
+In the same study, Lightrun put the time spent verifying fixes through repeated deployments at 38% of the developer week. I’d measure that on my own team before making a purchasing decision.
 
-AI coding tools made writing code faster and everything *after* writing code slower.
+If writing a patch takes ten minutes and establishing that it works takes two days, I know where I’d invest the next hour.
 
 #### The testing tautology
 
 Two agents can make the same wrong assumption. If the first writes the implementation and the second copies that assumption into the tests, you can have 90% coverage and still ship the bug.
 
-False coverage is more dangerous than low coverage, because low coverage signals the risk and false coverage hides it. A test written by the same model that wrote the code can't verify that code independently; it only reflects the code back.
+Low coverage is an obvious warning. High coverage can hide a missing requirement. I’d ask where the expected result for each important test came from.
 
-The tools that will command a premium in 2027 are those that break this tautology:
+Here are four ways I’d bring another perspective into review.
 
-- TDD-first agents: Qodo's Alpha Agent applies test-driven development (TDD). Qodo also ran the incident survey above, so weigh this example with that in mind. It generates tests from the spec *before* the implementation, then uses those tests as the acceptance gate for code generation, so the test and the code have different authors by design.
-- Formal property-based verification: Hypothesis (Python), fast-check (TypeScript) and jqwik (Java) generate thousands of random inputs against declared invariants, with no LLM heuristics involved. If the property holds, it holds however the code was written.
-- Mutation testing: Stryker, pitest and mutmut inject faults into the code and check whether the tests catch them. A suite with 90% coverage and a 40% mutation score misses most of the faults it should catch. Mutation score measures directly whether the existing tests catch faults, which coverage can't show. Property-based tests answer a different question, whether the invariants hold, so the two complement each other.
+- Test-driven development. Write a failing test from the spec before generating the implementation. Check the expected result with someone who understands the business rule.
+- Property-based testing. Tools such as Hypothesis, fast-check and jqwik generate inputs and check whether an invariant holds across the cases they try.
+- Mutation testing. Stryker, PIT and mutmut introduce small changes and check whether the tests catch them. If a change survives, look at whether it altered behavior you care about.
 - Multi-model review: a different model, or a model from a different provider, reviews the code one model wrote; for example, Claude writes and GPT reviews. Their blind spots don't overlap perfectly, so this improves on self-review structurally, though it guarantees nothing.
 
 #### The technical debt no one wrote
 
-A [preprint study](https://arxiv.org/abs/2603.28592), not yet peer-reviewed, analyzed 302,600 verified AI-authored commits across 6,299 repositories and found 484,366 distinct issues they introduced. Code smells made up 89.3% of all issues. More than 15% of commits from every AI coding assistant introduce at least one issue. 22.7% of those issues survive to the latest revision, unfixed and accumulating.
+A [study of 302,600 AI-authored commits across 6,299 repositories](https://arxiv.org/abs/2603.28592) used static analysis to track issues introduced by those changes. Of the 484,366 issues it identified, 89.3% were code smells. At the last revision studied, 22.7% of tracked issues were still present. A code smell is a maintenance warning. Counting it as a production failure would inflate the result.
 
 This debt differs structurally from debt that humans write. Suppose agents wrote 65% of a codebase, and humans reviewed it at the architectural level without inspecting line 4052. The codebase then becomes progressively *alien*: correct, working, even well structured, and understood by nobody on the team. When that model version is deprecated and a new model modifies the same file, the new model may not understand the implicit decisions of the old one.
 
@@ -501,7 +495,7 @@ Design decisions that used to live in the team's memory are being replaced by pr
 
 #### The secrets problem
 
-[64% of valid secrets](https://csoonline.com/article/4171954) found in 2022 were still unrevoked in 2026 (GitGuardian). AI coding speeds up the creation of secrets more than their revocation: developers paste credentials into prompts, and code suggestions reproduce API keys from training data. New secrets appear faster than governance can clean them up.
+When a credential lands in a repository, removing it from the next diff won’t revoke it. [GitHub’s secret scanning guidance](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning) is a useful starting point. Decide who owns rotation and how the team will confirm it happened.
 
 #### What this means
 
@@ -570,7 +564,7 @@ Here are four ways this could play out, and what would make me change my mind ab
 
 This is the most likely outcome. The markets deepen their specialization: pro-dev tools become agent orchestration platforms, and enterprise low-code platforms become the governance layer for every agent working on enterprise data. Citizen-dev tools settle into their segment, useful for disposable software and limited by their security ceiling.
 
-The evidence: 73% of developers use several tools, and the market is fragmenting into eight or more categories. Enterprise budget holders standardize on one or two tools within a segment and none across segments. And IDE history sets a precedent, because classical IDEs, VS Code and Vim still coexist after decades of supposed consolidation.
+Ivern’s respondents give one reason to take this scenario seriously. Many already use several tools. My own experience with editors points in the same direction. I’d look for the pattern to hold when a team has to renew its subscriptions.
 
 This scenario weakens if a single agent consistently outperforms specialized tools on their own benchmarks. The same agent would have to win SWE-Bench for pro-dev, metamodel traversal for low-code and no-config onboarding for citizen-dev, all three at once.
 
@@ -600,13 +594,13 @@ A fourth scenario sits outside the A/B/C frame. A, B and C are market outcomes, 
 
 #### Scenario D: On-device AI collapses the cost structure
 
-AI inference moves to the edge: Apple Silicon with 128GB or more of unified memory, dedicated NPUs (neural processing units) and next-generation laptop GPUs. The model runs where the developer sits, with no API call, no vendor and no network latency.
+Imagine running the model on the developer’s own hardware. A local request avoids a round trip to a hosted model, though the agent may still call remote tools.
 
-The memory already exists. The Mac Studio with M3 Ultra shipped in March 2025 with up to 512GB of unified memory, and [Apple has since cut the top option to 256GB](https://9to5mac.com/2026/03/05/apple-no-longer-offers-m3-ultra-mac-studio-with-original-highest-ram-configuration/). 256GB is enough to run a 70B-parameter model at full precision with a 200,000-token context window. What keeps the VRAM tax in place is price: a 256GB configuration costs more than the $5,000 line in the signal below, so only developers whose employers buy top-spec hardware escape it today.
+[Apple announced the M3 Ultra Mac Studio in March 2025](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/) with up to 512 GB of unified memory. Being able to load a model is one hurdle. Getting a useful answer fast enough to stay in the flow is another.
 
-If frontier-competitive inference becomes a one-time hardware purchase amortized over three years, the SaaS subscription model loses pricing power. The compliance argument becomes trivial, because no data leaves the machine. Governance gets simpler, because the organization controls the model, the weights and the guardrails.
+If a one-time hardware purchase can handle the team’s hardest tasks for three years, subscription vendors will have to justify their price. Running the model locally may simplify data handling. You still need to check where the agent sends logs, prompts and tool calls.
 
-The current evidence against it: on-device models today (32B parameters) still lag frontier models (400B or more) on long-horizon reasoning across many files. DeepSeek V4 Pro, at 80.6% on SWE-Bench Verified, has open weights, but the gap is closing and hasn't closed. Reasoning at the architecture level and coherence across a codebase still favor models at datacenter scale.
+What would hold me back today is a long task across many files. I’d want to measure time to a correct change, including the retries and human corrections, on the actual machine I’m buying.
 
 The falsifiable signal: a 70B+ open-weight model running on consumer hardware (a machine under $5,000) comes within 3 percentage points of the Claude and GPT frontier models on SWE-Bench Verified. When that happens, cheap local hardware threatens the subscription model itself.
 
@@ -614,7 +608,7 @@ Scenario D doesn't remove the need for governance, specs and platform engineerin
 
 ### What to Watch
 
-Here’s what I’m watching and what would change my mind.
+These are my proposed tests for the scenarios. The numerical thresholds are judgments about what would change my mind.
 
 | Signal | What it updates |
 |--------|-----------------|
@@ -624,12 +618,12 @@ Here’s what I’m watching and what would change my mind.
 | Agent swarms reach >80% task completion at enterprise scale | One developer can do much more alone |
 | Backstage, Port or Harness ships MCP routing as a GA default | The platform layer becomes a commercial default |
 | A big tech company publishes its agent platform architecture openly | IDP vendors accelerate; the advantage of building in-house shrinks |
-| A major observability vendor ships tooling for an AI audit plane | Multi-agent debugging moves from custom builds to products |
+| MCP overhead falls below twice the cost of the same CLI task | Compare the remaining premium with the value of shared access controls |
 | An agentic loop incident costing five figures becomes public, naming the organization | FinOps reaches the board; hard token quotas become standard |
 | A major vibe coding platform ships a governance tier with audit logs | Citizen-dev moves toward enterprise |
 | OutSystems Context Graph reaches 10%+ customer adoption | Platform openness confirmed at scale; the structural advantage moves from claim to data |
 | Mitigations for MCP overhead close the cost gap between CLI and MCP to <2x | The cost advantage of the CLI disappears; the governance premium of MCP is justified |
-| A 70B+ open-weight model on consumer hardware comes within 3% of the frontier on SWE-Bench | Scenario D: the subscription model comes under heavy pressure; self-hosting becomes the default |
+| A 70B+ open-weight model on a machine under $5,000 comes within 3 percentage points of frontier models on SWE-Bench Verified | Scenario D becomes more plausible |
 
 ---
 
@@ -648,41 +642,31 @@ That’s the time I’d protect.
 ### Data and Research
 
 - Ivern AI, "State of AI Agents in Development" (n=312 developers, April 2026): [ivern.ai](https://ivern.ai/blog/state-of-ai-agents-developer-survey-2026)
-- Qodo and Censuswide, "The AI Coding Paradox" (n=500 US IT engineers, March 2026): [qodo.ai/resources/the-ai-coding-paradox](https://qodo.ai/resources/the-ai-coding-paradox)
+- [Qodo and Censuswide, State of AI Code Quality](https://www.qodo.ai/blog/state-of-ai-code-quality-report-2026/)
 - Sonar, "State of Code Developer Survey" (n=1,100+ developers, January 2026): [sonarsource.com](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding)
-- Lightrun, "State of AI-Powered Engineering" (n=200 SRE and DevOps leaders, 2026): [venturebeat.com](https://venturebeat.com/technology/43-of-ai-generated-code-changes-need-debugging-in-production-survey-finds)
-- CloudBees, "State of Code Abundance" (n=213 enterprise technology leaders, May 2026): [cloudbees.com/newsroom](https://cloudbees.com/newsroom)
-- Study of technical debt introduced by AI (302,600 commits, 6,299 repositories; preprint, not yet peer-reviewed): [arxiv.org/abs/2603.28592](https://arxiv.org/abs/2603.28592)
-- Tian Pan, "The Agent Specification Gap" (2026; cites the 41.8% failure rate from specification gaps and the SLUMP benchmark): [tianpan.co](https://tianpan.co/blog/2026-04-19-agent-task-specification-gap)
-- GitGuardian, data on secret revocation (64% unrevoked since 2022): [csoonline.com](https://csoonline.com/article/4171954)
-- SWE-Bench Verified leaderboard (May 2026): [swebench.com](https://swebench.com)
-- CNCF Platform Engineering Survey (73% of platform teams have integrated AI, 2026): [via leanopstech.com](https://leanopstech.com/blog/platform-engineering-trends-2026/)
-- Gartner: 80% of large organizations with platform teams by 2027; 84% of organizations with fusion teams (2024)
+- [Lightrun and VentureBeat, State of AI-Powered Engineering](https://lightrun.com/ebooks/state-of-ai-powered-engineering-2026/)
+- [CloudBees, enterprise technology leaders survey](https://www.cloudbees.com/newsroom/enterprise-technology-leaders-report-production-failures-from-ai-generated-code)
+- [Debt Behind the AI Boom, a study of 302,600 commits across 6,299 repositories](https://arxiv.org/abs/2603.28592)
 
 ### Products and Announcements
 
 - GitHub Copilot Code Review (60 million reviews, 12,000 organizations): [github.blog](https://github.blog/ai-and-ml/github-copilot/60-million-copilot-code-reviews-and-counting/)
 - GitHub "Fix with Copilot" (May 2026): [github.blog/changelog](https://github.blog/changelog/2026-05-19-easily-apply-copilot-code-review-feedback-with-copilot-cloud-agent/)
-- GitHub Copilot Code Review billing moves to Actions minutes (2026-06-01): [github.blog/changelog](https://github.blog/changelog/2026-04-27-github-copilot-code-review-will-start-consuming-github-actions-minutes-on-june-1-2026/)
 - GitHub one-click fix for failing Actions (May 2026): [github.blog/changelog](https://github.blog/changelog/2026-05-18-one-click-fixes-for-failing-actions-with-copilot-cloud-agent/)
 - GitHub Spec Kit: [github.com/github/spec-kit](https://github.com/github/spec-kit)
-- Anthropic model deprecations (Claude 3 Opus retired 2026-01-05): [platform.claude.com](https://platform.claude.com/docs/en/about-claude/model-deprecations)
-- Google PaLM API deprecation (August 2024): [ai.google.dev](https://ai.google.dev/palm_docs/deprecation)
-- Mac Studio M3 Ultra memory options (9to5Mac, March 2026): [9to5mac.com](https://9to5mac.com/2026/03/05/apple-no-longer-offers-m3-ultra-mac-studio-with-original-highest-ram-configuration/)
+
+- [Apple, M3 Ultra Mac Studio announcement](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)
 - Cursor data use and Privacy Mode: [cursor.com/data-use](https://cursor.com/data-use)
-- GitLab Code Review Flow ($0.25 per MR, March 2026): [about.gitlab.com/blog](https://about.gitlab.com/blog/agentic-code-reviews-with-flat-rate-pricing)
-- GitLab 19.0 Developer Flow (May 2026): [about.gitlab.com/blog](https://about.gitlab.com/blog/transform-mrs-to-automated-workflow)
-- Claude Code as an external agent in GitLab: [about.gitlab.com/blog](https://about.gitlab.com/blog/claude-code-and-gitlab)
+- [GitLab Code Review Flow](https://docs.gitlab.com/user/duo_agent_platform/flows/foundational_flows/code_review/)
+- [GitLab Developer Flow](https://docs.gitlab.com/user/project/merge_requests/developer/)
 - Cursor 3: [cursor.com/blog/cursor-3](https://cursor.com/blog/cursor-3)
 - Zed Agent Client Protocol (ACP): [zed.dev/acp](https://zed.dev/acp)
-- OpenCode: [github.com/opencode-ai/opencode](https://github.com/opencode-ai/opencode)
-- Codex CLI (OpenAI): [openai.com/index/introducing-codex](https://openai.com/index/introducing-codex)
-- Augment Code (51.80% on SWE-Bench Pro): [augmentcode.com](https://augmentcode.com)
+- [OpenCode](https://github.com/anomalyco/opencode)
+- [Codex CLI](https://github.com/openai/codex)
 - Amazon Q Developer Transform: [aws.amazon.com/q/developer/transform](https://aws.amazon.com/q/developer/transform)
-- Amazon Q Developer pricing: [aws.amazon.com/q/developer/pricing](https://aws.amazon.com/q/developer/pricing)
-- OpenClaw (374,000 stars): [github.com/openclaw/openclaw](https://github.com/openclaw/openclaw)
+- [OpenClaw](https://github.com/openclaw/openclaw)
 - Trae IDE (ByteDance): [trae.ai](https://trae.ai)
-- CodeRabbit (2 million repositories, $40M in annual recurring revenue): [landing.coderabbit.ai](https://landing.coderabbit.ai)
+- [CodeRabbit](https://www.coderabbit.ai/)
 - Cycode AIBOM and ADLC Security: [cycode.com/adlc-security](https://cycode.com/adlc-security)
 - Mendix mx-cli: [github.com/mendixlabs/mxcli](https://github.com/mendixlabs/mxcli)
 - Meowary (my context engineering template): [github.com/retran/meowary](https://github.com/retran/meowary)
@@ -690,7 +674,7 @@ That’s the time I’d protect.
 ### Compliance and Legal
 
 - EU AI Act implementation timeline: [ai-act-service-desk.ec.europa.eu](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
-- CVE-2025-48757 (Lovable RLS vulnerability, CVSS 9.3): [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2025-48757)
+
 - *Doe v. GitHub* (court order): [courtlistener.com](https://storage.courtlistener.com/recap/gov.uscourts.cand.407208/gov.uscourts.cand.407208.220.1.pdf)
 - US Executive Order 14179 (January 2025), removing barriers to AI adoption: [whitehouse.gov](https://www.whitehouse.gov/presidential-actions/removing-barriers-to-american-leadership-in-artificial-intelligence/)
 - US Executive Order 14365 (December 2025), AI Litigation Task Force and state regulation: [whitehouse.gov](https://www.whitehouse.gov/presidential-actions/executive-order-on-artificial-intelligence/)
@@ -700,5 +684,6 @@ That’s the time I’d protect.
 
 | Version | Date | Changes |
 |---|---|---|
+| 2.1 | 2026-12-24 | Checked figures against original reports, clarified survey samples and added a worked cost example. |
 | 2.0 | 2026-12-24 | Clarified the examples and terminology, checked legal and product details, and added two dated notes on GitHub Copilot. |
 | 1.0 | 2026-05-27 | First publication. |

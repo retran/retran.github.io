@@ -1,0 +1,179 @@
+---
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  headings: MarkdownHeading[];
+  russian: boolean;
+}
+
+const { headings, russian } = Astro.props;
+const includeSubsections = headings.filter(h => h.depth === 2).length < 8;
+const sections = headings.filter(h => h.depth === 2 || (includeSubsections && h.depth === 3));
+const label = russian ? 'Оглавление' : 'Contents';
+---
+
+<div class="progress" aria-hidden="true"></div>
+<div class="guide">
+  <details>
+    <summary>{label}</summary>
+    <nav aria-label={label}>
+      <a href="#top">↑ {russian ? 'К началу' : 'Back to top'}</a>
+      {sections.map(h => (
+        <a href={'#' + h.slug} class:list={{sub: h.depth === 3}}>{h.text}</a>
+      ))}
+    </nav>
+  </details>
+</div>
+
+<style>
+  .progress {
+    position: fixed;
+    inset: 0 0 auto;
+    height: 3px;
+    background: var(--color-link);
+    transform: scaleX(0);
+    transform-origin: left;
+    z-index: 20;
+  }
+  .guide {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 3rem;
+    font-size: .85rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+  }
+  details {
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-heading);
+    padding: .8rem 0;
+  }
+  nav {
+    max-height: 65vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: .5rem;
+  }
+  nav a {
+    display: block;
+    padding: .5rem .75rem;
+    border-left: 2px solid var(--color-border);
+    color: var(--color-text);
+  }
+  nav a.sub { padding-left: 1.5rem; }
+  nav a:hover, nav a[aria-current] {
+    color: var(--color-link);
+    background: var(--color-bg-accent);
+    border-color: currentColor;
+  }
+  :global(#article-body) { overflow-wrap: anywhere; }
+  :global(#article-body table) { display: block; overflow-x: auto; }
+  :global(#article-body :is(h2,h3,h4)) { scroll-margin-top: 4rem; }
+  :global(.copy-section) {
+    font: inherit;
+    font-size: .85em;
+    color: var(--color-link);
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: .15em .4em;
+    opacity: .7;
+  }
+  :global(.copy-section:is(:hover,:focus-visible)) { opacity: 1; }
+  @media (min-width: 1280px) {
+    .guide { height: 0; top: 1rem; margin: 0; }
+    details {
+      margin-left: calc(100% + 1rem);
+      width: min(17rem, calc(50vw - 400px - 3rem));
+      border: none;
+    }
+    nav { max-height: calc(100vh - 6rem); }
+    nav a { padding-block: .35rem; }
+    :global(#article-body :is(h2,h3,h4)) { scroll-margin-top: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html) { scroll-behavior: auto; }
+  }
+  @media print {
+    .guide, .progress, :global(.copy-section) { display: none; }
+    :global(#article-body table) { display: table; }
+  }
+</style>
+
+<script>
+  const body = document.querySelector<HTMLElement>('#article-body')!;
+  const progress = document.querySelector<HTMLElement>('.progress')!;
+  const menu = document.querySelector<HTMLDetailsElement>('.guide details')!;
+  const wide = matchMedia('(min-width: 1280px)');
+  const russian = body.closest('[lang]')?.getAttribute('lang') === 'ru';
+  const links = Array.from(menu.querySelectorAll('nav a'));
+  const targets = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1)))!);
+
+  function syncMenu() {
+    menu.open = wide.matches;
+  }
+  syncMenu();
+  wide.addEventListener('change', syncMenu);
+  menu.addEventListener('click', event => {
+    if (!wide.matches && (event.target as Element).closest('a')) menu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open && !wide.matches) {
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    }
+  });
+
+  let active: HTMLAnchorElement | undefined;
+  function update() {
+    const rect = body.getBoundingClientRect();
+    const fraction = -rect.top / Math.max(1, rect.height - innerHeight);
+    progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, fraction)) + ')';
+    let index = 0;
+    for (let i = 1; i < targets.length; i++) {
+      if (targets[i].getBoundingClientRect().top > 88) break;
+      index = i;
+    }
+    if (links[index] === active) return;
+    active?.removeAttribute('aria-current');
+    active = links[index];
+    active.setAttribute('aria-current', 'location');
+    if (wide.matches && menu.open && !menu.matches(':hover, :focus-within')) {
+      const nav = active.parentElement!;
+      const offset = active.getBoundingClientRect().top - nav.getBoundingClientRect().top;
+      if (offset < 0 || offset + active.offsetHeight > nav.clientHeight)
+        nav.scrollTop += offset - nav.clientHeight / 3;
+    }
+  }
+  for (const heading of body.querySelectorAll('h2[id], h3[id], h4[id]')) {
+    const button = document.createElement('button');
+    const label = russian ? 'Скопировать ссылку на раздел' : 'Copy section link';
+    button.type = 'button';
+    button.className = 'copy-section';
+    button.title = label;
+    button.setAttribute('aria-label', label + ' — ' + heading.textContent);
+    button.textContent = '#';
+    button.addEventListener('click', async () => {
+      const url = new URL(location.pathname, location.origin);
+      url.hash = heading.id;
+      try {
+        await navigator.clipboard.writeText(url.href);
+        button.textContent = '✓';
+        window.setTimeout(() => { button.textContent = '#'; }, 1600);
+      } catch {
+        window.prompt(label, url.href);
+      }
+    });
+    heading.append(button);
+  }
+  new ResizeObserver(update).observe(body);
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+</script>

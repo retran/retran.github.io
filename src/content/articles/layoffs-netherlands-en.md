@@ -8,7 +8,7 @@ draft: false
 
 <div class="post-meta">
 
-_Version 1.2, December 2026._
+_Version 1.3, December 2026._
 
 [Русская версия](/articles/layoffs-netherlands-ru)
 
@@ -39,7 +39,7 @@ The guide draws on the text of the law ([Burgerlijk Wetboek, Books 2 and 7](http
 1. Don’t resign under pressure. You risk losing WW, statutory severance and your leverage (Sections 4 and 9).
 2. Sign nothing at the meeting. Say "Thank you, I'll review this with my lawyer" and leave. Every agreement can be negotiated (Section 8).
 3. Don't agree "in principle" in writing: a termination agreement doesn't have to be one document, and an "OK, agreed" in an email can become one. Write "I'm discussing this with my lawyer."
-4. You can cancel even a signed agreement without giving a reason within 14 days, or within three weeks if the agreement doesn't mention this right (Section 8).
+4. Once a VSO is concluded, you generally have 14 days to cancel in writing, or 21 if it omits that right. Check your emails for the earliest possible agreement date and see the six-month exception in Section 8.
 5. The company can't pick the "weak" performers for a layoff: in an economic layoff, people are selected by a formal selection rule (*afspiegeling*), and performance and loyalty count only in narrow exceptions (Section 2). A sudden PIP before a layoff is a warning sign (Section 5).
 6. Planning 20 or more economic dismissals in one UWV region within three months triggers collective redundancy rules. Count VSOs too. Check notification, union consultation and the usual one-month wait (Section 3).
 7. Sick leave doesn't stop a layoff if the UWV received the application before you fell ill (Section 10).
@@ -98,7 +98,7 @@ An employer can end a permanent contract in three ways, against your will or wit
 The law (7:669 BW) lists the grounds by letter. Knowing them, you can tell which ground the company is building when it starts a PIP, complains about "the relationship" or rewrites your role.
 
 - (a) Economic reasons (*bedrijfseconomische redenen*): jobs disappear through a reorganisation, losses or a business line closing. Route: the UWV.
-- (b) Illness longer than 104 weeks, with no recovery expected within the next six months. Route: the UWV.
+- (b) [Long-term incapacity](https://www.uwv.nl/nl/ontslag/ontslag-na-2-jaar-arbeidsongeschiktheid-ziekte). Once dismissal protection expires (usually after 104 weeks), the UWV checks whether within 26 weeks you could resume your own work, even with adjustments, or move to suitable work within the company or group, with training if needed.
 - (c) Frequent sick leave with unacceptable consequences for the work. Route: the court (subdistrict court, *kantonrechter*).
 - (d) Poor performance after a genuine opportunity to improve. Route through the court (Section 5).
 - (e) Culpable conduct serious enough to make continued employment unreasonable. A prior warning isn’t always required.
@@ -596,7 +596,7 @@ Sometimes the company says: "Choose: a 30-day PIP or a package of two months' sa
 - If you pass, ask for written confirmation that the goals were met.
 - If you fail, the company goes to the court (subdistrict court, *kantonrechter*) on the "poor performance" ground or offers a VSO. The court reads the whole file, including your replies. If the file is weak, the court refuses, the contract continues and the price of a VSO goes up.
 - If the PIP covers a layoff or retaliation, the company is swapping the ground: an economic layoff must go through the UWV under the selection rule (*afspiegeling*). The swap gives you an argument in court and leverage in negotiations (Sections 6 and 14).
-- For a highly skilled migrant (*kennismigrant*), a PIP doesn't affect the visa by itself: only the contract end date does.
+- A PIP by itself doesn’t end a *kennismigrant* permit. Check any change in duties, pay, sponsor or contract dates against the IND rules.
 
 ## Section 6. Dismissal as retaliation
 
@@ -845,7 +845,7 @@ Without "WW-proof" clauses, the UWV may refuse the benefit or start it later. Th
 
 ### 14 days to cancel
 
-After signing, you have [14 days to cancel the agreement without giving a reason](https://wetten.overheid.nl/BWBR0005290/). If the company didn't mention this right in the agreement, the period extends to three weeks. Cancel with a written, dated message to your employer, ideally by letter and email at the same time.
+Under [Article 7:670b BW](https://wetten.overheid.nl/BWBR0005290/), you normally have 14 days after the VSO is concluded to cancel it in writing without giving a reason. If the agreement omits that right, you have 21 days. [Written agreement by email can count](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:14903). If you accepted the final terms on Monday and signed on Friday, don’t assume Friday starts the clock. Have your lawyer check the exchange immediately. Send your cancellation to the employer and keep proof of receipt.
 
 Read the agreement before you sign anyway: if you cancel, a new agreement within six months comes without a cancellation right. Companies sometimes write that the payment comes only after the 14 days have passed, and that's normal.
 
@@ -874,7 +874,7 @@ If the company won't move on the amount, negotiate other items: each one is wort
 - Don't sign while on sick leave without a lawyer: you could lose both your sick pay and your WW.
 - Don't accept an end date before the notice period ends unless the gap is compensated.
 - Don't sign a waiver of claims if you have a separate claim (harassment, discrimination) that the amount doesn't cover.
-- Don't sign before you've put your arguments about the company's risks on the table (Section 15): after signing and the 14-day period, only narrow grounds remain.
+- Raise your arguments before agreeing to the final terms. Once the cancellation period expires, challenging a VSO gets much harder (Section 8).
 - Don't sign an untranslated text if you don't read Dutch. Ask for an English version or a translation, and have your lawyer check that the versions match.
 
 ### Settling through mediation
@@ -887,7 +887,7 @@ If the relationship is damaged but the parties want to settle, the company may s
 - The mediator isn't your lawyer and doesn't protect your interests. Bring your lawyer to the meetings or consult them between meetings, and don't sign the final text until your lawyer has checked it.
 - Mediation is voluntary, and you can stop it at any time. The exception is sick leave: if the company doctor recommends mediation, refusing without a medical reason can hurt you (Section 10).
 - If the company uses the meetings to pressure you or stall, tell the mediator, and if that doesn't help, stop the mediation.
-- After you sign at the mediator's office, you still have 14 days to cancel the VSO.
+- Mediation doesn’t restart the clock. Check when you first agreed to the final terms in writing (Section 8).
 - On a low income, you can get a state contribution to mediation (*mediationtoevoeging*): the state pays part of the costs. Check the conditions with the free legal advice service ([Het Juridisch Loket](https://www.juridischloket.nl)).
 
 ## Section 9. Money
@@ -949,10 +949,10 @@ During the first 2 years of illness, [the employer can't dismiss you through the
 
 | Situation | Protected? |
 |---|---|
-| You fell ill before the UWV received the application | ✅ Yes, the UWV will refuse or postpone |
+| Illness began before the UWV received the application | Generally protected. Check the exceptions below and the [UWV rules](https://www.uwv.nl/nl/ontslag/opzegverbod). |
 | You fell ill after the UWV received the application | 🚩 [No](https://wetten.overheid.nl/BWBR0005290/) |
 | You fell ill after the application, the UWV refused, and the company goes to court | 🚩 No. [The Supreme Court ruled in 2022](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2022%3A276) that the exception applies in court too |
-| You fell ill before the application, but the illness is expected to end within 4 weeks of the UWV decision | 🚩 No, the UWV can grant the permit, but the company can give notice only after you recover |
+| Protection is expected to end within four weeks after the UWV decision | The UWV may issue a permit. The employer must wait until the ban ends to give notice. |
 | The company closes its business entirely | 🚩 No |
 | You sign a VSO | 🚩 No, you're agreeing yourself |
 
@@ -1004,7 +1004,7 @@ On a temporary contract your main question is whether the company will renew it.
 - Under the duty to give notice of renewal (*aanzegplicht*), the company must tell you in writing one month before a temporary contract of 6 months or more ends whether it will renew it and on what terms. If it doesn't, it owes you compensation for missing notice (*aanzegvergoeding*) of up to one month's salary, and if it tells you late, an amount in proportion to the delay. You must claim within 3 months of the breach.
 - Under the chain rule (*ketenregeling*), successive temporary contracts generally become permanent on the fourth contract or as soon as the chain exceeds three years. Gaps over six months usually break the chain. Check the CAO for exceptions.
 - A probation period (*proeftijd*) is valid only if it's in writing. A contract of 6 months or less can't have one, a contract longer than 6 months but shorter than 2 years can have at most one month, and a contract of 2 years or more or a permanent contract at most two months. A second probation period with the same employer is invalid unless the new job clearly needs different skills or responsibilities, and then a dismissal "during probation" is invalid too. Check for CAO exceptions to the one-month limit.
-- During probation the company can dismiss you without a reason, but if you ask, it must give the reason in writing. The reason can't be discriminatory, such as pregnancy, illness or origin.
+- During valid probation, either side can terminate immediately. On request the other side must give the reason in writing. [Dismissal while sick is possible](https://www.uwv.nl/nl/ontslag/ontslag-tijdens-ziekte). Discrimination, including on grounds of pregnancy, disability or chronic illness, remains prohibited.
 - A non-compete clause (*concurrentiebeding*) in a temporary contract is invalid unless the contract itself justifies it in writing with a substantial business interest (*zwaarwegend bedrijfsbelang*).
 - You're owed statutory severance (*transitievergoeding*) from the first day of work, also when the employer doesn't renew a temporary contract.
 - If a temporary contract has no early termination clause, neither you nor the company can end it early by giving notice. What remains is an agreement, summary dismissal for an urgent cause (*dringende reden*) or dissolution by the court (*ontbinding*), so a company that wants to part ways earlier will usually have to pay.
@@ -1132,7 +1132,7 @@ Court costs in employment cases are usually small next to the amounts at stake, 
 
 ## Section 15. Turning risk into money
 
-A good settlement costs the company slightly less than its best alternative plus the price of its risk. So count what it costs the company not to settle, not what you want: that cost sets what the company is ready to pay.
+Put two options side by side. What would the company pay under the proposed VSO? What changes if it pursues dismissal instead? The difference gives you arguments for negotiation. Only the company knows its budget.
 
 ### What goes into the price
 
@@ -1140,21 +1140,21 @@ A good settlement costs the company slightly less than its best alternative plus
 |---|---|
 | Statutory severance (*transitievergoeding*) | Usually due after a UWV dismissal. Negotiate the amount in a VSO. |
 | Salary during the UWV or court procedure | While the procedure runs, the contract continues and salary is paid |
-| Notice period | Paid in any case |
+| Notice period | Count only the difference in paid time between the two routes |
 | The company's lawyers | A UWV or court procedure costs the company dozens of lawyer hours |
 | Risk of a UWV or court refusal | After a refusal the company starts over and pays for longer |
-| Risk of fair compensation (*billijke vergoeding*) | For serious culpability, the court awards a payment above the minimum |
-| WMCO risk | A breach of the collective redundancy procedure gives grounds to annul the dismissal and the VSO |
-| Sick leave before the UWV application | Up to 2 years of pay with no way to dismiss through the UWV |
+| Fair compensation (*billijke vergoeding*) | A court may award it under specific statutory grounds. Ask your lawyer which grounds fit the evidence. |
+| WMCO | Check whether Article 7 applies to your notice or VSO and whether you can still file in time |
+| Illness before the UWV application | Check the remaining protection period and exceptions in Section 10 |
 | Reputation and time | A public court case and a dragged-out reorganisation cost money too |
 
 ### The formula
 
-The expected cost to the company of not settling = the unavoidable costs of the procedure + the sum of each risk x its probability. A reasonable settlement lies between your minimum and that sum.
+For each option, add the direct costs and the expected extra costs of disputed outcomes. For each outcome multiply the extra cost by its probability. If two claims cover the same lost wages, count that loss once. If they can succeed together, model the combined outcome separately.
 
 ### A worked example
 
-All figures are illustrative. Your lawyer estimates the probabilities from the facts of your case.
+All numbers are illustrative. Assume the two court outcomes below are mutually exclusive, the extra back pay covers a different period from the procedure and the remaining 70% of cases have neither award.
 
 The inputs: a salary of EUR 8,000 gross a month, EUR 8,640 with holiday allowance, 3 years of service. The company needs 20+ redundancies and is rushing the procedure.
 
@@ -1165,9 +1165,9 @@ The inputs: a salary of EUR 8,000 gross a month, EUR 8,640 with holiday allowanc
 | The company's lawyers for the UWV and court | Assumption | 10,000 |
 | Risk of fair compensation over a disputed selection order (*afspiegeling*) | 20% x 6 months (51,840) | 10,368 |
 | Risk of WMCO annulment with a year's pay and the increase | 10% x 12 months x 1.5 (155,520) | 15,552 |
-| **Expected cost to the company** | | **about 61,800** |
+| **Illustrative cost of the dismissal route** | | **61,840** |
 
-The company's first offer often equals the statutory severance (EUR 8,640). EUR 61,800 is the optimistic case, for a company that rushes and makes mistakes, and it comes with two caveats. The 1.5 multiplier in the last row is the maximum statutory increase for late salary (7:625 BW), and courts often reduce it. While the UWV procedure runs, you keep working, so the salary for that time isn't a pure loss to the company unless it has released you from work.
+Take €61,840 as a scenario, not a settlement ceiling. Suppose the VSO already includes €8,640 in severance and €2,000 in legal fees. That leaves a difference of €51,200 before other adjustments. If the two extra months of work are worth €17,280 to the company, that difference falls to €33,920. The 50% increase for late wages is also a maximum (7:625 BW). The court can reduce it.
 
 ### A conservative case
 
@@ -1186,17 +1186,17 @@ In this example the total comes to roughly two to four times statutory severance
 
 Replace the assumptions with your own figures. The company may use in-house lawyers and you may keep working. If you have no evidence of a selection error, putting a 20% probability on it is a bluff.
 
-You pay too, in lawyer's fees, time, stress and the risk of losing, so the final amount is usually below the full cost to the company. Aim for the middle of the zone between the first offer and the cost to the company as the facts of your case put it.
+Run the comparison for yourself too. Count what you take home, when the money arrives, your legal costs and how much time you have to find another job. Decide which terms you can trade before naming a figure.
 
 ### Market benchmarks
 
 Start with the statutory calculation as a negotiating benchmark. A VSO has no automatic severance floor.
 
-In my experience and that of people I know, with one to five years of service companies in large layoffs often offer about 6 months' salary in total. I have no data behind this number, and it depends on length of service. After one year, 3 months can be a fair offer if the procedure has no weak spots. With a few years of service and a rushed procedure, 3 months is a lowball first offer, made in the hope that you won't negotiate. With long service the benchmark changes: after 18 years the statutory severance alone equals 6 months' salary, so compare the offer with the statutory severance and count how many months the company adds on top.
+I’ve seen offers totalling about six months’ salary in large layoffs involving people with one to five years of service. That’s personal experience. I have no representative data. Ask what’s included. Six months on payroll and six months of severance on top of notice pay are very different deals.
 
 The old subdistrict court formula A x B x C (*kantonrechtersformule*: weighted years of service x salary x correction factor) has been formally abolished but is still used as a benchmark in negotiations. C = 1 means a neutral case, and C goes above 1 when the employer is at fault.
 
-With short service, count in months of salary: with 3 years of service, statutory severance is one month's pay, and a reasonable negotiation covers several months on top for the procedure time, the risks and the visa.
+For short service, translate the offer into months of pay. After three full years the standard statutory formula gives one month. Price any extra time on payroll and the effect on your job search separately.
 
 ### How to use the risks in negotiations
 
@@ -1220,13 +1220,13 @@ Your lawyer, in a businesslike tone and without threats, lists the specific weak
 
 #### 3. Use collective leverage
 
-WMCO, OR and selection-order risks affect everyone being laid off at once. If ten people with one lawyer raise the same question, the company's risk multiplies by ten. The shared risk also gives you grounds to discuss a social plan (*sociaal plan*) through the union.
+If several colleagues spot the same WMCO or selection issue, compare dates and documents. The union can use a shared concern to negotiate a social plan (*sociaal plan*). Individual remedies and deadlines can still differ.
 
 #### 4. Protect your leverage in the agreement
 
 A broad waiver can close off claims. The statutory rehiring rule doesn’t cover a VSO. Negotiate a first offer or an extra payment if the role reopens.
 
-WMCO annulment also covers a VSO signed in breach, so if in doubt, check the dates with your lawyer. Put your arguments on the table before you sign: after signing and the 14-day period (Section 8) only narrow grounds remain.
+A WMCO claim can still be possible after the ordinary cancellation period. Check when the employer notified the UWV and when you could first have known of the breach. Use the deadlines in Section 14.
 
 #### 5. Watch the vacancies after the dismissal
 
@@ -1240,7 +1240,7 @@ If you were dismissed through the UWV, watch the company's and the group's vacan
 4. Leave room for another round. Decide in advance which terms you can trade.
 5. If the money hits a ceiling, negotiate the whole package: the end date, garden leave (*vrijstelling van werk*), the bonus, the lawyer's fee and the reference.
 6. Check the final text: WW-proof, the end date, the payment deadline, the waiver of claims, confidentiality and a mutual non-disparagement clause.
-7. Sign the agreement, and remember the 14 days to cancel (Section 8).
+7. Confirm when the VSO was concluded and calendar the cancellation deadline immediately (Section 8).
 
 ### Tactics
 
@@ -1296,7 +1296,7 @@ Take these steps before your first conversation with HR: your access may be cut 
 - [ ] Build the company's risk map and the calculation with your lawyer (Sections 14 and 15)
 - [ ] Check WW-proof, the end date and notice period, your visa, the waiver of claims and the payment deadline
 - [ ] Send a counteroffer through your lawyer
-- [ ] After signing, remember the 14 days to cancel
+- [ ] Check the earliest written acceptance and the cancellation deadline, including any six-month exception (Section 8)
 
 ### If the company goes to the UWV
 
@@ -1349,9 +1349,9 @@ Take these steps before your first conversation with HR: your access may be cut 
 | 7:668 BW | *Aanzegplicht*: for a temporary contract of 6 months or more, the company must say in writing a month before the end whether it'll renew. |
 | 7:669 BW | Dismissal at the employer's initiative needs a valid reason (*redelijke grond*) from a closed list and proof that redeployment isn't possible. |
 | 7:670 BW | Dismissal bans (*opzegverbod*): during illness, pregnancy, OR membership and in other cases. |
-| 7:670b BW | 14 days to cancel a termination agreement. |
+| 7:670b BW | Usually 14 days from conclusion of the VSO, 21 if the right is omitted. See Section 8 for exceptions. |
 | 7:672 BW | Notice periods. |
-| 7:673 BW | *Transitievergoeding*: the minimum severance payment for dismissal at the employer's initiative. |
+| 7:673 BW | Statutory severance. A VSO payment requires agreement. |
 | 7:681–682 BW | After notice, check 681 for breach of the rehiring rule and 682 for reinstatement after an unjustified redundancy. |
 | 7:686a BW | Claim deadline: 2 months for most claims, 3 months for the transitievergoeding. These are strict limitation periods (*vervaltermijn*). |
 
@@ -1535,3 +1535,4 @@ Article 15 covers personal data in HR records. See Section 13 for limits.
 | 1.0 | 2026-11-03 | First publication: the layoff guide, the company's legal risks, group restructuring and employers' dirty tricks |
 | 1.1 | 2026-11-04 | Settlement benchmark tied to length of service, a conservative calculation, exceptions to the selection order, confidentiality of negotiations, EU work history for WW, law guide and glossary moved to appendices, editorial pass |
 | 1.2 | 2026-12-24 | Clarified court deadlines, settlements, WW, residence permits and sources. |
+| 1.3 | 2026-12-24 | Clarified cancellation deadlines, illness and probation. Revised the negotiation example to compare both options. |

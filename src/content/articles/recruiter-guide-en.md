@@ -10,7 +10,7 @@ draft: false
 
 _Updated 2026-12-24._
 
-_Version 2.1, December 2026._
+_Version 2.2, December 2026._
 
 Author's channel: [Telegram: @retran_in_the_netherlands](https://t.me/retran_in_the_netherlands)
 
@@ -54,7 +54,7 @@ Violations affect you directly:
 4. Incorrect dates reported to the IND can put your residence permit at risk.
 5. Violations of the *Arbowet*, *Poortwachter* and *WGBH/CZ* lead to chronic stress, burnout and serious illness. These are the Dutch acts on working conditions, long-term sick leave and disability, and the violations include refused adjustments, pressure during illness, crunch time and bullying.
 6. Even when you're in the right, getting justice takes months or years, through the OR, a mediator, the UWV (the state employee insurance agency), a court, the College voor de Rechten van de Mens or the IND.
-7. A bad dismissal leaves a trace with the UWV and the IND, and that trace will hurt your next job search. A dismissal is bad when it comes without documented performance problems, on grounds such as "cultural mismatch" or "communication issues," or with mixed-up dates.
+7. Wrong dates or a misleading reason for leaving can complicate a benefit claim or a change of sponsor. Get the dates and reasons in writing and challenge errors immediately.
 8. A company that has already broken employment law once is likely to do it again.
 9. At any moment, the regulator can fine the company a million euros or ban it from hiring expats.
 10. A company's toxic reputation follows you on your CV. In private, hiring managers admit they filter out candidates from certain firms, so you'll be rejected for where you worked, whatever you did there.
@@ -67,8 +67,8 @@ Violations affect you directly:
 - **7:611 BW:** *Goed werkgeverschap / goed werknemerschap*. Both parties must act as a "good employer" and a "good employee." This is the core principle.
 - **7:629 BW:** The employer pays salary during illness for up to **104 weeks** (usually at least 70%).
 - **7:653 BW:** **Non-compete** clauses. In a temporary contract, a non-compete needs a separate written justification of "substantial business interests" (*zwaarwegend bedrijfsbelang*).
-- **7:669 BW:** Dismissal by the employer. It requires a valid reason (*redelijke grond*) and proof that reassignment or retraining isn't possible.
-- **7:673 BW:** *Transitievergoeding*, the minimum severance pay when the employer starts the dismissal.
+- **7:669 BW** generally requires a valid ground for dismissal and an assessment of whether redeployment within a reasonable time, with training if needed, is possible and appropriate.
+- **7:673 BW** covers statutory severance (*transitievergoeding*). If you leave by mutual agreement (VSO), negotiate the payment explicitly.
 - **7:613 BW** sets a high bar for using a written unilateral change clause. The employer’s interest must be serious enough to outweigh yours.
 
 ### Wet op de ondernemingsraden (WOR, Works Councils Act)
@@ -92,7 +92,7 @@ Violations affect you directly:
 ### Equal treatment laws (AWGB and WGBH/CZ)
 
 - **AWGB (Algemene wet gelijke behandeling):** The General Equal Treatment Act, a general ban on discrimination.
-- **WGBH/CZ (Wet gelijke behandeling op grond van handicap of chronische ziekte):** Protects people with disabilities and chronic illnesses. It requires employers to make **reasonable adjustments** (*doeltreffende aanpassingen*) where they're technically and financially feasible.
+- **WGBH/CZ** protects people with disabilities and chronic illnesses. Employers must make effective adjustments where needed unless that would impose a disproportionate burden.
 
 ### IND and erkend referent
 
@@ -111,7 +111,7 @@ You'll need these terms in interviews and, if it comes to that, in a conflict.
 - **Proeftijd** is a written probation period. Either side can end the contract immediately. On request the other party must give the reason in writing. Discrimination is prohibited.
 - **Concurrentiebeding:** Non-compete clause, a ban on working for competitors. In a fixed-term (temporary) contract, it's invalid without a strong written justification (*zwaarwegend bedrijfsbelang*).
 - **Relatiebeding:** Non-solicitation clause, a ban on poaching clients and employees. Companies often use it as a milder alternative to a non-compete.
-- **VSO (Vaststellingsovereenkomst):** Settlement agreement, the most common way to end employment. Never sign one on the spot, because a mistake in the wording will cost you your unemployment benefits.
+- **VSO (Vaststellingsovereenkomst)** is a settlement agreement. Never sign on the spot. The terms and circumstances can affect your eligibility for WW and when payments begin.
 - **Transitievergoeding:** Severance pay: one third of a monthly salary for each year of employment, building up from day one.
 - **Billijke vergoeding:** Additional "fair compensation" a court awards if the employer acted culpably (*ernstig verwijtbaar*).
 - **WW-uitkering** is unemployment benefit. Record who proposed the VSO and why. The UWV checks eligibility.
@@ -228,7 +228,7 @@ You'll need these terms in interviews and, if it comes to that, in a conflict.
 
 ### How do you control data sent to the IND? Who protects against date and salary mistakes?
 
-- **Why ask:** Sponsor status obliges the company to report everything to the IND. An HR mistake, such as a wrong contract end date or a salary that drops below the HSM threshold because of unpaid leave, leads to visa cancellation.
+- **Why ask?** A sponsor must report relevant changes to the IND. A wrong end date or a drop in salary can put your permit at risk. [The IND allows exceptions](https://ind.nl/nl/formulieren/3071.pdf#page=9) for certain types of statutory leave if the conditions are met. Ask who will check eligibility and report the change on time.
 - **⭐️ Ideal answer:** "We use the 'four eyes' principle (two people check the documents), or we hire an external agency. We check the data with you before we send it to the IND."
 - **🚩 Red flag:** "It's a simple form, our office manager fills it out" or "We never make mistakes."
 - *The risk*. A gap in lawful residence can affect a future application for permanent residence. Check dates with the IND.
@@ -351,7 +351,7 @@ You'll need these terms in interviews and, if it comes to that, in a conflict.
 - **Why ask:** To see whether the company uses illness as a legal excuse to fire people.
 - **⭐️ Ideal answer:** "We follow the law (Poortwachter). Illness is force majeure, not a reason for dismissal. We involve a doctor, pay the salary and wait for recovery."
 - **🚩 Red flag:** "During probation, we part ways without giving reasons. If you get sick right away, we're not a match."
-- *The risk:* Firing during probation is legal. But the answer shows that the company sees you as a resource to replace when it breaks, and that attitude means stress every time you feel unwell.
+- *The risk*. During a valid probation period, the employer can dismiss you even while you’re ill. Discrimination on grounds such as disability or chronic illness is still prohibited. If they’re eager to show you the door at the first sneeze, you know how they’ll treat you.
 
 ### What is the approach to hybrid work (Hybrid / Remote Policy)?
 
@@ -411,10 +411,10 @@ If you’ve worked remotely for years, keep the written agreements and check wha
 
 ### What are the official channels for complaining about a manager or bullying?
 
-- **Why ask?** Employers with 50 or more workers generally need a confidential internal procedure for reporting suspected wrongdoing. Some sectors have stricter rules. Ask who can read reports and who independently follows up.
+- **Why ask?** If the complaint is about your manager, who can you go to without involving them? Ask separately about the [whistleblowing procedure](https://www.huisvoorklokkenluiders.nl/integriteit-bevorderen/de-meldregeling). Employers with 50 or more workers generally need one. An individual dispute alone doesn’t qualify. A pattern of abuse affecting others may raise a public interest issue.
 - **⭐️ Ideal answer:** "We have an external counselor (Vertrouwenspersoon) and an anonymous, independent platform (like SpeakUp). HR partners don't report to your department. The investigation procedure is formal."
 - **🚩 Red flag:** "We have an open-door policy: just come to the CEO," "We're a family, we don't have such problems," or "Write to our corporate email."
-- *The risk:* "We're a family" is a toxic marker: a bullying victim will be pushed to stay silent to keep "the atmosphere." Complaints to a corporate email aren't anonymous, because the sysadmin sees the sender.
+- *The risk*. “We’re a family” can mean “keep quiet for the sake of the team”. A message sent from your work account usually identifies you. Ask who can see it and how they protect your identity.
 
 ### Why is this position open?
 
@@ -525,6 +525,7 @@ In practice, check that the offer states the start date and terms clearly, witho
 
 | Version | Date       | Event                                                                                                                                                                 |
 |---------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 2.2 | 2026-12-24 | Clarified sponsor reporting, sick leave, settlements and complaint procedures. |
 | 2.1 | 2026-12-24 | Wording clarified. |
 | 2.0     | 2026-05-18 | CSDDD data updated, offer revocation precedents added, complaint channels section fixed, fact-check completed, structure improved, and editorial review conducted. |
 | 1.0     | 2025-12-10 | First publication.                                                                                                                                                    |
